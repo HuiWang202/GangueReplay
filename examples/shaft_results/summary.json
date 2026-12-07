@@ -1,0 +1,10 @@
+{
+  "experiments": [
+    1,
+    800,
+    1600
+  ],
+  "immediate_delivery_assumed": true,
+  "retained_measurements": 17688,
+  "rolling_forecasts": 2107
+}

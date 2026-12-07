@@ -1,0 +1,20 @@
+{
+  "identified_target_lower": 0,
+  "lower_fraction": 0.0,
+  "matching_target_upper": 2,
+  "objects_clearance_uncertain": 0,
+  "objects_cleared_by_end": 2,
+  "objects_not_cleared_by_end": 0,
+  "possible_target_upper": 2,
+  "reference_objects": 2,
+  "reference_speed_limit": {
+    "max_speed_m_s": 3.0,
+    "source": "Synthetic scenario assumption for speed_pair_boundary"
+  },
+  "reference_targets": 2,
+  "reservations": 3,
+  "scope": "distinct_geometric_target_matches_in_recorded_reservations",
+  "unresolved_reservations": 3,
+  "upper_fraction": 1.0,
+  "upper_method": "matching_and_chronological_outer_bound"
+}

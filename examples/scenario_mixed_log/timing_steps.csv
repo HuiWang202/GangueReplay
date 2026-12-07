@@ -1,0 +1,5 @@
+scenario_id,step,object_id,outlet,source_id,start_s,ready_s,end_s,gap_s,opening_s,allowed_opening_s,reading_s,allowed_reading_s,opening_overrun_s,reading_overrun_s,cumulative_work_s,step_within_bounds,consistent_through_step
+slow_reading,1,B,product,local,0,3,5,0,3,1,2,4,2,0,5,False,False
+slow_retrieval,1,B,product,local,0,3,5,0,3,3,2,2,0,0,5,True,True
+slow_reading,2,D,product,local,5,5,9,0,0,0,4,4,0,0,9,True,False
+slow_retrieval,2,D,product,local,5,5,9,0,0,0,4,2,0,2,9,False,False

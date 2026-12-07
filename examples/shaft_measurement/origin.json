@@ -1,0 +1,27 @@
+{
+  "authored_repository": "https://github.com/wannesdegroote/cam-follower-dataset",
+  "experiments": [
+    1,
+    800,
+    1600
+  ],
+  "raw_sha256": {
+    "1": "623eab761d43a5d3bb54bba2544fbb0e50d2ae7bd42a00424c9c04b11cc0cf1b",
+    "1600": "c600cf6787e02749b247daff88a5b249ed39b4484fb600365c5f4a20c4c0a69e",
+    "800": "a394c989befb267705f66acb4986f10a02899c561b4f5047811c4bab586a9ced"
+  },
+  "raw_urls": {
+    "1": "https://raw.githubusercontent.com/wannesdegroote/cam-follower-dataset/5b6285493bf00c14dddd19a520fe947615290ed7/Dataset/experiments/exp1.csv",
+    "1600": "https://raw.githubusercontent.com/wannesdegroote/cam-follower-dataset/5b6285493bf00c14dddd19a520fe947615290ed7/Dataset/experiments/exp1600.csv",
+    "800": "https://raw.githubusercontent.com/wannesdegroote/cam-follower-dataset/5b6285493bf00c14dddd19a520fe947615290ed7/Dataset/experiments/exp800.csv"
+  },
+  "receipt": "No packet delivery times were measured. Evaluation explicitly assumes receipt at sampling.",
+  "repository_commit": "5b6285493bf00c14dddd19a520fe947615290ed7",
+  "sampling": "Original nominal 2000 Hz. Unwrap each full angle row using a \u00b1pi jump test. Retain every original time/angle pair. Feed indices divisible by 20 to the motion estimator. Future targets are interpolated from the full original-time positions.",
+  "scope": "One cam-follower test rig. The three experiments are separate records. There are no conveyor reference objects or pick outcomes.",
+  "selection": "first, middle (ID 800), last of 1600 numbered experiments",
+  "signal": "Published sample times (row 1) and measured rotary encoder angle (row 2). Other rows are unused.",
+  "source_doi": "10.1016/j.ymssp.2021.108453",
+  "study": "De Groote, Van Hoecke & Crevecoeur (2022), Prediction of follower jumps in cam-follower mechanisms",
+  "units": "radians treated as arc length at unit radius only inside the shared predictor. Reported errors are in degrees."
+}

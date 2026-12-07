@@ -1,0 +1,12 @@
+{
+  "kind": "controlled_synthetic_ambiguity",
+  "case": "ordered",
+  "scheduling": "Two detections per track, 20 ms apart. Later tracks are separated beyond max_gap_s; one arm reserves through the ordinary replay entry point.",
+  "evaluation": "Independent synthetic forward-only reference with a long gap. A and B occupy different lateral lanes.",
+  "physical_outcomes": "No executed grasps or outlet measurements.",
+  "reference_speed_study": {
+    "base_scene": "joint_ordered",
+    "declared_max_speed_m_s": 2.5,
+    "scope": "Reference only; the fixed observed detections and scheduler do not use this limit."
+  }
+}

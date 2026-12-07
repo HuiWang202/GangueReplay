@@ -1,0 +1,24 @@
+{
+  "approach_s": 0.02,
+  "association_m": 0.025,
+  "association_method": "optimal",
+  "belt_m_s": 2.0,
+  "distance_weight": 0.25,
+  "encoder_max_gap_s": 0.25,
+  "lateral_m_s": 10,
+  "match_x_m": 0.05,
+  "match_y_m": 0.04,
+  "max_gap_s": 0.05,
+  "min_hits": 2,
+  "nms_iou": 0.5,
+  "reach_half_width_m": 0.25,
+  "recovery_s": 0.015,
+  "reserve_lead_s": 0.025,
+  "score_floor": 0.3,
+  "target_labels": [
+    "gangue",
+    "debris"
+  ],
+  "window_in_m": 0.9,
+  "window_out_m": 1.1
+}

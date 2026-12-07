@@ -1,0 +1,103 @@
+{
+  "by_family": {
+    "fixed": {
+      "both_strict": 5,
+      "cases": 36,
+      "checked_nodes": 92,
+      "frontier_points": 28,
+      "profile_tree_scores": 618,
+      "statuses": {
+        "decided": 12,
+        "infeasible": 2,
+        "no_plan_within_check_cap": 1,
+        "plan_found": 16,
+        "unresolvable_by_outlet_checks": 5
+      },
+      "strict_lower": 6,
+      "strict_upper": 10,
+      "trees": 198,
+      "worlds": 134
+    },
+    "individual_intervals": {
+      "both_strict": 1,
+      "cases": 36,
+      "checked_nodes": 42,
+      "frontier_points": 18,
+      "profile_tree_scores": 82,
+      "statuses": {
+        "decided": 6,
+        "infeasible": 8,
+        "no_plan_within_check_cap": 1,
+        "plan_found": 12,
+        "unresolvable_by_outlet_checks": 9
+      },
+      "strict_lower": 3,
+      "strict_upper": 7,
+      "trees": 30,
+      "worlds": 104
+    },
+    "shared_scale": {
+      "both_strict": 0,
+      "cases": 36,
+      "checked_nodes": 88,
+      "frontier_points": 24,
+      "profile_tree_scores": 214,
+      "statuses": {
+        "decided": 8,
+        "infeasible": 6,
+        "plan_found": 16,
+        "unresolvable_by_outlet_checks": 6
+      },
+      "strict_lower": 3,
+      "strict_upper": 7,
+      "trees": 80,
+      "worlds": 116
+    },
+    "six_piece": {
+      "both_strict": 14,
+      "cases": 96,
+      "checked_nodes": 678,
+      "frontier_points": 108,
+      "profile_tree_scores": 23328,
+      "statuses": {
+        "plan_found": 96
+      },
+      "strict_lower": 14,
+      "strict_upper": 84,
+      "trees": 7776,
+      "worlds": 768
+    }
+  },
+  "deadlines": {
+    "batches": 10,
+    "caps": 80,
+    "max_pieces": 9,
+    "probes": 128
+  },
+  "enumeration": {
+    "both_strict": 20,
+    "cases": 204,
+    "checked_nodes": 900,
+    "frontier_points": 178,
+    "profile_tree_scores": 24242,
+    "statuses": {
+      "decided": 26,
+      "infeasible": 16,
+      "no_plan_within_check_cap": 2,
+      "plan_found": 140,
+      "unresolvable_by_outlet_checks": 20
+    },
+    "strict_lower": 26,
+    "strict_upper": 108,
+    "trees": 8084,
+    "worlds": 1122
+  },
+  "illustrative_trees": 162,
+  "traces": {
+    "complete": 128,
+    "off_checklist": 128,
+    "outside_all": 38,
+    "prefixes": 128,
+    "steps": 268
+  }
+}

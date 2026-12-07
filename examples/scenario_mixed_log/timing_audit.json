@@ -1,0 +1,31 @@
+{
+  "checklist": "selected",
+  "compatible_scenarios": [],
+  "conclusion": "above_limit",
+  "divergence": null,
+  "elapsed_within_limit": true,
+  "first_incompatible_step": 2,
+  "log_rows": 2,
+  "matched_elapsed_s": "9",
+  "matched_steps": 2,
+  "matched_wait_s": "0",
+  "matched_work_s": "9",
+  "next_object_id": null,
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "scenario_checks": {
+    "slow_reading": {
+      "component_overruns": 1,
+      "first_exceeded_step": 1,
+      "matched_planned_work_s": "9"
+    },
+    "slow_retrieval": {
+      "component_overruns": 1,
+      "first_exceeded_step": 2,
+      "matched_planned_work_s": "7"
+    }
+  },
+  "status": "finished",
+  "time_limit_s": "13",
+  "timing_evidence": "outside_all_declared_scenarios",
+  "work_within_limit": true
+}
