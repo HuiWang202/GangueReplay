@@ -1,0 +1,20 @@
+{
+  "deadline_queries": 2600,
+  "extension_witnesses": 211,
+  "feasible_requests": 1929,
+  "handovers": 192,
+  "infeasible_requests": 607,
+  "material_infeasible": 16,
+  "multi_vector_queries": 612,
+  "outside_handover": 48,
+  "quota_tests": 36,
+  "replayed_policies": 3627,
+  "resource_tests": 69,
+  "route_walks": 28712,
+  "settings": 164,
+  "strict_coverage_tradeoffs": 18,
+  "trees_across_settings": 242549,
+  "weight_probes": 4492,
+  "worked_price_tests": 9,
+  "worked_trees": 335
+}

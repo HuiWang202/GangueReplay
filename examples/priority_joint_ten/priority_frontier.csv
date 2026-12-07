@@ -1,0 +1,4 @@
+policy_id,above_limit,at_or_below_limit,empty_product,certified_assignments,score,latest_finish_s,first_object_id,worst_checks,at_requested_frontier,fits_requested_deadline,evaluated_cutoff_s,meets_minimum,selected_at_deadline,earliest_witness
+P1,3,0,0,3,12,6,A,1,True,True,6,False,False,False
+P2,2,3,0,5,11,6,D,2,True,True,6,False,False,False
+P3,4,4,0,8,20,10,C,2,False,False,10,True,False,True

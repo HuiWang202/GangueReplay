@@ -1,0 +1,6 @@
+policy_id,node,checked_outlets,action,assignments,outcomes,fraction_min,fraction_max,empty_possible,latest_elapsed_s,reason,extra_s_to_start_one_check,earliest_check_ids,sufficient_mass_check
+P1,2,"{""A"": ""product""}",defer,5,"[""at_or_below_limit"", ""above_limit""]",1/2,7/11,False,6,no_whole_check_fits,3,"[""B""]",
+P1,3,"{""A"": ""reject""}",classify,3,"[""above_limit""]",7/8,9/10,False,5,,,[],
+P2,3,"{""B"": ""product"", ""D"": ""product""}",classify,2,"[""above_limit""]",8/9,9/10,False,6,,,[],
+P2,4,"{""B"": ""reject"", ""D"": ""product""}",defer,3,"[""at_or_below_limit"", ""above_limit""]",3/5,7/8,False,6,no_whole_check_fits,5,"[""A"", ""C""]",
+P2,5,"{""D"": ""reject""}",classify,3,"[""at_or_below_limit""]",1/2,3/5,False,5,,,[],

@@ -1,0 +1,2 @@
+policy_id,above_weight_min,min_inclusive,above_weight_max,max_inclusive,scope
+P2,0,True,,False,complete_frontier

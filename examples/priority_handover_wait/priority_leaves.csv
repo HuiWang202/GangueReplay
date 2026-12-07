@@ -1,0 +1,2 @@
+policy_id,node,checked_outlets,action,assignments,outcomes,fraction_min,fraction_max,empty_possible,latest_elapsed_s,reason,extra_s_to_start_one_check,earliest_check_ids,sufficient_mass_check
+P1,1,{},defer,2,"[""at_or_below_limit"", ""above_limit""]",5/9,8/9,False,7,no_whole_check_fits,2,"[""D""]",

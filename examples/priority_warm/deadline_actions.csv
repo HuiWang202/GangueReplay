@@ -1,0 +1,5 @@
+node,prior_outlets,inspect_id,observed_outlet,next_node,finish_by_s,next_action,next_id
+1,{},B,product,2,"{""station_1"": ""1"", ""station_2"": ""1""}",inspect,A
+1,{},B,reject,5,"{""station_1"": ""1"", ""station_2"": ""3""}",defer,
+2,"{""B"": ""product""}",A,product,3,"{""station_1"": ""5"", ""station_2"": ""4""}",classify,
+2,"{""B"": ""product""}",A,reject,4,"{""station_1"": ""2"", ""station_2"": ""3""}",classify,

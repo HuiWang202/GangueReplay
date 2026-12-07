@@ -1,0 +1,4 @@
+node,checked_outlets,action,assignments,outcomes,fraction_min,fraction_max,empty_possible,latest_elapsed_s,reason,extra_s_to_start_one_check,earliest_check_ids,sufficient_mass_check
+3,"{""A"": ""product"", ""B"": ""product""}",classify,2,"[""at_or_below_limit""]",5/9,3/5,False,5,,,[],
+4,"{""A"": ""reject"", ""B"": ""product""}",classify,2,"[""above_limit""]",8/9,9/10,False,3,,,[],
+5,"{""B"": ""reject""}",defer,4,"[""at_or_below_limit"", ""above_limit""]",1/2,7/8,False,3,no_whole_check_fits,1,"[""A""]",

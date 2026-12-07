@@ -1,0 +1,267 @@
+{
+  "assignments": 2,
+  "certified_assignments": 0,
+  "checks_left": null,
+  "comparison": "<=",
+  "coverage_optimal": true,
+  "coverage_upper_bound": 0,
+  "deadline_s": "7",
+  "deferred_assignments": 2,
+  "detail": null,
+  "eligible_ids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G0",
+    "K0"
+  ],
+  "frontier_budget": 200000,
+  "frontier_pairs": 0,
+  "history": {
+    "active_s": "5",
+    "as_of_s": "7",
+    "compatible_scenarios": [
+      "fixed"
+    ],
+    "confirmed_outlets": {
+      "B": "product",
+      "C": "reject"
+    },
+    "end_elapsed_s": "5",
+    "first_outside_step": null,
+    "idle_after_history_s": "2",
+    "open_sources": [
+      "local"
+    ],
+    "past_wait_overrun_steps": [],
+    "steps": [
+      {
+        "clip_s": "3",
+        "compatible_scenarios": [
+          "fixed"
+        ],
+        "end_elapsed_s": "3",
+        "gap_s": "0",
+        "object_id": "C",
+        "outlet": "reject",
+        "source_id": "local",
+        "step": 1,
+        "work_s": "3"
+      },
+      {
+        "clip_s": "2",
+        "compatible_scenarios": [
+          "fixed"
+        ],
+        "end_elapsed_s": "5",
+        "gap_s": "0",
+        "object_id": "B",
+        "outlet": "product",
+        "source_id": "local",
+        "step": 2,
+        "work_s": "2"
+      }
+    ],
+    "waiting_s": "0"
+  },
+  "initially_open_sources": [],
+  "limit": "3/5",
+  "material_states": 1,
+  "max_checks": null,
+  "metric": "product_target_mass_share",
+  "nodes": [
+    {
+      "bounds": {
+        "lower": "5/9",
+        "undefined_possible": false,
+        "upper": "8/9"
+      },
+      "branches": {},
+      "certified_below_node": 0,
+      "certified_by_outcome": {
+        "above_limit": 0,
+        "at_or_below_limit": 0,
+        "empty_product": 0
+      },
+      "checkable_ids": [
+        "A",
+        "D"
+      ],
+      "checked": {},
+      "earliest_check_ids": [
+        "D"
+      ],
+      "earliest_safe_next_finish_s": "9",
+      "extra_s_to_start_one_check": "2",
+      "feasible_assignments": 2,
+      "finish_by_s": {
+        "fixed": "7"
+      },
+      "kind": "defer",
+      "mass_check": null,
+      "node": 1,
+      "object_id": null,
+      "possible_outcomes": [
+        "at_or_below_limit",
+        "above_limit"
+      ],
+      "priority_score": "0",
+      "reason": "no_whole_check_fits",
+      "worst_terminal_elapsed_s": "7"
+    }
+  ],
+  "per_check_wait_bound_s": "0",
+  "policy_states": 0,
+  "priority_review": {
+    "above_weight_ranges": [
+      {
+        "above_weight_max": null,
+        "above_weight_min": "0",
+        "max_inclusive": false,
+        "min_inclusive": true,
+        "policy_id": "P1"
+      }
+    ],
+    "configuration": {
+      "minimum_certified": {
+        "above_limit": 0,
+        "at_or_below_limit": 0,
+        "empty_product": 0
+      },
+      "run_id": "SYNTHETIC-INSPECTION-01",
+      "source": "Illustrative review priorities for the synthetic batch; no empirical loss or frequency assumed.",
+      "weights": {
+        "above_limit": "4",
+        "at_or_below_limit": "1",
+        "empty_product": "1"
+      }
+    },
+    "earliest_policy_id": null,
+    "earliest_proven": false,
+    "earliest_witness_s": null,
+    "extra_time_for_witness_s": null,
+    "frontier_complete": true,
+    "policies": [
+      {
+        "at_requested_frontier": true,
+        "certified_assignments": 0,
+        "counts": {
+          "above_limit": 0,
+          "at_or_below_limit": 0,
+          "empty_product": 0
+        },
+        "earliest_witness": false,
+        "evaluated_cutoff_s": "7",
+        "first_object_id": null,
+        "fits_requested_deadline": true,
+        "latest_finish_s": "7",
+        "meets_minimum": true,
+        "nodes": [
+          {
+            "bounds": {
+              "lower": "5/9",
+              "undefined_possible": false,
+              "upper": "8/9"
+            },
+            "branches": {},
+            "certified_below_node": 0,
+            "certified_by_outcome": {
+              "above_limit": 0,
+              "at_or_below_limit": 0,
+              "empty_product": 0
+            },
+            "checkable_ids": [
+              "A",
+              "D"
+            ],
+            "checked": {},
+            "earliest_check_ids": [
+              "D"
+            ],
+            "earliest_safe_next_finish_s": "9",
+            "extra_s_to_start_one_check": "2",
+            "feasible_assignments": 2,
+            "finish_by_s": {
+              "fixed": "7"
+            },
+            "kind": "defer",
+            "mass_check": null,
+            "node": 1,
+            "object_id": null,
+            "possible_outcomes": [
+              "at_or_below_limit",
+              "above_limit"
+            ],
+            "priority_score": "0",
+            "reason": "no_whole_check_fits",
+            "worst_terminal_elapsed_s": "7"
+          }
+        ],
+        "policy_id": "P1",
+        "score": "0",
+        "selected_at_deadline": true,
+        "worst_checks": 0
+      }
+    ],
+    "requirements_status": "met",
+    "requirements_within_horizon": null,
+    "scope": "routings_compatible_at_replanning_time",
+    "score": "0",
+    "score_optimal": true,
+    "score_upper_bound": "0",
+    "searched_until_s": "7",
+    "selected_policy_id": "P1",
+    "sensitivity_scope": "complete_frontier"
+  },
+  "root": {
+    "bounds": {
+      "lower": "5/9",
+      "undefined_possible": false,
+      "upper": "8/9"
+    },
+    "feasible_assignments": 2,
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  },
+  "root_node": 1,
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "search_complete": true,
+  "status": "none_classified",
+  "target_labels": [
+    "gangue"
+  ],
+  "time_profile": {
+    "checks": {
+      "A": {
+        "product_s": "2",
+        "reject_s": "2",
+        "source_id": "archive"
+      },
+      "B": {
+        "product_s": "2",
+        "reject_s": "2",
+        "source_id": "local"
+      },
+      "C": {
+        "product_s": "2",
+        "reject_s": "2",
+        "source_id": "local"
+      },
+      "D": {
+        "product_s": "2",
+        "reject_s": "2",
+        "source_id": "local"
+      }
+    },
+    "open_s": {
+      "archive": "12",
+      "local": "3"
+    },
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "source": "Illustrative review times in seconds. A belongs to an archived clip. B, C and D share a local clip."
+  },
+  "worst_finish_elapsed_s": "7"
+}
