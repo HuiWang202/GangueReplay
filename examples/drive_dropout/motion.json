@@ -1,0 +1,5 @@
+{
+  "max_sample_gap_s": 0.12,
+  "max_age_s": 0.1,
+  "max_forecast_s": 0.26
+}

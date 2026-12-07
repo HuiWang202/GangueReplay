@@ -1,0 +1,27 @@
+{
+  "kind": "synthetic",
+  "stages_s_m_s": [
+    [
+      0,
+      0.4,
+      2.5
+    ],
+    [
+      0.4,
+      0.9,
+      0
+    ],
+    [
+      0.9,
+      3,
+      2.5
+    ]
+  ],
+  "timestamp_origin": "first camera capture",
+  "controller_sample_period_s": 0.05,
+  "controller_delivery_delay_s": 0.015,
+  "controller_distance_offset_m": 4,
+  "last_controller_sample_s": 1.8,
+  "reference_sample_period_s": 0.02,
+  "source": "Integrated piecewise-constant belt speed. Same detector observations in all four cases."
+}
