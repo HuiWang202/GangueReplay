@@ -1,0 +1,2 @@
+left,right,enrolled,attainable_differences,difference_rates,difference_min,difference_max,tie_possible,orderings
+coverage,above4,2,"[-2, 0]","[""-1"", ""0""]",-2,0,True,"[""left_better"", ""tie""]"

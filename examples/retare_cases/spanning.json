@@ -1,0 +1,50 @@
+{
+  "batches": [
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "../cohort_scale_cases/issued/BLIND-06_above4.json",
+          "sha256": "565e318124a4623e5b92798bf4e36e7a2cf81937769e278662380f63dc3e1b8a"
+        },
+        "coverage": {
+          "path": "../cohort_scale_cases/issued/BLIND-06_coverage.json",
+          "sha256": "f34b2d17d6cfa58a6cd706d3e9171394755ce4dcb3b1571e64879c6369c7841a"
+        }
+      },
+      "run_id": "BLIND-06",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "../cohort_scale_cases/issued/BLIND-07_above4.json",
+          "sha256": "1e500e333cc8f4f4947e3d9c8f1c0683c30f6bf73027e373ddc0c0672dd22600"
+        },
+        "coverage": {
+          "path": "../cohort_scale_cases/issued/BLIND-07_coverage.json",
+          "sha256": "6db730b26ca573b541c2b55d5a5d680713ef178708d7bd9c5e0025c22333d02f"
+        }
+      },
+      "run_id": "BLIND-07",
+      "target_labels": [
+        "gangue"
+      ]
+    }
+  ],
+  "closing_scale": "scale_spanning.json",
+  "format": "ganguereplay-review-audit-3",
+  "logs": "../cohort_scale_cases/logs.csv",
+  "policies": [
+    "coverage",
+    "above4"
+  ],
+  "reference": "spanning_closing.csv",
+  "roster": "../cohort_scale_cases/roster.csv",
+  "source": "Synthetic matched tare-reset audit. Same frozen trees and operator logs in every case: spanning"
+}

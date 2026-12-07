@@ -1,0 +1,27 @@
+{
+  "sessions": [
+    {
+      "checks": [],
+      "correction_kg": [
+        "-0.020",
+        "0.020"
+      ],
+      "readings": [
+        {
+          "indicated_kg": "6.000",
+          "object_id": "K0",
+          "run_id": "BLIND-06"
+        },
+        {
+          "indicated_kg": "3.000",
+          "object_id": "G0",
+          "run_id": "BLIND-07"
+        }
+      ],
+      "repeatability_kg": "0",
+      "scale_id": "SCALE-A",
+      "session_id": "HANDOVER-1",
+      "source": "Synthetic common tare and independent reference"
+    }
+  ]
+}

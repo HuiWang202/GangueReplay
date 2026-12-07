@@ -1,0 +1,2 @@
+session_id,scale_id,source,status,prior_kg,repeatability_kg,admissible_kg,conflict
+HANDOVER-1,SCALE-A,Synthetic common tare and independent reference,feasible,"[""-1/50"", ""1/50""]",0,"[""-1/50"", ""1/50""]",

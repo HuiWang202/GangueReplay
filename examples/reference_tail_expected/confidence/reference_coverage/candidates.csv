@@ -1,0 +1,2 @@
+reservation_number,object_id,is_target,x_low_m,x_high_m,gate_low_m,gate_high_m,contact_position_low_m,contact_position_high_m,always_in_gate
+1,B,True,1.625,,1.95,2.05,2.9499999998999997,3.0500000001000003,False

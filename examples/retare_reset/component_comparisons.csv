@@ -1,0 +1,3 @@
+component,left,right,attainable_differences
+1,coverage,above4,"[-1, 1]"
+2,coverage,above4,"[-1, 1]"

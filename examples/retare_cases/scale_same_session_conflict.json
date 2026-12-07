@@ -1,0 +1,57 @@
+{
+  "sessions": [
+    {
+      "checks": [
+        {
+          "check_id": "REF-N",
+          "indicated_kg": "2.010",
+          "reference_kg": [
+            "2.000",
+            "2.000"
+          ]
+        },
+        {
+          "check_id": "REF-P",
+          "indicated_kg": "1.990",
+          "reference_kg": [
+            "2.000",
+            "2.000"
+          ]
+        }
+      ],
+      "correction_kg": [
+        "-0.020",
+        "0.020"
+      ],
+      "readings": [
+        {
+          "indicated_kg": "6.000",
+          "object_id": "K0",
+          "run_id": "BLIND-06"
+        }
+      ],
+      "repeatability_kg": "0",
+      "scale_id": "SCALE-A",
+      "session_id": "T1",
+      "source": "Synthetic closing scale before recorded tare reset"
+    },
+    {
+      "checks": [],
+      "correction_kg": [
+        "-0.020",
+        "0.020"
+      ],
+      "readings": [
+        {
+          "indicated_kg": "3.000",
+          "object_id": "G0",
+          "run_id": "BLIND-07"
+        }
+      ],
+      "repeatability_kg": "0",
+      "scale_id": "SCALE-A",
+      "session_id": "T2",
+      "source": "Synthetic closing scale after recorded tare reset"
+    }
+  ]
+}
