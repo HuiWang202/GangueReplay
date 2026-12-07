@@ -1,0 +1,2 @@
+step,action,object_id,if_product,if_reject,conclusion,feasible_assignments,lower_target_fraction,upper_target_fraction,empty_product_possible
+1,conclusion,,,,above_limit,2,8/9,9/10,False

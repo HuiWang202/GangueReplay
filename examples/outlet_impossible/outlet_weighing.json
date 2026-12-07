@@ -1,0 +1,12 @@
+{
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "source": "Synthetic net bin weights for outlet_impossible",
+  "reject_kg": [
+    9,
+    9
+  ],
+  "product_kg": [
+    11,
+    11
+  ]
+}

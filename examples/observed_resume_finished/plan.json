@@ -1,0 +1,185 @@
+{
+  "balance_budget": 100000,
+  "comparison": "<=",
+  "detail": null,
+  "eligible_ids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G0",
+    "K0"
+  ],
+  "evaluated_states": 1,
+  "limit": "3/5",
+  "metric": "product_target_mass_share",
+  "minimum_worst_case_checks": 0,
+  "plan_budget": 512,
+  "plan_scope": "remaining_after_recorded_history",
+  "reviewed": {
+    "B": "product",
+    "D": "product"
+  },
+  "root": {
+    "bounds": {
+      "lower": "8/9",
+      "undefined_possible": false,
+      "upper": "9/10"
+    },
+    "feasible_assignments": 2,
+    "possible_outcomes": [
+      "above_limit"
+    ]
+  },
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "session": {
+    "bound_kind": "finished",
+    "check_cap_already_exceeded": null,
+    "checks_left": null,
+    "compatible_scenarios": [],
+    "conclusion": "above_limit",
+    "confirmed_outlets": {
+      "B": "product",
+      "D": "product"
+    },
+    "declared_profile": {
+      "run_id": "SYNTHETIC-INSPECTION-01",
+      "scenarios": {
+        "slow_reading": {
+          "checks": {
+            "A": {
+              "product_s": "4",
+              "reject_s": "4",
+              "source_id": "archive"
+            },
+            "B": {
+              "product_s": "4",
+              "reject_s": "4",
+              "source_id": "local"
+            },
+            "C": {
+              "product_s": "4",
+              "reject_s": "4",
+              "source_id": "local"
+            },
+            "D": {
+              "product_s": "4",
+              "reject_s": "4",
+              "source_id": "local"
+            }
+          },
+          "open_s": {
+            "archive": "1",
+            "local": "1"
+          }
+        },
+        "slow_retrieval": {
+          "checks": {
+            "A": {
+              "product_s": "2",
+              "reject_s": "2",
+              "source_id": "archive"
+            },
+            "B": {
+              "product_s": "2",
+              "reject_s": "2",
+              "source_id": "local"
+            },
+            "C": {
+              "product_s": "2",
+              "reject_s": "2",
+              "source_id": "local"
+            },
+            "D": {
+              "product_s": "2",
+              "reject_s": "2",
+              "source_id": "local"
+            }
+          },
+          "open_s": {
+            "archive": "12",
+            "local": "3"
+          }
+        }
+      },
+      "source": "Synthetic whole-session upper bounds, seconds. Opening and identification costs vary together."
+    },
+    "elapsed_s": "9",
+    "first_incompatible_step": 2,
+    "history_steps": [
+      {
+        "compatible_after": [
+          "slow_retrieval"
+        ],
+        "compatible_before": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "cumulative_work_s": "5",
+        "end_s": "5",
+        "gap_s": "0",
+        "object_id": "B",
+        "opening_s": "3",
+        "outlet": "product",
+        "reading_s": "2",
+        "ready_s": "3",
+        "source_id": "local",
+        "start_s": "0",
+        "step": 1
+      },
+      {
+        "compatible_after": [],
+        "compatible_before": [
+          "slow_retrieval"
+        ],
+        "cumulative_work_s": "9",
+        "end_s": "9",
+        "gap_s": "0",
+        "object_id": "D",
+        "opening_s": "0",
+        "outlet": "product",
+        "reading_s": "4",
+        "ready_s": "5",
+        "source_id": "local",
+        "start_s": "5",
+        "step": 2
+      }
+    ],
+    "initial_open_sources": [],
+    "next_object_id": null,
+    "open_sources": [
+      "local"
+    ],
+    "possible_outcomes": [
+      "above_limit"
+    ],
+    "preconfirmed": {},
+    "projected_finish_active_s": "9",
+    "remaining_allowance_s": "2",
+    "remaining_work_bound_s": "0",
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "session_max_checks": null,
+    "session_time_limit_s": "11",
+    "session_time_verdict": "meets",
+    "spent_active_s": "9",
+    "spent_checks": 2,
+    "spent_wait_s": "0",
+    "timing_status": "outside_all_declared_scenarios"
+  },
+  "status": "decided",
+  "target_labels": [
+    "gangue"
+  ],
+  "tree": {
+    "bounds": {
+      "lower": "8/9",
+      "undefined_possible": false,
+      "upper": "9/10"
+    },
+    "feasible_assignments": 2,
+    "kind": "conclusion",
+    "possible_outcomes": [
+      "above_limit"
+    ]
+  }
+}

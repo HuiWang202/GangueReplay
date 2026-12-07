@@ -1,0 +1,5 @@
+node,outlet,compatible_scenarios,max_opening_s,max_reading_s,max_step_s,next_node,worst_within_class_s
+1,product,"[""slow_reading""]",0,4,4,2,8
+1,reject,"[""slow_reading""]",0,4,4,3,4
+2,product,"[""slow_reading""]",0,4,4,4,4
+2,reject,"[""slow_reading""]",0,4,4,5,4

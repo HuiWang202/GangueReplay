@@ -1,0 +1,25 @@
+node,outlet,compatible_scenarios,max_opening_s,max_reading_s,max_step_s,next_node,worst_within_class_s
+1,product,"[""slow_reading""]",1,4,5,2,9
+1,product,"[""slow_reading"", ""slow_retrieval""]",1,2,3,3,7
+1,product,"[""slow_retrieval""]",3,2,5,4,7
+1,reject,"[""slow_reading""]",1,4,5,5,10
+1,reject,"[""slow_reading"", ""slow_retrieval""]",1,2,3,6,17
+1,reject,"[""slow_retrieval""]",3,2,5,7,19
+2,product,"[""slow_reading""]",0,4,4,8,4
+2,reject,"[""slow_reading""]",0,4,4,9,4
+3,product,"[""slow_reading""]",0,4,4,8,4
+3,product,"[""slow_reading"", ""slow_retrieval""]",0,2,2,10,2
+3,reject,"[""slow_reading""]",0,4,4,9,4
+3,reject,"[""slow_reading"", ""slow_retrieval""]",0,2,2,11,2
+4,product,"[""slow_retrieval""]",0,2,2,12,2
+4,reject,"[""slow_retrieval""]",0,2,2,13,2
+5,product,"[""slow_reading""]",1,4,5,14,5
+5,reject,"[""slow_reading""]",1,4,5,15,5
+6,product,"[""slow_reading""]",1,4,5,14,5
+6,product,"[""slow_reading"", ""slow_retrieval""]",1,2,3,16,3
+6,product,"[""slow_retrieval""]",12,2,14,17,14
+6,reject,"[""slow_reading""]",1,4,5,15,5
+6,reject,"[""slow_reading"", ""slow_retrieval""]",1,2,3,18,3
+6,reject,"[""slow_retrieval""]",12,2,14,19,14
+7,product,"[""slow_retrieval""]",12,2,14,17,14
+7,reject,"[""slow_retrieval""]",12,2,14,19,14

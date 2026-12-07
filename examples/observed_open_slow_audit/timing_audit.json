@@ -1,0 +1,30 @@
+{
+  "checklist": "selected",
+  "compatible_scenarios": [
+    "slow_retrieval"
+  ],
+  "conclusion": null,
+  "divergence": null,
+  "elapsed_within_limit": null,
+  "first_incompatible_step": null,
+  "log_rows": 1,
+  "matched_elapsed_s": "4",
+  "matched_steps": 1,
+  "matched_wait_s": "0",
+  "matched_work_s": "4",
+  "next_node": 7,
+  "next_object_id": "B",
+  "possible_outcomes": [
+    "at_or_below_limit",
+    "above_limit"
+  ],
+  "projected_finish_active_s": "8",
+  "projected_within_limit": true,
+  "remaining_allowance_s": "7",
+  "remaining_worst_s": "4",
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "status": "prefix",
+  "time_limit_s": "11",
+  "unprocessed_rows": 0,
+  "work_within_limit": null
+}

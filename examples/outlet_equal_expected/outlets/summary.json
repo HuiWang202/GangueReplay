@@ -1,0 +1,66 @@
+{
+  "cohort_objects": 7,
+  "distinct_events": 8,
+  "duplicate_rows": 1,
+  "evidence": "supplied_terminal_outlet_events",
+  "non_target": {
+    "cohort_objects": 3,
+    "conflicting_objects": 0,
+    "count_reject_fraction": {
+      "lower": 0.3333333333333333,
+      "point": null,
+      "upper": 0.6666666666666666
+    },
+    "mass": {
+      "product_kg": 3.0,
+      "reject_fraction": {
+        "lower": 0.5,
+        "point": null,
+        "upper": 0.625
+      },
+      "reject_kg": 4.0,
+      "status": "complete",
+      "total_kg": 8.0,
+      "unresolved_kg": 1.0,
+      "weighed_objects": 3
+    },
+    "product_objects": 1,
+    "reject_objects": 1,
+    "unknown_only_objects": 0,
+    "unobserved_objects": 1,
+    "unresolved_objects": 1
+  },
+  "raw_event_rows": 9,
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "target": {
+    "cohort_objects": 4,
+    "conflicting_objects": 1,
+    "count_reject_fraction": {
+      "lower": 0.5,
+      "point": null,
+      "upper": 0.75
+    },
+    "mass": {
+      "product_kg": 6.0,
+      "reject_fraction": {
+        "lower": 0.3,
+        "point": null,
+        "upper": 0.4
+      },
+      "reject_kg": 3.0,
+      "status": "complete",
+      "total_kg": 10.0,
+      "unresolved_kg": 1.0,
+      "weighed_objects": 4
+    },
+    "product_objects": 1,
+    "reject_objects": 2,
+    "unknown_only_objects": 0,
+    "unobserved_objects": 0,
+    "unresolved_objects": 1
+  },
+  "target_labels": [
+    "gangue",
+    "debris"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "bound_kind": "finished",
+  "check_cap_already_exceeded": null,
+  "checks_left": null,
+  "compatible_scenarios": [],
+  "conclusion": "above_limit",
+  "confirmed_outlets": {
+    "B": "product",
+    "D": "product"
+  },
+  "declared_profile": {
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "scenarios": {
+      "slow_reading": {
+        "checks": {
+          "A": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "archive"
+          },
+          "B": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "local"
+          },
+          "C": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "local"
+          },
+          "D": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "local"
+          }
+        },
+        "open_s": {
+          "archive": "1",
+          "local": "1"
+        }
+      },
+      "slow_retrieval": {
+        "checks": {
+          "A": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "archive"
+          },
+          "B": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "local"
+          },
+          "C": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "local"
+          },
+          "D": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "local"
+          }
+        },
+        "open_s": {
+          "archive": "12",
+          "local": "3"
+        }
+      }
+    },
+    "source": "Synthetic whole-session upper bounds, seconds. Opening and identification costs vary together."
+  },
+  "elapsed_s": "9",
+  "first_incompatible_step": 2,
+  "initial_open_sources": [],
+  "next_object_id": null,
+  "open_sources": [
+    "local"
+  ],
+  "possible_outcomes": [
+    "above_limit"
+  ],
+  "preconfirmed": {},
+  "projected_finish_active_s": "9",
+  "remaining_allowance_s": "2",
+  "remaining_work_bound_s": "0",
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "session_max_checks": null,
+  "session_time_limit_s": "11",
+  "session_time_verdict": "meets",
+  "spent_active_s": "9",
+  "spent_checks": 2,
+  "spent_wait_s": "0",
+  "timing_status": "outside_all_declared_scenarios"
+}

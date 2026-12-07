@@ -1,0 +1,20 @@
+node,action,object_id,source_id,compatible_scenarios,worst_remaining_s,max_remaining_checks,conclusion
+1,inspect,C,local,"[""slow_reading"", ""slow_retrieval""]",19,2,
+2,inspect,D,local,"[""slow_reading""]",4,1,
+3,inspect,D,local,"[""slow_reading"", ""slow_retrieval""]",4,1,
+4,inspect,D,local,"[""slow_retrieval""]",2,1,
+5,inspect,A,archive,"[""slow_reading""]",5,1,
+6,inspect,A,archive,"[""slow_reading"", ""slow_retrieval""]",14,1,
+7,inspect,A,archive,"[""slow_retrieval""]",14,1,
+8,conclusion,,,"[""slow_reading""]",0,0,above_limit
+9,conclusion,,,"[""slow_reading""]",0,0,at_or_below_limit
+10,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,above_limit
+11,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,at_or_below_limit
+12,conclusion,,,"[""slow_retrieval""]",0,0,above_limit
+13,conclusion,,,"[""slow_retrieval""]",0,0,at_or_below_limit
+14,conclusion,,,"[""slow_reading""]",0,0,at_or_below_limit
+15,conclusion,,,"[""slow_reading""]",0,0,above_limit
+16,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,at_or_below_limit
+17,conclusion,,,"[""slow_retrieval""]",0,0,at_or_below_limit
+18,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,above_limit
+19,conclusion,,,"[""slow_retrieval""]",0,0,above_limit

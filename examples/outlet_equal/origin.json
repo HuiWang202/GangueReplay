@@ -1,0 +1,5 @@
+{
+  "kind": "synthetic",
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "description": "Two unresolved pieces each weigh 1 kg. Either could complete the 8 kg reject bin. Terminal identity logs are from the outlet_trace synthetic example."
+}

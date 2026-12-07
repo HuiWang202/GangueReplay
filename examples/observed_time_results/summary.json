@@ -1,0 +1,113 @@
+{
+  "by_family": {
+    "fixed": {
+      "caps": 126,
+      "frontier_points": 30,
+      "grid_pairs": 2518,
+      "nodes": 640,
+      "nonzero_known_gap": 0,
+      "probes": 606,
+      "routes": 184,
+      "settings": 32,
+      "statuses": {
+        "decided": 8,
+        "infeasible": 2,
+        "plan_found": 21,
+        "unresolvable_by_outlet_checks": 1
+      },
+      "strict_saving": 0
+    },
+    "individual_intervals": {
+      "caps": 98,
+      "frontier_points": 14,
+      "grid_pairs": 289,
+      "nodes": 85,
+      "nonzero_known_gap": 3,
+      "probes": 407,
+      "routes": 100,
+      "settings": 32,
+      "statuses": {
+        "decided": 2,
+        "infeasible": 8,
+        "no_plan_within_check_cap": 1,
+        "plan_found": 12,
+        "unresolvable_by_outlet_checks": 9
+      },
+      "strict_saving": 0
+    },
+    "one_reject": {
+      "caps": 60,
+      "frontier_points": 8,
+      "grid_pairs": 877,
+      "nodes": 186,
+      "nonzero_known_gap": 2,
+      "probes": 317,
+      "routes": 52,
+      "settings": 8,
+      "statuses": {
+        "plan_found": 8
+      },
+      "strict_saving": 0
+    },
+    "shared_scale": {
+      "caps": 108,
+      "frontier_points": 20,
+      "grid_pairs": 540,
+      "nodes": 123,
+      "nonzero_known_gap": 0,
+      "probes": 563,
+      "routes": 90,
+      "settings": 32,
+      "statuses": {
+        "decided": 10,
+        "infeasible": 6,
+        "plan_found": 10,
+        "unresolvable_by_outlet_checks": 6
+      },
+      "strict_saving": 0
+    },
+    "six_piece": {
+      "caps": 240,
+      "frontier_points": 60,
+      "grid_pairs": 8338,
+      "nodes": 1539,
+      "nonzero_known_gap": 10,
+      "probes": 1193,
+      "routes": 384,
+      "settings": 48,
+      "statuses": {
+        "plan_found": 48
+      },
+      "strict_saving": 4
+    }
+  },
+  "grid": {
+    "caps": 632,
+    "frontier_points": 132,
+    "grid_pairs": 12562,
+    "nodes": 2573,
+    "nonzero_known_gap": 15,
+    "probes": 3086,
+    "routes": 810,
+    "settings": 152,
+    "statuses": {
+      "decided": 20,
+      "infeasible": 16,
+      "no_plan_within_check_cap": 1,
+      "plan_found": 99,
+      "unresolvable_by_outlet_checks": 16
+    },
+    "strict_saving": 4
+  },
+  "resumptions": {
+    "histories": 112,
+    "off_initial_policy": 84,
+    "out_of_model": 40
+  },
+  "trajectories": {
+    "maximum_work_s": 11,
+    "route_conditions": 16,
+    "steps": 2780,
+    "traces": 1132
+  }
+}

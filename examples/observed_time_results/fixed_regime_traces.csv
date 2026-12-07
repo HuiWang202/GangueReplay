@@ -1,0 +1,17 @@
+route,true_condition,complete_traces,matched_steps,max_work_s
+1,slow_retrieval,36,72,7
+1,slow_reading,50,100,9
+2,slow_retrieval,108,324,9
+2,slow_reading,190,530,11
+3,slow_retrieval,36,72,7
+3,slow_reading,50,100,9
+4,slow_retrieval,36,72,7
+4,slow_reading,50,100,9
+5,slow_retrieval,36,72,7
+5,slow_reading,70,140,10
+6,slow_retrieval,36,72,7
+6,slow_reading,50,100,9
+7,slow_retrieval,108,324,9
+7,slow_reading,190,530,11
+8,slow_retrieval,36,72,7
+8,slow_reading,50,100,9
