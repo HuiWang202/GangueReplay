@@ -4,7 +4,7 @@ GangueReplay is an offline Python tool for tracing how coal, gangue and debris d
 
 The outlet review commands connect the replay to the independently observed bin and product gangue fraction. A reviewer facing a shift deadline can export a checklist with explicit decisions and deferred batches.
 
-本轮支持同一台秤中途重新去皮。去皮前后的砝码各约束本段读数，一批物料可以跨段。下方示例用同一份交班日志比较两份清单，并给出每个可达差值对应的零点修正量。
+A batch may span a tare reset on the same scale. Each check weight constrains only readings taken during its own tare session. The examples below compare two checklists against the same handover log and report a feasible set of scale corrections for each attainable difference in correct decisions.
 
 ## Author and citation
 
@@ -12,7 +12,9 @@ The outlet review commands connect the replay to the independently observed bin 
 College of Computer Science and Technology (College of Data Science), Taiyuan University of Technology, Taiyuan, Shanxi  
 <huiwang202612@163.com>
 
-To cite GangueReplay, use the author and version listed in [CITATION.cff](CITATION.cff).
+Wang, H. *GangueReplay* (v0.25.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.24943145](https://doi.org/10.5281/zenodo.24943145)
+
+The [all-versions DOI](https://doi.org/10.5281/zenodo.24943144) links to the latest release. Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
 
 ## Audit a documented tare reset
 
@@ -32,41 +34,41 @@ Read `retare_comparisons.csv` for the full set of attainable differences in corr
 
 A constant offset applies within each declared session. Correlated drift across resets, gain error and inferred reset times require other models. Large linked groups may be computationally expensive. The optional positive integer `search_budget` in the scale JSON limits the multidimensional search (default 1,000,000 work units). An exhausted search returns an error before writing any audit results. Separate groups can be combined without enumerating their Cartesian product. Details and independent checks are in [validation notes](examples/validation_notes.md).
 
-## 快速使用
+## Quick start
 
-解压后进入含 README 的目录，用 Python 3.10 或更高版本执行以下命令。examples/conflict 给出两块矸石争用同一机械臂的实例。examples/encoder_slowdown 用独立位移记录复核抓取位置。examples/async_delivery 则让第一帧晚于后两帧返回。用下方两条命令对比等待前帧和丢弃迟到旧帧的后果。在 frame_timing.csv 可查到每帧的采集、检测完成和实际使用时刻。有逐框身份标注时，可按物料编号查 observation_evidence.csv，追溯其检测框、轨迹、预约和几何接触结果。examples/outlet_trace 还可核对最终出口，分别按件数和质量计算剔除比例。若有连续有功功率与控制器动作起止记录，可用 power-audit 按完整周期核算取入与反向能量，并定位缺测时段。若相机、检测器或电表使用不同时间基准，可用 clock_map.json 声明钟域并导入成对脉冲。随包分选、出口和功率序列为合成数据。examples/host_clock_measurement 单独保存了本次在 Linux 主机上实测的 81 组时钟读数。若从像素检测框开始，可先用 calibrate-plane 以带面实测点拟合或核对标定矩阵，再用独立留出点决定该矩阵是否达到输入的误差限。examples/plane_board 保存了公开标定板五张照片的角点数据与来源。
+After extracting the archive, open the directory containing this README and run the commands below with Python 3.10 or later. In `examples/conflict`, two pieces of gangue compete for one arm. In `examples/encoder_slowdown`, an independent displacement record checks the predicted pick position. In `examples/async_delivery`, the first frame arrives after the next two. Run the buffer and drop-stale examples below to compare the two delivery rules. The file `frame_timing.csv` records when each frame was captured, when detection finished and when the tracker used it. If individual boxes have identity annotations, use the object ID in `observation_evidence.csv` to trace a box through tracking, reservation and geometric contact. The `examples/outlet_trace` run also checks the final outlet and reports the reject fraction by count and by mass. With continuous active-power readings and controller start and end times, use `power-audit` to calculate imported and returned energy over each cycle and locate gaps in coverage. If the camera, detector or meter uses a different clock, declare the clock domains in `clock_map.json` and supply paired synchronization pulses. The sorting, outlet and power examples use synthetic data. Separately, `examples/host_clock_measurement` contains 81 sets of clock readings measured on a Linux host. For pixel detections, use `calibrate-plane` to fit or check a calibration matrix against surveyed belt landmarks, then test it against the specified error limit using independent held-out points. The corner measurements from five published calibration-board photographs and their provenance are in `examples/plane_board`.
 
-现场若有驱动编码器数据，请把采样时刻、控制器实际收到读数的时刻和累计位移分别写入 drive_encoder.csv。可对同一场景切换反馈与恒速回放，独立位置与出口记录用于事后核对。
+For drive-encoder data, record each sample time, the time the controller received the reading and the cumulative displacement in `drive_encoder.csv`. Replay the same scene in feedback and constant-speed modes, then compare the results with independent position and outlet records.
 
-独立编码器在接触时刻断流时，打开对应调度策略的 reference_coverage/contacts.csv。它逐次列出能够确认和只能列为可能的目标，objects.csv 另记每块物料在记录结束前是否已离开窗口。
+If the independent encoder has a gap at contact time, open `reference_coverage/contacts.csv` for the scheduling policy of interest. It lists the confirmed and possible targets for each contact. The companion `objects.csv` records whether each piece had cleared the pick window by the end of the recording.
 
-同一物料可能被多个预约选中时，可查 joint_geometry/summary.json。逐件能够确认的数量、同一条轨迹上已经实现的数量、最大值的上界分开给出。用 verify-joint 可以用原数据重算这条轨迹的每一次计数。
+When several reservations could select the same piece, consult `joint_geometry/summary.json`. It reports the number of individually confirmed targets, the count attained on one shared trajectory and an upper bound on the maximum. Use `verify-joint` to check each credited contact against the original data.
 
-若掌握同批料两端的净重，可运行 `python -m ganguereplay outlets examples/outlet_weighed out-weighed`，核对产品含矸比例和弃料中的煤损失。
+If net weights are available for both bins in a batch, run `python -m ganguereplay outlets examples/outlet_weighed out-weighed` to check the gangue fraction in the product and the coal lost to the reject bin.
 
-要判断称量误差是否会改变出口结论，可运行 `python -m ganguereplay outlets examples/mass_boundary out-boundary`。两种可行的产品含矸质量占比分别为 59.88% 和 70.06%。两个端点都有逐件称量及去向可供复算。本文后部 “When an individual piece has a weighing interval” 列出了四个对照案例。
+Run `python -m ganguereplay outlets examples/mass_boundary out-boundary` to see how weighing uncertainty affects the outlet result. The attainable endpoints for the gangue mass fraction in the product are 59.88% and 70.06%. Each endpoint includes piece-level masses and destinations for independent recalculation. See “When an individual piece has a weighing interval” for four comparison cases.
 
-同一台秤称过的物料可用 `scale_offset.json` 指定，加入参考砝码读数后可进一步缩小去向范围。运行 `python -m ganguereplay outlets examples/scale_checked out-checked` 可复核单箱称重和参考砝码合用的案例。
+Use `scale_offset.json` to identify pieces weighed on the same scale. Readings from a reference weight can narrow the set of possible destinations. Run `python -m ganguereplay outlets examples/scale_checked out-checked` for an example that combines one bin weight with a reference weight.
 
-若需要判断产品含矸是否超过给定上限，运行 `plan-outlet-checks`。例如合成六件案例以 60% 为界，先查 C 的出口，再按 C 的去向查 D 或 A。输出中的 checklist.csv 可直接用表格软件查看。
+Use `plan-outlet-checks` to decide whether the gangue mass fraction in the product exceeds a specified limit. In the six-piece synthetic example with a 60% limit, check C first. Check D next if C entered the product bin, or A if C entered the reject bin. Open `checklist.csv` in a spreadsheet to follow the branches.
 
-若同一段录像只需调取一次，可用 `--times` 载入该批的调取与逐件辨认用时。导出的清单同时给出最少复核件数和最短最坏用时。加上 `--review-log` 可从单次复核记录中分别核对操作、等待和总用时。
+Use `--times` to supply footage retrieval and piece-identification times when each source needs to be opened only once per session. The report gives both the fewest checks required and the shortest worst-case review time. Add `--review-log` to compare active work, waiting and total elapsed time in a recorded review.
 
-若复核开始时不知道是哪一种工况，可把每种工况的一整套用时写入 session_scenarios.json。软件按观察到的出口选择下一件，并报告同一份清单在各工况下的最坏用时。另有日志可查哪一步开始与所有已声明工况都不相容。
+If the operating condition is unknown at the start of a review, specify a complete timing profile for each plausible condition in `session_scenarios.json`. The checklist selects the next piece using the observed outlet. The report gives its worst-case duration under each condition. The timing audit identifies the first step at which the observations rule out every declared condition.
 
-要让复核中的实测用时参与下一步选择，可加 `--observe-times`。若已有他人完成的记录，可用 `--resume-log` 接续。下文 “Choosing the next check using observations already made” 提供两个可直接运行的例子。
+Use `--observe-times` to let measured durations inform the next choice. Use `--resume-log` to continue from work another reviewer has already completed. See “Choosing the next check using observations already made” for two runnable examples.
 
-只有起止时刻时可用 `--total-times`。若只有某些录像源另记“已可读”时刻，使用 `--ready-source`。下文提供四条可直接运行的示例命令。
+Use `--total-times` when only start and end times are available. Use `--ready-source` when only certain footage sources record when the footage became readable. Four example commands appear below.
 
-可用 `--capture-costs` 把人工登记耗时纳入清单。下文的比较命令同时给出三种记录规则的最坏有效用时。
+Use `--capture-costs` to include the time spent recording timestamps. The comparison command below reports the worst-case active time for each of three recording rules.
 
-交班前时间有限时，可用 `plan-deadline --priorities` 分别设置超限、未超限和空产品箱的复核权重与最低覆盖数。示例能直接复算 6 秒内该先查 A 还是 D，以及同时达到两项目标最早需要多少秒。
+When a handover deadline limits review time, use `plan-deadline` with `--priorities` to set weights and minimum coverage counts for above-limit, within-limit and empty-product outcomes. The example shows whether to check A or D first with six seconds available and how soon both coverage targets can be met.
 
-要检验已签发的清单在交班前是否判对，可用 `audit-reviews` 读入操作日志和独立收尾称量。软件逐批列出错读、超时、缺失记录和仍不能判定的含矸范围。
+Use `audit-reviews` to compare an issued checklist with the operator log and independent closing weights. For each batch, the report identifies misread outlets, late decisions, missing records and gangue fractions that the closing evidence leaves unresolved.
 
-若要把收尾去向或称量不全的批次也纳入比较，在 `audit-reviews` 命令末尾加 `--all-batches`。输出会列出可能的整组差值，以及复称哪一批最能缩小差异范围。
+Add `--all-batches` to `audit-reviews` to include batches with incomplete closing weights or outlet records. The report lists the attainable differences in correct decisions across the full cohort and identifies the batch whose reweighing would narrow that range most.
 
-多批共用同一台秤且中途未重新去皮时，第二版审查清单格式可载入标准砝码记录、共同修正量及单次读数误差。新版输出标明哪一个修正量会改变清单排名，以及相互矛盾的称量证据。
+When several batches share one scale without a tare reset, the version 2 audit manifest accepts reference-weight readings, a common correction and a per-reading error bound. The report shows which corrections change the checklist ranking and identifies conflicting weighing evidence.
 
 [Extended validation notes and figures](examples/validation_notes.md) collect the detailed tests supporting the manuscript.
 
@@ -365,7 +367,7 @@ For the supplied six pieces with fixed opening/reading bounds and zero waiting, 
 
 The Python entry point is `plan_deadline_checks(truth, events, cfg, *, limit, timing, deadline_s, wait_s=0, history=(), as_of_s=None, ...)`. For the separate objective of minimizing active work for a complete check, including optional paid timestamps, use `plan-outlet-checks`.
 
-**中文操作**　先在 deadline_actions.csv 按已经查明的出口找下一件，再从 deadline_leaves.csv 读取最终判断或剩余区间。7 秒不是保证每种去向都能判清。继续查询所需的时间、可再查的物料以及已经用掉的等待时间，都可以从本轮输出复核。
+Use the outlets already verified to find the next piece in `deadline_actions.csv`. Read the decision or remaining range in `deadline_leaves.csv`. At seven seconds, some outlet assignments remain unresolved. The outputs show which pieces can still be checked, the time needed for further checks and how much time has already been spent waiting.
 
 ## Deciding when to request a ready timestamp
 
@@ -399,7 +401,7 @@ Following the policy reports `off_checklist` for a different piece or mode and `
 
 The Python entry points are `plan_outlet_checks(..., capture_costs=costs, capture_rule="adaptive", max_captures=1)`, `audit_inspection_log(plan, rows)`, `resume_outlet_checks(..., history=rows, capture_costs=costs, ...)` and `compare_capture_policies(..., capture_costs=costs, ...)`. All planning calls also take the named physical timing scenarios. Use `read_capture_costs(path)` for strict JSON input. Stopped searches distinguish an attained policy bound from an optimum. The usual material and observation-policy budgets apply to each rule in a comparison.
 
-**中文操作**　第一条命令比较只记起止、每次记录中间时刻和按需记录三种做法。第二条限制整次复核最多请求一次。第三条可核对操作人员花在设置和记账上的时间，与实际查看录像、步骤间的等待分别统计。交班漏记了中间时刻时，第四条保留实际已用的时间和已经查明的去向。
+The first command compares three rules for recording when footage becomes readable: never, at every equipped source visit, or on demand. The second allows at most one request during the review. The third separates setup and bookkeeping time from footage review and waiting between steps. If a requested timestamp is missing at handover, the fourth retains the elapsed time and verified outlets.
 
 ## Working with incomplete footage timestamps
 
@@ -425,7 +427,7 @@ At a total-only step of length t, a timing condition stays possible whenever t i
 
 In Python, pass `ready_sources=[]` or, for example, `ready_sources=["local"]` to `plan_outlet_checks` or `resume_outlet_checks`. Use `compare_ready_sources(truth, events, cfg, limit=..., weighing=..., timing=..., time_limit_s=...)` to compare layouts. The standalone `python examples/logging_study.py new-results` command runs the independent checks from the release root.
 
-**中文操作**　如果日志缺少“录像已可读”列，可直接使用第二条命令。如果只有本地录像记录这个时刻，使用第三条命令。交班时某次本应记录的中间时刻缺失，使用第四条命令即可保留已核实的出口、活动时长和已打开的录像。第一条命令比较哪些录像源值得增加时间戳，结果可用表格软件打开。
+Use the second command when the log omits the footage-ready column. Use the third when only local footage has a ready timestamp. If a required timestamp is missing at handover, the fourth command preserves verified outlets, active time and the sources already open. The first command compares which sources would benefit from a ready timestamp and exports a table for spreadsheet review.
 
 ## Choosing the next check using observations already made
 
@@ -447,7 +449,7 @@ The Python equivalents are `plan_outlet_checks(..., timing=profile, observe_time
 
 A follow audit records the next ID or the first divergence in `timing_audit.json`. A resumed session writes `session.json` and `history_steps.csv` with the accepted evidence and remaining limits. The session-wide `--max-checks` and active-time allowance (`--time-limit-s`) include the work already logged. When all conditions are contradicted the outlet evidence still counts. The software reports a material decision if settled or seeks a count-only continuation. A time projection is then available only for a decision already reached, using the measured active time. At a search budget the software reports an achievable bound only for a fully constructed policy, labelled `verified_` when optimality is unresolved. `--plan-budget` limits conditional material balances. `--policy-budget` limits new policy subproblems and attempted duration corners (default 200000).
 
-**中文操作说明**　要沿原清单核对已做的步骤，使用第一条命令。交接班时，若同事先看了别的物料，使用第二条命令，软件会接收已确认的去向、已经打开的录像和已经用掉的时间、次数，然后重排剩余步骤。两列计时分别记录录像调取和出口辨认。等待单列。若一个计时条件也无法解释全程，仍可根据有效的去向证据计算还需查几件。所有示例时长均为合成参数。
+Use the first command to follow the issued checklist through completed steps. If another reviewer checked a different piece first, the second command replans from the confirmed outlets, open sources, elapsed time and checks already used. The log records footage retrieval and outlet identification separately and accounts for waiting between steps. If no timing condition explains the full session, valid outlet evidence still determines how many additional checks are needed. All example durations are synthetic.
 
 From the release root run `python examples/observed_time_study.py out-verify` to reproduce the deadline, trajectory and resumption tables. See [the validation appendix](examples/validation_notes.md).
 
@@ -676,7 +678,7 @@ python examples/speed_study.py out-speed-study
 - In `speed_pair` the earliest-exit rule can credit A or B individually, but at 2.5 m/s it can credit at most one. The otherwise identical `speed_pair_boundary` can credit both at 3.0 m/s. In `speed_saturated` motion across the missing interval must occur at the declared cap, making the second piece identifiable.
 - `examples/speed_study.py` reproduces the independent finite-grid enumeration and the three held-out shaft experiments. Optional `python examples/speed_continuous_check.py out-speed-milp` compares 96 additional off-grid cases using NumPy and SciPy (tested with SciPy 1.17.0). The normal replay has no dependency on either package.
 
-中文示例：`speed_pair` 中的 2.5 m/s 是用于验证的假设。实际复盘时，可在 `reference_limit.json` 填写对该段皮带成立的速度上限及依据。核对 `joint_geometry/segments.csv` 时，`margin_m` 为每段在该上限下还能多走的距离。在证据不足时可省略该文件，按原有向前运动模型回放。
+The 2.5 m/s limit in `speed_pair` is a validation assumption. For a recorded run, enter a speed bound for the belt segment and its basis in `reference_limit.json`. In `joint_geometry/segments.csv`, `margin_m` is the additional distance each segment could cover under that bound. If the evidence does not support a speed bound, omit the file to use the forward-motion model.
 
 ### Outputs
 
@@ -705,7 +707,7 @@ outlets/summary.json reports the reject fraction separately for incoming targets
 
 In a replay, the observed outlet audit is written once under outlets/. The events.csv ledger retains distinct event IDs, times and raw row counts. The objects.csv ledger includes every incoming object, outlet status and each scheduling policy's modelled geometric status side by side. A policy's simulated contact cannot establish actual grip, terminal route or responsibility for a removal. A separate outlets command writes the same terminal measurements directly to its output directory without the geometric columns. Replay skips terminal auditing when the scene has no outlet log, bin weighing, declared individual mass interval or scale-offset record. A header-only file with a declared, nonempty cohort records an entirely unobserved terminal log.
 
-在 examples/outlet_trace 中，4 块待剔物料重 10 kg。已确认进弃料口的 2 块共 3 kg，1 块重 6 kg 的物料进了产品口，剩下 1 kg 的物料有相互冲突的记录。整批按件计的剔除比例为 50%–75%，按质量计为 30%–40%。查看输出的 outlets/objects.csv，可把每块物料的出口与三种调度的几何接触状态逐件核对。合成试验没有记录机械臂实际执行的策略。
+In `examples/outlet_trace`, four target pieces weigh 10 kg in total. Two pieces weighing 3 kg together are confirmed in the reject bin. A 6 kg piece reached the product bin, and the outlet records conflict for the remaining 1 kg piece. The target reject fraction is therefore 50–75% by count and 30–40% by mass. Use `outlets/objects.csv` to compare each piece’s outlet evidence with its geometric contact status under all three scheduling policies. The synthetic run has no record of a policy executed by a physical arm.
 
 ### Reconciling a complete batch with the bin scales
 
@@ -745,7 +747,7 @@ The public Python interface is `assess_outlets(truth, events, cfg, weighing=Outl
 
 The three seven-object examples isolate a unique assignment, a two-way equal-mass ambiguity, and an impossible 9 kg split. The standard-library study exhausts route assignments for 960 synthetic cases. For an independent binary optimizer comparison on batches of 24–70 objects, run `python examples/balance_milp_check.py out-milp` with NumPy and SciPy installed. Reference outputs are in `examples/balance_results/` and `examples/balance_milp_results/`.
 
-中文示例中，先看 `mass_balance/summary.json` 的状态，再看 `routes.csv` 的依据。弃料箱约重 8 kg 时，无出口记录的 3 kg 煤块和记录冲突的 1 kg 矸石均可定位。若两块等重，称重只能确认其中一块进入弃料箱。所有分选和称重示例都是合成批次。
+Start with the status in `mass_balance/summary.json`, then check the evidence for each destination in `routes.csv`. A reject-bin weight of about 8 kg resolves the destinations of the 3 kg coal piece with no outlet record and the 1 kg gangue piece with conflicting records. If the two pieces weigh the same, the bin weight establishes only that one of them entered the reject bin. All sorting and weighing examples in this comparison use synthetic batches.
 
 
 The independent masking example fixes the seven masses and a separate complete set of synthetic destinations, then withholds every subset of observations. It enumerates all binary completions to check both endpoints of each of the four class-by-unit intervals. See examples/outlet_mask_results/masks.csv and origin.json. The fixture concerns object counts and incoming class mass. Product assay, ash content, physical grasp success and causal policy effects need their own measurements.
@@ -788,7 +790,7 @@ The standard-library validation enumerates all binary routes and checks continuo
 
 The separate NIST check-standard dataset shows what happens when a historical range is reused on later observations. Of 118 later laboratory readings, 108 fell within the minimum and maximum of the 99 earlier values. A band of three earlier sample standard deviations around the earlier mean covered 116. See `examples/mass_check_standard/origin.json` for the data, handbook and reference R script links. These readings do not supply a tolerance for the sorting examples.
 
-中文读法：先在 `routes.csv` 看 G4 和 C3 的允许出口，再用 `summary.json` 的 `attainable_mass_ranges` 判断某个产品含矸比例是否可能。最后在 `extrema.csv` 按编号重算两箱的重量。单件上下限应注明来源；示例中的 ±10 克和 ±20 克都是人为设定的。
+Check the permissible outlets for G4 and C3 in `routes.csv`. Use `attainable_mass_ranges` in `summary.json` to determine whether a particular product gangue fraction is feasible. Then use the piece IDs in `extrema.csv` to recalculate both bin weights. Document the source of each piece’s mass bounds. The ±10 g and ±20 g bounds in the examples are illustrative.
 
 ### Repeated readings on one upstream scale
 
@@ -840,7 +842,7 @@ The public Python interface is `assess_outlets(..., scale_offset=ScaleOffset(...
 
 The standard-library study compares the software with exact intersections of per-object inequality planes, scans 31 repeatability limits for two scenes, and computes the minimum half-range in consecutive seven-reading blocks of the public NIST laboratory check-standard file. These blocks are chronological groups of calibration sessions, not repeated weighings of seven coal pieces. A separate `python examples/scale_lp_check.py out-lp` run (NumPy and SciPy) uses enumerated binary routes and continuous linear programs on 8–42 pieces. Reproduction outputs are in `examples/scale_results/` and `examples/scale_lp_results/`.
 
-中文读法：先查 `feasible_correction_ranges_kg`，再打开 `extrema.csv` 用同一行的修正量、物料编号和质量复算两箱净重。单秤例中，−20 克和 0 克都可行，−10 克不可行。加入参考砝码的独立读数后，只剩 −20 克这一种修正量。
+Start with `feasible_correction_ranges_kg`. In `extrema.csv`, use the correction, piece IDs and masses from the same row to recalculate both net bin weights. In the single-scale example, −20 g and 0 g are feasible corrections, while −10 g is infeasible. Adding the independent reference-weight reading leaves −20 g as the only feasible correction.
 
 ### Electrical records
 

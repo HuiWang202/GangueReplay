@@ -3,6 +3,7 @@ message: "Cite this version of GangueReplay when reporting a replay experiment."
 title: "GangueReplay"
 type: software
 version: 0.25.0
+doi: "10.5281/zenodo.24943145"
 authors:
   - given-names: "Hui"
     family-names: "Wang"
