@@ -1,0 +1,5 @@
+track_id,object_id,true_label,outcome,candidate_ids,belt_position_m,reference_x_m,residual_x_m,residual_y_m
+1,G1,gangue,new_target,"[""G1""]",2.0,2.0,0.0,0.0
+2,G2,gangue,new_target,"[""G2""]",5.0,2.0,0.0,0.0
+3,G4,gangue,new_target,"[""G4""]",11.0,2.0,-4.440892098500626e-16,0.0
+4,C1,coal,non_target,"[""C1""]",14.0,2.0,4.440892098500626e-16,0.0

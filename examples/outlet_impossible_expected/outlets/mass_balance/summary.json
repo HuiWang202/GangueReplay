@@ -1,0 +1,57 @@
+{
+  "bounds": null,
+  "budget": 100000,
+  "cohort_objects": 7,
+  "event_only_bounds": {
+    "non_target_reject_count_fraction": {
+      "lower": "1/3",
+      "undefined_possible": false,
+      "upper": "2/3"
+    },
+    "non_target_reject_mass_fraction": {
+      "lower": "2/5",
+      "undefined_possible": false,
+      "upper": "7/10"
+    },
+    "product_target_mass_share": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "7/10"
+    },
+    "reject_target_mass_share": {
+      "lower": "3/10",
+      "undefined_possible": false,
+      "upper": "1/2"
+    },
+    "target_reject_count_fraction": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "3/4"
+    },
+    "target_reject_mass_fraction": {
+      "lower": "3/10",
+      "undefined_possible": false,
+      "upper": "2/5"
+    }
+  },
+  "feasible_assignments": 0,
+  "incoming_kg": "20",
+  "missing_weight_ids": [],
+  "net_intervals_kg": {
+    "product_kg": [
+      "11",
+      "11"
+    ],
+    "reject_kg": [
+      "9",
+      "9"
+    ]
+  },
+  "peak_states": 1,
+  "reason": "no_whole_object_assignment",
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "source": "Synthetic net bin weights for outlet_impossible",
+  "status": "infeasible",
+  "transitions": 2,
+  "unit": "kg"
+}

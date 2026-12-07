@@ -1,0 +1,15 @@
+frame,capture_s,raw_ready_s,tracker_ready_s,added_wait_s,status
+0,0.0,0.015,0.015,0.0,on_arrival
+1,0.04,0.055,0.055,0.0,on_arrival
+2,1.2,1.215,1.215,0.0,on_arrival
+3,1.24,1.255,1.255,0.0,on_arrival
+4,2.4,2.415,2.415,0.0,on_arrival
+5,2.44,2.455,2.455,0.0,on_arrival
+6,3.6,3.615,3.615,0.0,on_arrival
+7,3.64,3.655,3.655,0.0,on_arrival
+8,4.8,4.815,4.815,0.0,on_arrival
+9,4.84,4.855,4.855,0.0,on_arrival
+10,6.0,6.015,6.015,0.0,on_arrival
+11,6.04,6.055,6.055,0.0,on_arrival
+12,7.2,7.215,7.215,0.0,on_arrival
+13,7.24,7.255,7.255,0.0,on_arrival

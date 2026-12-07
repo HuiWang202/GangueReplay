@@ -1,0 +1,21 @@
+{
+  "binary_completions": 2187,
+  "check": "extrema verified by exhaustive completion",
+  "cohort": 7,
+  "groups": [
+    "target",
+    "non_target"
+  ],
+  "kind": "synthetic",
+  "known_rejects": [
+    "C1",
+    "G2",
+    "G3",
+    "G4"
+  ],
+  "masks": 128,
+  "units": [
+    "object_count",
+    "incoming_mass_kg"
+  ]
+}

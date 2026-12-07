@@ -1,0 +1,5 @@
+{
+  "description": "Seven hand-specified objects, model observations, input masses in kg and independent illustrative terminal events. No plant, lift or executed-arm records.",
+  "kind": "synthetic",
+  "run_id": "SYNTHETIC-OUTLET-01"
+}
