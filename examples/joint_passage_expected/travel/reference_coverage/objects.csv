@@ -1,0 +1,3 @@
+object_id,label,is_target,zero_s,support,left_reading_s,right_reading_s,position_low_m,position_high_m,clearance_at_end,recorded_geometry,possible_reservations,identified_reservations
+A,gangue,True,0.0,gap,-0.5,0.3,0.0,1.5,observed_by_end,possible_only,1,0
+B,gangue,True,0.0,gap,-0.5,0.3,0.0,1.5,observed_by_end,possible_only,1,0
