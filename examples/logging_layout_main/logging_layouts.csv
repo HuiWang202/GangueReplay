@@ -1,0 +1,5 @@
+ready_sources,source_count,status,time_result,minimum_worst_s,verified_worst_s,first_object_id
+[],0,plan_found,excluded,13,,B
+"[""archive""]",1,plan_found,excluded,13,,B
+"[""local""]",1,plan_found,meets,11,,C
+"[""archive"", ""local""]",2,plan_found,meets,11,,C

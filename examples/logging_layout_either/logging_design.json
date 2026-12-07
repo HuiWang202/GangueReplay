@@ -1,0 +1,69 @@
+{
+  "best_verified_layouts": [
+    [
+      "archive"
+    ],
+    [
+      "local"
+    ]
+  ],
+  "enumeration_complete": true,
+  "layout_budget": 64,
+  "layouts": [
+    {
+      "first_object_id": "D",
+      "minimum_worst_s": "28",
+      "ready_sources": [],
+      "source_count": 0,
+      "status": "plan_found",
+      "time_result": "excluded",
+      "verified_worst_s": null
+    },
+    {
+      "first_object_id": "D",
+      "minimum_worst_s": "26",
+      "ready_sources": [
+        "archive"
+      ],
+      "source_count": 1,
+      "status": "plan_found",
+      "time_result": "meets",
+      "verified_worst_s": null
+    },
+    {
+      "first_object_id": "D",
+      "minimum_worst_s": "26",
+      "ready_sources": [
+        "local"
+      ],
+      "source_count": 1,
+      "status": "plan_found",
+      "time_result": "meets",
+      "verified_worst_s": null
+    },
+    {
+      "first_object_id": "D",
+      "minimum_worst_s": "26",
+      "ready_sources": [
+        "archive",
+        "local"
+      ],
+      "source_count": 2,
+      "status": "plan_found",
+      "time_result": "meets",
+      "verified_worst_s": null
+    }
+  ],
+  "layouts_evaluated": 4,
+  "minimum_layouts_complete": true,
+  "minimum_ready_sources": 1,
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "smallest_verified_count": 1,
+  "source_ids": [
+    "archive",
+    "local"
+  ],
+  "status": "minimum_proved",
+  "time_limit_s": "26",
+  "total_layouts": 4
+}

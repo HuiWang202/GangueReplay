@@ -1,0 +1,12 @@
+{
+  "title": "NIST/SEMATECH e-Handbook of Statistical Methods, Mass calibrations",
+  "source_data": "https://itl.nist.gov/div898/handbook/datasets/MASS.DAT",
+  "case_study": "https://itl.nist.gov/div898/handbook/mpc/section3/mpc3521.htm",
+  "reference_analysis": "https://itl.nist.gov/div898/handbook/mpc/section3/mpc3521.r",
+  "handbook_doi": "10.18434/M32189",
+  "records": 217,
+  "transform": "Retain six numeric fields as their source text. Add the zero-based original line index (25 through 241). Use LF and a header. Column check_value is the recorded difference between two reference standards, in control-chart units. These are calibration data from balance 12, standard and design 41.",
+  "canonical_csv_sha256": "58f8508b985ca81b4d0d4b3689b9ecb0f42232e8b43789b53ae69304cba91578",
+  "held_out": "Fit to date_year < 85 (99 readings). Assess date_year >= 85 (118 readings), following the source R date rule.",
+  "scope": "Historical coverage of a laboratory check standard. No coal or ore samples and no sorting-line accuracy estimates."
+}

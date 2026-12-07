@@ -1,0 +1,31 @@
+{
+  "deadline_queries": 13016,
+  "depth_checks": 2610,
+  "layouts": 604,
+  "nontrivial_settings": 107,
+  "physical_paths": 5272,
+  "physical_steps": 13724,
+  "placements_checked": 127,
+  "resumption_trials": 320,
+  "settings": 160,
+  "shared_layouts": {
+    "fixed": 32,
+    "individual_intervals": 32,
+    "logging_either_source": 1,
+    "logging_total_informative": 1,
+    "one_reject": 8,
+    "shared_scale": 32,
+    "six_piece": 48,
+    "three_sources": 6
+  },
+  "splits_improve": 9,
+  "status_counts": {
+    "decided": 20,
+    "infeasible": 16,
+    "no_plan_within_check_cap": 1,
+    "plan_found": 107,
+    "unresolvable_by_outlet_checks": 16
+  },
+  "totals_improve_on_outlets": 3,
+  "witness_replays": 498
+}

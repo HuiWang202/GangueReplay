@@ -1,0 +1,65 @@
+ready_sources,route,regime,paths,steps,peak_s
+[],1,slow_retrieval,36,72,7
+[],1,slow_reading,50,100,9
+[],2,slow_retrieval,36,72,7
+[],2,slow_reading,50,100,9
+[],3,slow_retrieval,108,324,9
+[],3,slow_reading,250,750,13
+[],4,slow_retrieval,108,324,9
+[],4,slow_reading,250,750,13
+[],5,slow_retrieval,36,72,7
+[],5,slow_reading,50,100,9
+[],6,slow_retrieval,36,72,7
+[],6,slow_reading,50,100,9
+[],7,slow_retrieval,36,72,7
+[],7,slow_reading,50,100,9
+[],8,slow_retrieval,108,324,9
+[],8,slow_reading,250,750,13
+"[""archive""]",1,slow_retrieval,36,72,7
+"[""archive""]",1,slow_reading,50,100,9
+"[""archive""]",2,slow_retrieval,36,72,7
+"[""archive""]",2,slow_reading,50,100,9
+"[""archive""]",3,slow_retrieval,108,324,9
+"[""archive""]",3,slow_reading,250,750,13
+"[""archive""]",4,slow_retrieval,108,324,9
+"[""archive""]",4,slow_reading,250,750,13
+"[""archive""]",5,slow_retrieval,36,72,7
+"[""archive""]",5,slow_reading,50,100,9
+"[""archive""]",6,slow_retrieval,36,72,7
+"[""archive""]",6,slow_reading,50,100,9
+"[""archive""]",7,slow_retrieval,36,72,7
+"[""archive""]",7,slow_reading,50,100,9
+"[""archive""]",8,slow_retrieval,108,324,9
+"[""archive""]",8,slow_reading,250,750,13
+"[""local""]",1,slow_retrieval,36,72,7
+"[""local""]",1,slow_reading,50,100,9
+"[""local""]",2,slow_retrieval,108,324,9
+"[""local""]",2,slow_reading,190,530,11
+"[""local""]",3,slow_retrieval,36,72,7
+"[""local""]",3,slow_reading,50,100,9
+"[""local""]",4,slow_retrieval,36,72,7
+"[""local""]",4,slow_reading,50,100,9
+"[""local""]",5,slow_retrieval,36,72,7
+"[""local""]",5,slow_reading,70,140,10
+"[""local""]",6,slow_retrieval,36,72,7
+"[""local""]",6,slow_reading,50,100,9
+"[""local""]",7,slow_retrieval,108,324,9
+"[""local""]",7,slow_reading,190,530,11
+"[""local""]",8,slow_retrieval,36,72,7
+"[""local""]",8,slow_reading,50,100,9
+"[""archive"", ""local""]",1,slow_retrieval,36,72,7
+"[""archive"", ""local""]",1,slow_reading,50,100,9
+"[""archive"", ""local""]",2,slow_retrieval,108,324,9
+"[""archive"", ""local""]",2,slow_reading,190,530,11
+"[""archive"", ""local""]",3,slow_retrieval,36,72,7
+"[""archive"", ""local""]",3,slow_reading,50,100,9
+"[""archive"", ""local""]",4,slow_retrieval,36,72,7
+"[""archive"", ""local""]",4,slow_reading,50,100,9
+"[""archive"", ""local""]",5,slow_retrieval,36,72,7
+"[""archive"", ""local""]",5,slow_reading,70,140,10
+"[""archive"", ""local""]",6,slow_retrieval,36,72,7
+"[""archive"", ""local""]",6,slow_reading,50,100,9
+"[""archive"", ""local""]",7,slow_retrieval,108,324,9
+"[""archive"", ""local""]",7,slow_reading,190,530,11
+"[""archive"", ""local""]",8,slow_retrieval,36,72,7
+"[""archive"", ""local""]",8,slow_reading,50,100,9

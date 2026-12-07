@@ -1,0 +1,10 @@
+node,action,object_id,source_id,compatible_scenarios,worst_remaining_s,max_remaining_checks,conclusion,timing_observation
+1,inspect,B,local,"[""slow_reading"", ""slow_retrieval""]",8,2,,components
+2,inspect,D,local,"[""slow_reading""]",4,1,,components
+3,inspect,D,local,"[""slow_reading"", ""slow_retrieval""]",4,1,,components
+4,conclusion,,,"[""slow_reading""]",0,0,at_or_below_limit,
+5,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,at_or_below_limit,
+6,conclusion,,,"[""slow_reading""]",0,0,above_limit,
+7,conclusion,,,"[""slow_reading""]",0,0,at_or_below_limit,
+8,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,above_limit,
+9,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,at_or_below_limit,

@@ -1,0 +1,2 @@
+step,object_id,outlet,source_id,start_s,ready_s,end_s,gap_s,opening_s,reading_s,cumulative_work_s,compatible_before,compatible_after,timing_observation,active_s
+1,C,reject,local,0,,4,0,,,4,"[""slow_reading"", ""slow_retrieval""]","[""slow_reading"", ""slow_retrieval""]",total,4

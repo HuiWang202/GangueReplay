@@ -1,0 +1,39 @@
+{
+  "best_verified_layouts": [],
+  "enumeration_complete": false,
+  "layout_budget": 2,
+  "layouts": [
+    {
+      "first_object_id": "B",
+      "minimum_worst_s": "13",
+      "ready_sources": [],
+      "source_count": 0,
+      "status": "plan_found",
+      "time_result": "excluded",
+      "verified_worst_s": null
+    },
+    {
+      "first_object_id": "B",
+      "minimum_worst_s": "13",
+      "ready_sources": [
+        "archive"
+      ],
+      "source_count": 1,
+      "status": "plan_found",
+      "time_result": "excluded",
+      "verified_worst_s": null
+    }
+  ],
+  "layouts_evaluated": 2,
+  "minimum_layouts_complete": false,
+  "minimum_ready_sources": null,
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "smallest_verified_count": null,
+  "source_ids": [
+    "archive",
+    "local"
+  ],
+  "status": "undetermined",
+  "time_limit_s": "11",
+  "total_layouts": 4
+}

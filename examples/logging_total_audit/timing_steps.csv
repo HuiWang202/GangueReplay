@@ -1,0 +1,4 @@
+step,node_before,object_id,outlet,source_id,start_s,ready_s,end_s,gap_s,opening_s,reading_s,cumulative_work_s,compatible_before,compatible_after,node_after,next_object_id,timing_observation,active_s
+1,1,B,reject,local,0,,5,0,,,5,"[""slow_reading"", ""slow_retrieval""]","[""slow_reading"", ""slow_retrieval""]",3,C,total,5
+2,3,C,product,local,7,,11,2,,,9,"[""slow_reading"", ""slow_retrieval""]","[""slow_reading""]",9,D,total,4
+3,9,D,product,local,11,,15,0,,,13,"[""slow_reading""]","[""slow_reading""]",13,,total,4

@@ -1,0 +1,321 @@
+ready_sources,object_id,outlet,physical_open_s,physical_read_s,supplied_ready,used_components,compatible,remaining_s
+[],A,product,1,2,False,False,2,9
+[],A,product,1,2,True,False,2,9
+[],A,product,1,3,False,False,2,9
+[],A,product,1,3,True,False,2,9
+[],A,product,2,2,False,False,2,9
+[],A,product,2,2,True,False,2,9
+[],A,product,2,3,False,False,2,9
+[],A,product,2,3,True,False,2,9
+[],A,product,3,4,False,False,1,7
+[],A,product,3,4,True,False,1,7
+[],A,reject,1,2,False,False,2,0
+[],A,reject,1,2,True,False,2,0
+[],A,reject,1,3,False,False,2,0
+[],A,reject,1,3,True,False,2,0
+[],A,reject,2,2,False,False,2,0
+[],A,reject,2,2,True,False,2,0
+[],A,reject,2,3,False,False,2,0
+[],A,reject,2,3,True,False,2,0
+[],A,reject,3,4,False,False,1,0
+[],A,reject,3,4,True,False,1,0
+[],B,product,1,2,False,False,2,4
+[],B,product,1,2,True,False,2,4
+[],B,product,1,3,False,False,2,4
+[],B,product,1,3,True,False,2,4
+[],B,product,2,2,False,False,2,4
+[],B,product,2,2,True,False,2,4
+[],B,product,2,3,False,False,2,4
+[],B,product,2,3,True,False,2,4
+[],B,product,3,4,False,False,0,
+[],B,product,3,4,True,False,0,
+[],B,reject,1,2,False,False,2,8
+[],B,reject,1,2,True,False,2,8
+[],B,reject,1,3,False,False,2,8
+[],B,reject,1,3,True,False,2,8
+[],B,reject,2,2,False,False,2,8
+[],B,reject,2,2,True,False,2,8
+[],B,reject,2,3,False,False,2,8
+[],B,reject,2,3,True,False,2,8
+[],B,reject,3,4,False,False,0,
+[],B,reject,3,4,True,False,0,
+[],C,product,1,2,False,False,2,4
+[],C,product,1,2,True,False,2,4
+[],C,product,1,3,False,False,2,4
+[],C,product,1,3,True,False,2,4
+[],C,product,2,2,False,False,2,4
+[],C,product,2,2,True,False,2,4
+[],C,product,2,3,False,False,2,4
+[],C,product,2,3,True,False,2,4
+[],C,product,3,4,False,False,0,
+[],C,product,3,4,True,False,0,
+[],C,reject,1,2,False,False,2,8
+[],C,reject,1,2,True,False,2,8
+[],C,reject,1,3,False,False,2,8
+[],C,reject,1,3,True,False,2,8
+[],C,reject,2,2,False,False,2,8
+[],C,reject,2,2,True,False,2,8
+[],C,reject,2,3,False,False,2,8
+[],C,reject,2,3,True,False,2,8
+[],C,reject,3,4,False,False,0,
+[],C,reject,3,4,True,False,0,
+[],D,product,1,2,False,False,2,8
+[],D,product,1,2,True,False,2,8
+[],D,product,1,3,False,False,2,8
+[],D,product,1,3,True,False,2,8
+[],D,product,2,2,False,False,2,8
+[],D,product,2,2,True,False,2,8
+[],D,product,2,3,False,False,2,8
+[],D,product,2,3,True,False,2,8
+[],D,product,3,4,False,False,0,
+[],D,product,3,4,True,False,0,
+[],D,reject,1,2,False,False,2,0
+[],D,reject,1,2,True,False,2,0
+[],D,reject,1,3,False,False,2,0
+[],D,reject,1,3,True,False,2,0
+[],D,reject,2,2,False,False,2,0
+[],D,reject,2,2,True,False,2,0
+[],D,reject,2,3,False,False,2,0
+[],D,reject,2,3,True,False,2,0
+[],D,reject,3,4,False,False,0,0
+[],D,reject,3,4,True,False,0,0
+"[""archive""]",A,product,1,2,False,False,2,9
+"[""archive""]",A,product,1,2,True,True,2,9
+"[""archive""]",A,product,1,3,False,False,2,9
+"[""archive""]",A,product,1,3,True,True,1,9
+"[""archive""]",A,product,2,2,False,False,2,9
+"[""archive""]",A,product,2,2,True,True,1,7
+"[""archive""]",A,product,2,3,False,False,2,9
+"[""archive""]",A,product,2,3,True,True,0,
+"[""archive""]",A,product,3,4,False,False,1,7
+"[""archive""]",A,product,3,4,True,True,0,
+"[""archive""]",A,reject,1,2,False,False,2,0
+"[""archive""]",A,reject,1,2,True,True,2,0
+"[""archive""]",A,reject,1,3,False,False,2,0
+"[""archive""]",A,reject,1,3,True,True,1,0
+"[""archive""]",A,reject,2,2,False,False,2,0
+"[""archive""]",A,reject,2,2,True,True,1,0
+"[""archive""]",A,reject,2,3,False,False,2,0
+"[""archive""]",A,reject,2,3,True,True,0,0
+"[""archive""]",A,reject,3,4,False,False,1,0
+"[""archive""]",A,reject,3,4,True,True,0,0
+"[""archive""]",B,product,1,2,False,False,2,4
+"[""archive""]",B,product,1,2,True,False,2,4
+"[""archive""]",B,product,1,3,False,False,2,4
+"[""archive""]",B,product,1,3,True,False,2,4
+"[""archive""]",B,product,2,2,False,False,2,4
+"[""archive""]",B,product,2,2,True,False,2,4
+"[""archive""]",B,product,2,3,False,False,2,4
+"[""archive""]",B,product,2,3,True,False,2,4
+"[""archive""]",B,product,3,4,False,False,0,
+"[""archive""]",B,product,3,4,True,False,0,
+"[""archive""]",B,reject,1,2,False,False,2,8
+"[""archive""]",B,reject,1,2,True,False,2,8
+"[""archive""]",B,reject,1,3,False,False,2,8
+"[""archive""]",B,reject,1,3,True,False,2,8
+"[""archive""]",B,reject,2,2,False,False,2,8
+"[""archive""]",B,reject,2,2,True,False,2,8
+"[""archive""]",B,reject,2,3,False,False,2,8
+"[""archive""]",B,reject,2,3,True,False,2,8
+"[""archive""]",B,reject,3,4,False,False,0,
+"[""archive""]",B,reject,3,4,True,False,0,
+"[""archive""]",C,product,1,2,False,False,2,4
+"[""archive""]",C,product,1,2,True,False,2,4
+"[""archive""]",C,product,1,3,False,False,2,4
+"[""archive""]",C,product,1,3,True,False,2,4
+"[""archive""]",C,product,2,2,False,False,2,4
+"[""archive""]",C,product,2,2,True,False,2,4
+"[""archive""]",C,product,2,3,False,False,2,4
+"[""archive""]",C,product,2,3,True,False,2,4
+"[""archive""]",C,product,3,4,False,False,0,
+"[""archive""]",C,product,3,4,True,False,0,
+"[""archive""]",C,reject,1,2,False,False,2,8
+"[""archive""]",C,reject,1,2,True,False,2,8
+"[""archive""]",C,reject,1,3,False,False,2,8
+"[""archive""]",C,reject,1,3,True,False,2,8
+"[""archive""]",C,reject,2,2,False,False,2,8
+"[""archive""]",C,reject,2,2,True,False,2,8
+"[""archive""]",C,reject,2,3,False,False,2,8
+"[""archive""]",C,reject,2,3,True,False,2,8
+"[""archive""]",C,reject,3,4,False,False,0,
+"[""archive""]",C,reject,3,4,True,False,0,
+"[""archive""]",D,product,1,2,False,False,2,8
+"[""archive""]",D,product,1,2,True,False,2,8
+"[""archive""]",D,product,1,3,False,False,2,8
+"[""archive""]",D,product,1,3,True,False,2,8
+"[""archive""]",D,product,2,2,False,False,2,8
+"[""archive""]",D,product,2,2,True,False,2,8
+"[""archive""]",D,product,2,3,False,False,2,8
+"[""archive""]",D,product,2,3,True,False,2,8
+"[""archive""]",D,product,3,4,False,False,0,
+"[""archive""]",D,product,3,4,True,False,0,
+"[""archive""]",D,reject,1,2,False,False,2,0
+"[""archive""]",D,reject,1,2,True,False,2,0
+"[""archive""]",D,reject,1,3,False,False,2,0
+"[""archive""]",D,reject,1,3,True,False,2,0
+"[""archive""]",D,reject,2,2,False,False,2,0
+"[""archive""]",D,reject,2,2,True,False,2,0
+"[""archive""]",D,reject,2,3,False,False,2,0
+"[""archive""]",D,reject,2,3,True,False,2,0
+"[""archive""]",D,reject,3,4,False,False,0,0
+"[""archive""]",D,reject,3,4,True,False,0,0
+"[""local""]",A,product,1,2,False,False,2,9
+"[""local""]",A,product,1,2,True,False,2,9
+"[""local""]",A,product,1,3,False,False,2,9
+"[""local""]",A,product,1,3,True,False,2,9
+"[""local""]",A,product,2,2,False,False,2,9
+"[""local""]",A,product,2,2,True,False,2,9
+"[""local""]",A,product,2,3,False,False,2,9
+"[""local""]",A,product,2,3,True,False,2,9
+"[""local""]",A,product,3,4,False,False,1,7
+"[""local""]",A,product,3,4,True,False,1,7
+"[""local""]",A,reject,1,2,False,False,2,0
+"[""local""]",A,reject,1,2,True,False,2,0
+"[""local""]",A,reject,1,3,False,False,2,0
+"[""local""]",A,reject,1,3,True,False,2,0
+"[""local""]",A,reject,2,2,False,False,2,0
+"[""local""]",A,reject,2,2,True,False,2,0
+"[""local""]",A,reject,2,3,False,False,2,0
+"[""local""]",A,reject,2,3,True,False,2,0
+"[""local""]",A,reject,3,4,False,False,1,0
+"[""local""]",A,reject,3,4,True,False,1,0
+"[""local""]",B,product,1,2,False,False,2,4
+"[""local""]",B,product,1,2,True,True,2,4
+"[""local""]",B,product,1,3,False,False,2,4
+"[""local""]",B,product,1,3,True,True,1,4
+"[""local""]",B,product,2,2,False,False,2,4
+"[""local""]",B,product,2,2,True,True,1,2
+"[""local""]",B,product,2,3,False,False,2,4
+"[""local""]",B,product,2,3,True,True,0,
+"[""local""]",B,product,3,4,False,False,0,
+"[""local""]",B,product,3,4,True,True,0,
+"[""local""]",B,reject,1,2,False,False,2,8
+"[""local""]",B,reject,1,2,True,True,2,8
+"[""local""]",B,reject,1,3,False,False,2,8
+"[""local""]",B,reject,1,3,True,True,1,8
+"[""local""]",B,reject,2,2,False,False,2,8
+"[""local""]",B,reject,2,2,True,True,1,4
+"[""local""]",B,reject,2,3,False,False,2,8
+"[""local""]",B,reject,2,3,True,True,0,
+"[""local""]",B,reject,3,4,False,False,0,
+"[""local""]",B,reject,3,4,True,True,0,
+"[""local""]",C,product,1,2,False,False,2,4
+"[""local""]",C,product,1,2,True,True,2,4
+"[""local""]",C,product,1,3,False,False,2,4
+"[""local""]",C,product,1,3,True,True,1,4
+"[""local""]",C,product,2,2,False,False,2,4
+"[""local""]",C,product,2,2,True,True,1,2
+"[""local""]",C,product,2,3,False,False,2,4
+"[""local""]",C,product,2,3,True,True,0,
+"[""local""]",C,product,3,4,False,False,0,
+"[""local""]",C,product,3,4,True,True,0,
+"[""local""]",C,reject,1,2,False,False,2,8
+"[""local""]",C,reject,1,2,True,True,2,8
+"[""local""]",C,reject,1,3,False,False,2,8
+"[""local""]",C,reject,1,3,True,True,1,5
+"[""local""]",C,reject,2,2,False,False,2,8
+"[""local""]",C,reject,2,2,True,True,1,4
+"[""local""]",C,reject,2,3,False,False,2,8
+"[""local""]",C,reject,2,3,True,True,0,
+"[""local""]",C,reject,3,4,False,False,0,
+"[""local""]",C,reject,3,4,True,True,0,
+"[""local""]",D,product,1,2,False,False,2,8
+"[""local""]",D,product,1,2,True,True,2,8
+"[""local""]",D,product,1,3,False,False,2,8
+"[""local""]",D,product,1,3,True,True,1,8
+"[""local""]",D,product,2,2,False,False,2,8
+"[""local""]",D,product,2,2,True,True,1,4
+"[""local""]",D,product,2,3,False,False,2,8
+"[""local""]",D,product,2,3,True,True,0,
+"[""local""]",D,product,3,4,False,False,0,
+"[""local""]",D,product,3,4,True,True,0,
+"[""local""]",D,reject,1,2,False,False,2,0
+"[""local""]",D,reject,1,2,True,True,2,0
+"[""local""]",D,reject,1,3,False,False,2,0
+"[""local""]",D,reject,1,3,True,True,1,0
+"[""local""]",D,reject,2,2,False,False,2,0
+"[""local""]",D,reject,2,2,True,True,1,0
+"[""local""]",D,reject,2,3,False,False,2,0
+"[""local""]",D,reject,2,3,True,True,0,0
+"[""local""]",D,reject,3,4,False,False,0,0
+"[""local""]",D,reject,3,4,True,True,0,0
+"[""archive"", ""local""]",A,product,1,2,False,False,2,9
+"[""archive"", ""local""]",A,product,1,2,True,True,2,9
+"[""archive"", ""local""]",A,product,1,3,False,False,2,9
+"[""archive"", ""local""]",A,product,1,3,True,True,1,9
+"[""archive"", ""local""]",A,product,2,2,False,False,2,9
+"[""archive"", ""local""]",A,product,2,2,True,True,1,7
+"[""archive"", ""local""]",A,product,2,3,False,False,2,9
+"[""archive"", ""local""]",A,product,2,3,True,True,0,
+"[""archive"", ""local""]",A,product,3,4,False,False,1,7
+"[""archive"", ""local""]",A,product,3,4,True,True,0,
+"[""archive"", ""local""]",A,reject,1,2,False,False,2,0
+"[""archive"", ""local""]",A,reject,1,2,True,True,2,0
+"[""archive"", ""local""]",A,reject,1,3,False,False,2,0
+"[""archive"", ""local""]",A,reject,1,3,True,True,1,0
+"[""archive"", ""local""]",A,reject,2,2,False,False,2,0
+"[""archive"", ""local""]",A,reject,2,2,True,True,1,0
+"[""archive"", ""local""]",A,reject,2,3,False,False,2,0
+"[""archive"", ""local""]",A,reject,2,3,True,True,0,0
+"[""archive"", ""local""]",A,reject,3,4,False,False,1,0
+"[""archive"", ""local""]",A,reject,3,4,True,True,0,0
+"[""archive"", ""local""]",B,product,1,2,False,False,2,4
+"[""archive"", ""local""]",B,product,1,2,True,True,2,4
+"[""archive"", ""local""]",B,product,1,3,False,False,2,4
+"[""archive"", ""local""]",B,product,1,3,True,True,1,4
+"[""archive"", ""local""]",B,product,2,2,False,False,2,4
+"[""archive"", ""local""]",B,product,2,2,True,True,1,2
+"[""archive"", ""local""]",B,product,2,3,False,False,2,4
+"[""archive"", ""local""]",B,product,2,3,True,True,0,
+"[""archive"", ""local""]",B,product,3,4,False,False,0,
+"[""archive"", ""local""]",B,product,3,4,True,True,0,
+"[""archive"", ""local""]",B,reject,1,2,False,False,2,8
+"[""archive"", ""local""]",B,reject,1,2,True,True,2,8
+"[""archive"", ""local""]",B,reject,1,3,False,False,2,8
+"[""archive"", ""local""]",B,reject,1,3,True,True,1,8
+"[""archive"", ""local""]",B,reject,2,2,False,False,2,8
+"[""archive"", ""local""]",B,reject,2,2,True,True,1,4
+"[""archive"", ""local""]",B,reject,2,3,False,False,2,8
+"[""archive"", ""local""]",B,reject,2,3,True,True,0,
+"[""archive"", ""local""]",B,reject,3,4,False,False,0,
+"[""archive"", ""local""]",B,reject,3,4,True,True,0,
+"[""archive"", ""local""]",C,product,1,2,False,False,2,4
+"[""archive"", ""local""]",C,product,1,2,True,True,2,4
+"[""archive"", ""local""]",C,product,1,3,False,False,2,4
+"[""archive"", ""local""]",C,product,1,3,True,True,1,4
+"[""archive"", ""local""]",C,product,2,2,False,False,2,4
+"[""archive"", ""local""]",C,product,2,2,True,True,1,2
+"[""archive"", ""local""]",C,product,2,3,False,False,2,4
+"[""archive"", ""local""]",C,product,2,3,True,True,0,
+"[""archive"", ""local""]",C,product,3,4,False,False,0,
+"[""archive"", ""local""]",C,product,3,4,True,True,0,
+"[""archive"", ""local""]",C,reject,1,2,False,False,2,8
+"[""archive"", ""local""]",C,reject,1,2,True,True,2,8
+"[""archive"", ""local""]",C,reject,1,3,False,False,2,8
+"[""archive"", ""local""]",C,reject,1,3,True,True,1,5
+"[""archive"", ""local""]",C,reject,2,2,False,False,2,8
+"[""archive"", ""local""]",C,reject,2,2,True,True,1,4
+"[""archive"", ""local""]",C,reject,2,3,False,False,2,8
+"[""archive"", ""local""]",C,reject,2,3,True,True,0,
+"[""archive"", ""local""]",C,reject,3,4,False,False,0,
+"[""archive"", ""local""]",C,reject,3,4,True,True,0,
+"[""archive"", ""local""]",D,product,1,2,False,False,2,8
+"[""archive"", ""local""]",D,product,1,2,True,True,2,8
+"[""archive"", ""local""]",D,product,1,3,False,False,2,8
+"[""archive"", ""local""]",D,product,1,3,True,True,1,8
+"[""archive"", ""local""]",D,product,2,2,False,False,2,8
+"[""archive"", ""local""]",D,product,2,2,True,True,1,4
+"[""archive"", ""local""]",D,product,2,3,False,False,2,8
+"[""archive"", ""local""]",D,product,2,3,True,True,0,
+"[""archive"", ""local""]",D,product,3,4,False,False,0,
+"[""archive"", ""local""]",D,product,3,4,True,True,0,
+"[""archive"", ""local""]",D,reject,1,2,False,False,2,0
+"[""archive"", ""local""]",D,reject,1,2,True,True,2,0
+"[""archive"", ""local""]",D,reject,1,3,False,False,2,0
+"[""archive"", ""local""]",D,reject,1,3,True,True,1,0
+"[""archive"", ""local""]",D,reject,2,2,False,False,2,0
+"[""archive"", ""local""]",D,reject,2,2,True,True,1,0
+"[""archive"", ""local""]",D,reject,2,3,False,False,2,0
+"[""archive"", ""local""]",D,reject,2,3,True,True,0,0
+"[""archive"", ""local""]",D,reject,3,4,False,False,0,0
+"[""archive"", ""local""]",D,reject,3,4,True,True,0,0

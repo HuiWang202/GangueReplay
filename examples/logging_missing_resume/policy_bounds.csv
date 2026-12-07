@@ -1,0 +1,6 @@
+node,scenario_id,opening_s,product_read_s,reject_read_s
+1,slow_reading,0,4,4
+1,slow_retrieval,0,2,2
+2,slow_reading,0,4,4
+3,slow_reading,0,4,4
+3,slow_retrieval,0,2,2
