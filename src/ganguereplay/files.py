@@ -62,7 +62,8 @@ def read_json(path):
 
 
 def write_json(path, value):
-    Path(path).write_text(json.dumps(value, indent=2, sort_keys=True, allow_nan=False) + "\n", encoding="utf-8")
+    content = json.dumps(value, indent=2, sort_keys=True, allow_nan=False)
+    Path(path).write_text(content + "\n", encoding="utf-8", newline="\n")
 
 
 @contextmanager
