@@ -1,0 +1,2 @@
+track_id,last_label,hits,last_capture_s,confirmed_ready_s,first_feasible_ready_s,status
+1,gangue,3,0.08,0.8,,too_late_even_if_idle

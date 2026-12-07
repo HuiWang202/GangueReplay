@@ -1,0 +1,4 @@
+frame,capture_s,raw_ready_s,tracker_ready_s,added_wait_s,status
+0,0.0,0.8,0.8,0.0,on_arrival
+1,0.04,0.05,0.8,0.75,buffered
+2,0.08,0.09,0.8,0.7100000000000001,buffered

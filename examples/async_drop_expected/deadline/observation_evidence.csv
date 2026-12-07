@@ -1,0 +1,4 @@
+object_id,frame,det_id,detected_label,capture_s,raw_ready_s,tracker_ready_s,observation_status,track_id,track_status,decision_s,available_at_decision,contact_s,contact_outcome,unique_contact_object_id,contact_candidate_ids
+G,0,d,gangue,0.0,0.8,,stale_frame,,,,,,,,[]
+G,1,d,gangue,0.04,0.05,0.05,tracked,1,reserved,0.6299999999999999,True,0.7999999999999999,new_target,G,"[""G""]"
+G,2,d,gangue,0.08,0.09,0.09,tracked,1,reserved,0.6299999999999999,True,0.7999999999999999,new_target,G,"[""G""]"
