@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ganguereplay"
+version = "0.25.0"
+description = "Offline replay for timing and target selection in robotic coal–gangue sorting"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+
+[project.scripts]
+ganguereplay = "ganguereplay.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

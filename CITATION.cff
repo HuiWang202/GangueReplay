@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this version of GangueReplay when reporting a replay experiment."
+title: "GangueReplay"
+type: software
+version: 0.25.0
+authors:
+  - name: "GangueReplay contributors"
+license: MIT
