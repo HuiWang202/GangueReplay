@@ -1,0 +1,4 @@
+cycle_id,samples,span_s,peak_abs_a,peak_to_peak_a,net_energy_j,max_observed_gap_s,gap_limit_s,energy_status,energy_scope,import_j,return_j
+with-watts,3,0.1,20.0,10.0,15.0,0.05,0.25,complete,sample_span,15.0,0.0
+current-only,3,0.09999999999999998,19.0,8.0,,0.04999999999999999,0.25,missing_power,sample_span,,
+long-gap,2,10.0,1.0,0.0,,10.0,0.25,gap_exceeds_limit,sample_span,,

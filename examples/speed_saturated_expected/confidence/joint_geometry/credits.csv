@@ -1,0 +1,2 @@
+reservation_number,track_id,object_id,passage_s,contact_s,object_x_m,gate_low_m,gate_high_m
+1,1,B,-0.1,0.7,2.0,1.95,2.05

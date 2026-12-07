@@ -1,0 +1,9 @@
+cycle_id,t_s,current_a,active_power_w
+with-watts,0.00,10,100
+with-watts,0.05,20,200
+with-watts,0.10,10,100
+current-only,0.20,12,
+current-only,0.25,19,
+current-only,0.30,11,
+long-gap,0.00,1,100
+long-gap,10.00,1,100

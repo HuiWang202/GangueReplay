@@ -1,0 +1,7 @@
+{
+  "compare_association": true,
+  "kind": "synthetic",
+  "objects_per_scene": 80,
+  "seeds": 20,
+  "version": "0.25.0"
+}
