@@ -1,0 +1,117 @@
+{
+  "attainable_mass_ranges": {
+    "non_target_reject_mass_fraction": [
+      [
+        "200/401",
+        "200/401"
+      ]
+    ],
+    "product_target_mass_share": [
+      [
+        "100/167",
+        "100/167"
+      ]
+    ],
+    "reject_target_mass_share": [
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "target_reject_mass_fraction": [
+      [
+        "2/5",
+        "2/5"
+      ]
+    ]
+  },
+  "bounds": {
+    "non_target_reject_count_fraction": {
+      "lower": "1/3",
+      "undefined_possible": false,
+      "upper": "1/3"
+    },
+    "non_target_reject_mass_fraction": {
+      "lower": "200/401",
+      "undefined_possible": false,
+      "upper": "200/401"
+    },
+    "product_target_mass_share": {
+      "lower": "100/167",
+      "undefined_possible": false,
+      "upper": "100/167"
+    },
+    "reject_target_mass_share": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "1/2"
+    },
+    "target_reject_count_fraction": {
+      "lower": "3/4",
+      "undefined_possible": false,
+      "upper": "3/4"
+    },
+    "target_reject_mass_fraction": {
+      "lower": "2/5",
+      "undefined_possible": false,
+      "upper": "2/5"
+    }
+  },
+  "budget": 100000,
+  "cohort_objects": 7,
+  "event_only_bounds": {
+    "non_target_reject_count_fraction": {
+      "lower": "1/3",
+      "undefined_possible": false,
+      "upper": "2/3"
+    },
+    "non_target_reject_mass_fraction": {
+      "lower": "400/803",
+      "undefined_possible": false,
+      "upper": "503/803"
+    },
+    "product_target_mass_share": {
+      "lower": "600/1003",
+      "undefined_possible": false,
+      "upper": "701/1001"
+    },
+    "reject_target_mass_share": {
+      "lower": "300/803",
+      "undefined_possible": false,
+      "upper": "401/801"
+    },
+    "target_reject_count_fraction": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "3/4"
+    },
+    "target_reject_mass_fraction": {
+      "lower": "300/1001",
+      "undefined_possible": false,
+      "upper": "401/1001"
+    }
+  },
+  "feasible_assignments": 1,
+  "incoming_kg_bounds": [
+    "18",
+    "451/25"
+  ],
+  "mass_model": "independent_closed_intervals",
+  "missing_weight_ids": [],
+  "net_intervals_kg": {
+    "product_kg": [
+      "501/50",
+      "501/50"
+    ],
+    "reject_kg": [
+      "8",
+      "8"
+    ]
+  },
+  "peak_states": 1,
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "source": "Synthetic paired net weights for mass_precision",
+  "status": "feasible",
+  "transitions": 4,
+  "unit": "kg"
+}

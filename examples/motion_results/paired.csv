@@ -1,0 +1,5 @@
+delay_ms,cases,nominal_contacts,feedback_contacts,feedback_reservations,feedback_only,nominal_only
+0,40,14,28,40,14,0
+25,40,14,28,40,14,0
+75,40,14,28,40,14,0
+150,40,14,0,0,0,14

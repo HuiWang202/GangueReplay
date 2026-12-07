@@ -1,0 +1,12 @@
+{
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "source": "Synthetic paired net weights for mass_precision",
+  "reject_kg": [
+    "8.00",
+    "8.00"
+  ],
+  "product_kg": [
+    "10.02",
+    "10.02"
+  ]
+}

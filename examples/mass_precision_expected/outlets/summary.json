@@ -1,0 +1,106 @@
+{
+  "cohort_objects": 7,
+  "distinct_events": 8,
+  "duplicate_rows": 1,
+  "evidence": "supplied_terminal_outlet_events",
+  "non_target": {
+    "cohort_objects": 3,
+    "conflicting_objects": 0,
+    "count_reject_fraction": {
+      "lower": 0.3333333333333333,
+      "point": null,
+      "upper": 0.6666666666666666
+    },
+    "mass": {
+      "product_kg": null,
+      "product_kg_bounds": [
+        "3",
+        "3"
+      ],
+      "reject_fraction": {
+        "lower": 0.49813200498132004,
+        "point": null,
+        "upper": 0.6264009962640099
+      },
+      "reject_fraction_exact": {
+        "lower": "400/803",
+        "upper": "503/803"
+      },
+      "reject_kg": null,
+      "reject_kg_bounds": [
+        "4",
+        "4"
+      ],
+      "status": "bounded",
+      "total_kg": null,
+      "total_kg_bounds": [
+        "801/100",
+        "803/100"
+      ],
+      "unresolved_kg": null,
+      "unresolved_kg_bounds": [
+        "101/100",
+        "103/100"
+      ],
+      "weighed_objects": 3
+    },
+    "product_objects": 1,
+    "reject_objects": 1,
+    "unknown_only_objects": 0,
+    "unobserved_objects": 1,
+    "unresolved_objects": 1
+  },
+  "raw_event_rows": 9,
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "target": {
+    "cohort_objects": 4,
+    "conflicting_objects": 1,
+    "count_reject_fraction": {
+      "lower": 0.5,
+      "point": null,
+      "upper": 0.75
+    },
+    "mass": {
+      "product_kg": null,
+      "product_kg_bounds": [
+        "6",
+        "6"
+      ],
+      "reject_fraction": {
+        "lower": 0.2997002997002997,
+        "point": null,
+        "upper": 0.4005994005994006
+      },
+      "reject_fraction_exact": {
+        "lower": "300/1001",
+        "upper": "401/1001"
+      },
+      "reject_kg": null,
+      "reject_kg_bounds": [
+        "3",
+        "3"
+      ],
+      "status": "bounded",
+      "total_kg": null,
+      "total_kg_bounds": [
+        "999/100",
+        "1001/100"
+      ],
+      "unresolved_kg": null,
+      "unresolved_kg_bounds": [
+        "99/100",
+        "101/100"
+      ],
+      "weighed_objects": 4
+    },
+    "product_objects": 1,
+    "reject_objects": 2,
+    "unknown_only_objects": 0,
+    "unobserved_objects": 0,
+    "unresolved_objects": 1
+  },
+  "target_labels": [
+    "gangue",
+    "debris"
+  ]
+}
