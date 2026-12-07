@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ganguereplay"
 version = "0.25.0"
+authors = [{name = "Hui Wang", email = "huiwang202612@163.com"}]
 description = "Offline replay for timing and target selection in robotic coal–gangue sorting"
 requires-python = ">=3.10"
 readme = "README.md"

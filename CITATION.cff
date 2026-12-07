@@ -4,5 +4,8 @@ title: "GangueReplay"
 type: software
 version: 0.25.0
 authors:
-  - name: "GangueReplay contributors"
+  - given-names: "Hui"
+    family-names: "Wang"
+    affiliation: "College of Computer Science and Technology (College of Data Science), Taiyuan University of Technology, Taiyuan, Shanxi"
+    email: "huiwang202612@163.com"
 license: MIT

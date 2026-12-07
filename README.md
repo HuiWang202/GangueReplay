@@ -6,6 +6,14 @@ The outlet review commands connect the replay to the independently observed bin 
 
 本轮支持同一台秤中途重新去皮。去皮前后的砝码各约束本段读数，一批物料可以跨段。下方示例用同一份交班日志比较两份清单，并给出每个可达差值对应的零点修正量。
 
+## Author and citation
+
+**Hui Wang**  
+College of Computer Science and Technology (College of Data Science), Taiyuan University of Technology, Taiyuan, Shanxi  
+<huiwang202612@163.com>
+
+To cite GangueReplay, use the author and version listed in [CITATION.cff](CITATION.cff).
+
 ## Audit a documented tare reset
 
 A scale may serve several batches before and after the operator re-zeros it. Group each physical piece reading by its recorded tare session. The same scale identifier may appear in both sessions. One batch may contain pieces from both. A standard constrains only the session in which it was weighed. Use the scale log to assign session IDs. An unexplained difference between standards is insufficient evidence of a reset.
