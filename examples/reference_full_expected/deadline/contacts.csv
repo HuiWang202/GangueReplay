@@ -1,0 +1,3 @@
+track_id,object_id,true_label,outcome,candidate_ids,belt_position_m,reference_x_m,residual_x_m,residual_y_m
+2,A,gangue,new_target,"[""A""]",2.25,2.0,0.0,1.3877787807814457e-17
+1,B,gangue,new_target,"[""B""]",3.0,2.0,0.0,0.0

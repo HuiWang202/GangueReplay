@@ -1,0 +1,2 @@
+reservation_number,track_id,contact_s,support,left_reading_s,right_reading_s,position_low_m,position_high_m,status,possible_ids,always_in_gate_ids,identified_id
+1,1,0.7,gap,0.5,0.9,2.5,3.5,unresolved,"[""B""]",[],

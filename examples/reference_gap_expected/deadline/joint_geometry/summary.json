@@ -1,0 +1,16 @@
+{
+  "coordinate_denominator": "77371252455336267181195264",
+  "distinct_conflicts": 0,
+  "individually_confirmed_targets": 1,
+  "input_sha256": "072d8875e368e5a4216dc9330bd936d34225486471440e830489bed978b1e102",
+  "matching_upper": 2,
+  "maximum_upper": 2,
+  "node_limit": 512,
+  "nodes_examined": 1,
+  "reference_targets": 2,
+  "relaxed_upper": 2,
+  "reservations": 2,
+  "scope": "maximum_distinct_target_credits_on_one_forward_completion",
+  "status": "maximum_proved",
+  "witnessed_targets": 2
+}

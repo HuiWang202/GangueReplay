@@ -1,0 +1,16 @@
+{
+  "identified_target_lower": 0,
+  "lower_fraction": 0.0,
+  "matching_target_upper": 1,
+  "objects_clearance_uncertain": 0,
+  "objects_cleared_by_end": 2,
+  "objects_not_cleared_by_end": 0,
+  "possible_target_upper": 1,
+  "reference_objects": 2,
+  "reference_targets": 2,
+  "reservations": 1,
+  "scope": "distinct_geometric_target_matches_in_recorded_reservations",
+  "unresolved_reservations": 1,
+  "upper_fraction": 0.5,
+  "upper_method": "matching_and_chronological_outer_bound"
+}
