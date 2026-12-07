@@ -1,0 +1,37 @@
+node,action,object_id,source_id,compatible_scenarios,worst_remaining_s,max_remaining_checks,conclusion,armed_sources,captures_left,max_remaining_captures,setup_bound_s,record_bound_s,timing_observation
+1,inspect,D,local,"[""condition_1"", ""condition_2"", ""condition_3""]",43/2,3,,[],1,1,0,0,total
+2,inspect,A,local,"[""condition_1"", ""condition_2"", ""condition_3""]",17,2,,[],1,0,0,0,total
+3,inspect,C,station3,"[""condition_1"", ""condition_2""]",31/2,2,,[],1,1,0,1/2,components
+4,inspect,A,local,"[""condition_1""]",13,2,,[],1,0,0,0,total
+5,conclusion,,,"[""condition_1"", ""condition_2"", ""condition_3""]",0,0,at_or_below_limit,[],1,0,,,
+6,conclusion,,,"[""condition_2"", ""condition_3""]",0,0,at_or_below_limit,[],1,0,,,
+7,conclusion,,,"[""condition_2""]",0,0,at_or_below_limit,[],1,0,,,
+8,inspect,C,station3,"[""condition_1"", ""condition_2"", ""condition_3""]",15,1,,[],1,0,0,0,total
+9,inspect,C,station3,"[""condition_1"", ""condition_3""]",10,1,,[],1,0,0,0,total
+10,inspect,C,station3,"[""condition_3""]",10,1,,[],1,0,0,0,total
+11,conclusion,,,"[""condition_1"", ""condition_2"", ""condition_3""]",0,0,above_limit,[],1,0,,,
+12,conclusion,,,"[""condition_1"", ""condition_3""]",0,0,above_limit,[],1,0,,,
+13,conclusion,,,"[""condition_1""]",0,0,above_limit,[],1,0,,,
+14,conclusion,,,"[""condition_1"", ""condition_2""]",0,0,above_limit,"[""station3""]",0,0,,,
+15,conclusion,,,"[""condition_2""]",0,0,above_limit,"[""station3""]",0,0,,,
+16,inspect,B,station3,"[""condition_1""]",5,1,,"[""station3""]",0,0,0,0,total
+17,inspect,A,local,"[""condition_1"", ""condition_2""]",7,1,,"[""station3""]",0,0,0,0,total
+18,inspect,A,local,"[""condition_2""]",4,1,,"[""station3""]",0,0,0,0,total
+19,inspect,C,station3,"[""condition_1""]",10,1,,[],1,0,0,0,total
+20,conclusion,,,"[""condition_1"", ""condition_2"", ""condition_3""]",0,0,above_limit,[],1,0,,,
+21,conclusion,,,"[""condition_2""]",0,0,above_limit,[],1,0,,,
+22,conclusion,,,"[""condition_1"", ""condition_2"", ""condition_3""]",0,0,at_or_below_limit,[],1,0,,,
+23,conclusion,,,"[""condition_1"", ""condition_3""]",0,0,above_limit,[],1,0,,,
+24,conclusion,,,"[""condition_1"", ""condition_3""]",0,0,at_or_below_limit,[],1,0,,,
+25,conclusion,,,"[""condition_3""]",0,0,above_limit,[],1,0,,,
+26,conclusion,,,"[""condition_3""]",0,0,at_or_below_limit,[],1,0,,,
+27,conclusion,,,"[""condition_1""]",0,0,above_limit,"[""station3""]",0,0,,,
+28,conclusion,,,"[""condition_1""]",0,0,at_or_below_limit,"[""station3""]",0,0,,,
+29,conclusion,,,"[""condition_1"", ""condition_2""]",0,0,at_or_below_limit,"[""station3""]",0,0,,,
+30,conclusion,,,"[""condition_1""]",0,0,at_or_below_limit,"[""station3""]",0,0,,,
+31,conclusion,,,"[""condition_1"", ""condition_2""]",0,0,above_limit,"[""station3""]",0,0,,,
+32,conclusion,,,"[""condition_1""]",0,0,above_limit,"[""station3""]",0,0,,,
+33,conclusion,,,"[""condition_2""]",0,0,at_or_below_limit,"[""station3""]",0,0,,,
+34,conclusion,,,"[""condition_2""]",0,0,above_limit,"[""station3""]",0,0,,,
+35,conclusion,,,"[""condition_1""]",0,0,above_limit,[],1,0,,,
+36,conclusion,,,"[""condition_1""]",0,0,at_or_below_limit,[],1,0,,,

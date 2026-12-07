@@ -1,0 +1,10 @@
+{
+  "cases": 24,
+  "comparator": "scipy.optimize.milp",
+  "integer_solves": 144,
+  "interval_endpoints": 288,
+  "kind": "synthetic_complete_batch",
+  "max_objects": 70,
+  "min_objects": 24,
+  "scipy": "1.17.0"
+}

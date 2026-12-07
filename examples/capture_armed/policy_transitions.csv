@@ -1,0 +1,31 @@
+node,outlet,compatible_scenarios,max_opening_s,max_reading_s,max_step_s,next_node,worst_within_class_s,max_clip_s
+1,product,"[""slow_reading""]",1,4,23/4,2,39/4,5
+1,product,"[""slow_reading"", ""slow_retrieval""]",1,2,15/4,3,31/4,3
+1,product,"[""slow_retrieval""]",3,2,23/4,4,31/4,5
+1,reject,"[""slow_reading""]",1,4,23/4,5,43/4,5
+1,reject,"[""slow_reading"", ""slow_retrieval""]",1,2,15/4,6,47/4,3
+1,reject,"[""slow_retrieval""]",3,2,23/4,7,39/4,5
+2,product,"[""slow_reading""]",,,4,8,4,4
+2,reject,"[""slow_reading""]",,,4,9,4,4
+3,product,"[""slow_reading"", ""slow_retrieval""]",,,2,10,2,2
+3,product,"[""slow_reading""]",,,4,8,4,4
+3,reject,"[""slow_reading"", ""slow_retrieval""]",,,2,11,2,2
+3,reject,"[""slow_reading""]",,,4,9,4,4
+4,product,"[""slow_retrieval""]",,,2,12,2,2
+4,reject,"[""slow_retrieval""]",,,2,13,2,2
+5,product,"[""slow_reading""]",,,5,14,5,5
+5,reject,"[""slow_reading""]",,,5,15,5,5
+6,product,"[""slow_reading"", ""slow_retrieval""]",,,2,16,6,2
+6,product,"[""slow_reading""]",,,4,17,8,4
+6,reject,"[""slow_reading"", ""slow_retrieval""]",,,2,18,2,2
+6,reject,"[""slow_reading""]",,,4,19,4,4
+7,product,"[""slow_retrieval""]",,,2,20,4,2
+7,reject,"[""slow_retrieval""]",,,2,21,2,2
+16,product,"[""slow_reading"", ""slow_retrieval""]",,,2,22,2,2
+16,product,"[""slow_reading""]",,,4,23,4,4
+16,reject,"[""slow_reading"", ""slow_retrieval""]",,,2,24,2,2
+16,reject,"[""slow_reading""]",,,4,25,4,4
+17,product,"[""slow_reading""]",,,4,23,4,4
+17,reject,"[""slow_reading""]",,,4,25,4,4
+20,product,"[""slow_retrieval""]",,,2,26,2,2
+20,reject,"[""slow_retrieval""]",,,2,27,2,2

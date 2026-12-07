@@ -1,0 +1,26 @@
+{
+  "equal_mass_stress": {
+    "cohort_objects": 60,
+    "feasible_assignments": 118264581564861424,
+    "peak_states": 31,
+    "transitions": 1920
+  },
+  "mixed": {
+    "cases": 192,
+    "enumerated": 5531,
+    "feasible_cases": 162,
+    "infeasible_cases": 30,
+    "inferred_cases": 122,
+    "tighter_cases": 145,
+    "verified_endpoint_witnesses": 1746
+  },
+  "seven_piece": {
+    "cases": 768,
+    "enumerated": 13122,
+    "feasible_cases": 586,
+    "infeasible_cases": 182,
+    "inferred_cases": 312,
+    "tighter_cases": 435,
+    "verified_endpoint_witnesses": 7032
+  }
+}
