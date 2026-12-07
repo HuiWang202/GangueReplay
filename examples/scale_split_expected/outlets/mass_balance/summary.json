@@ -1,0 +1,187 @@
+{
+  "attainable_mass_ranges": {
+    "non_target_reject_mass_fraction": [
+      [
+        "200/401",
+        "200/401"
+      ],
+      [
+        "5/8",
+        "5/8"
+      ]
+    ],
+    "product_target_mass_share": [
+      [
+        "100/167",
+        "100/167"
+      ],
+      [
+        "349/499",
+        "349/499"
+      ]
+    ],
+    "reject_target_mass_share": [
+      [
+        "3/8",
+        "3/8"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "target_reject_mass_fraction": [
+      [
+        "150/499",
+        "150/499"
+      ],
+      [
+        "2/5",
+        "2/5"
+      ]
+    ]
+  },
+  "bounds": {
+    "non_target_reject_count_fraction": {
+      "lower": "1/3",
+      "undefined_possible": false,
+      "upper": "2/3"
+    },
+    "non_target_reject_mass_fraction": {
+      "lower": "200/401",
+      "undefined_possible": false,
+      "upper": "5/8"
+    },
+    "product_target_mass_share": {
+      "lower": "100/167",
+      "undefined_possible": false,
+      "upper": "349/499"
+    },
+    "reject_target_mass_share": {
+      "lower": "3/8",
+      "undefined_possible": false,
+      "upper": "1/2"
+    },
+    "target_reject_count_fraction": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "3/4"
+    },
+    "target_reject_mass_fraction": {
+      "lower": "150/499",
+      "undefined_possible": false,
+      "upper": "2/5"
+    }
+  },
+  "budget": 100000,
+  "check_ids": [],
+  "checked_correction_kg": [
+    "-1/50",
+    "1/50"
+  ],
+  "cohort_objects": 7,
+  "correction_constraints": [
+    {
+      "correction_kg": [
+        "-1/50",
+        "1/50"
+      ],
+      "id": "scale-A",
+      "kind": "declared_scale"
+    },
+    {
+      "correction_kg": [
+        "-1/50",
+        "1/50"
+      ],
+      "id": "C3",
+      "kind": "absolute_piece_mass"
+    },
+    {
+      "correction_kg": [
+        "-1/50",
+        "1/50"
+      ],
+      "id": "G4",
+      "kind": "absolute_piece_mass"
+    }
+  ],
+  "correction_sign": "true = indicated + correction + residual",
+  "event_only_bounds": {
+    "non_target_reject_count_fraction": {
+      "lower": "1/3",
+      "undefined_possible": false,
+      "upper": "2/3"
+    },
+    "non_target_reject_mass_fraction": {
+      "lower": "100/201",
+      "undefined_possible": false,
+      "upper": "42/67"
+    },
+    "product_target_mass_share": {
+      "lower": "150/251",
+      "undefined_possible": false,
+      "upper": "117/167"
+    },
+    "reject_target_mass_share": {
+      "lower": "25/67",
+      "undefined_possible": false,
+      "upper": "201/401"
+    },
+    "target_reject_count_fraction": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "3/4"
+    },
+    "target_reject_mass_fraction": {
+      "lower": "50/167",
+      "undefined_possible": false,
+      "upper": "67/167"
+    }
+  },
+  "feasible_assignments": 2,
+  "feasible_correction_ranges_kg": [
+    [
+      "-1/50",
+      "-1/50"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "incoming_kg_bounds": [
+    "899/50",
+    "903/50"
+  ],
+  "input_conflict": null,
+  "input_correction_kg": [
+    "-1/50",
+    "1/50"
+  ],
+  "mass_model": "shared_additive_correction",
+  "missing_weight_ids": [],
+  "net_intervals_kg": {
+    "reject_kg": [
+      "8",
+      "8"
+    ]
+  },
+  "peak_states": 2,
+  "prior_correction_kg": [
+    "-1/50",
+    "1/50"
+  ],
+  "repeatability_kg": "0",
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "scale_id": "scale-A",
+  "scale_object_ids": [
+    "C3",
+    "G4"
+  ],
+  "scale_source": "Synthetic scale A, same session and tare",
+  "source": "Synthetic independently tared bin readings",
+  "status": "feasible",
+  "transitions": 6,
+  "unit": "kg"
+}

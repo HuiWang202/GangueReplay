@@ -1,0 +1,6 @@
+{
+  "kind": "synthetic",
+  "base": "mass_boundary",
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "description": "Same seven pieces, detections, outlet tags and per-piece absolute limits as mass_boundary. Declared scale correction, check standard and bin readings are hypothetical."
+}

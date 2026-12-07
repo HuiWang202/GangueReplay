@@ -1,0 +1,7 @@
+track_id,last_label,hits,last_capture_s,confirmed_ready_s,first_feasible_ready_s,status
+1,gangue,2,0.04,0.055,0.055,reserved
+2,gangue,2,1.24,1.255,1.255,reserved
+3,gangue,2,3.64,3.655,3.655,reserved
+4,gangue,2,4.84,4.855,4.855,reserved
+5,coal,2,6.04,,,pass_class
+6,coal,2,7.24,,,pass_class

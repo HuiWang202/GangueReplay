@@ -1,0 +1,15 @@
+step,scenario_id,object_id,source_id,elapsed_before_s,opening_s,product_read_s,reject_read_s,worst_remaining_s,worst_finish_s,critical_outlet
+1,station_1,C,local,0,0,1,5,10,10,reject
+1,station_2,C,local,0,0,5,4,10,10,product
+2,station_1,D,local,1,0,5,5,5,6,product
+2,station_2,D,local,5,0,1,5,5,10,reject
+3,station_1,A,archive,5,1,4,1,5,10,product
+3,station_2,A,archive,4,3,3,2,6,10,product
+4,station_1,,,6,,,,0,6,
+4,station_2,,,6,,,,0,6,
+5,station_1,,,6,,,,0,6,
+5,station_2,,,10,,,,0,10,
+6,station_1,,,10,,,,0,10,
+6,station_2,,,10,,,,0,10,
+7,station_1,,,7,,,,0,7,
+7,station_2,,,9,,,,0,9,

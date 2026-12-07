@@ -1,0 +1,8 @@
+run_id,object_id,label,is_target,mass_kg,outlet_status,distinct_events,raw_rows,event_ids,mass_low_kg,mass_high_kg,mass_source,scale_id,indicated_mass_kg,effective_low_kg,effective_high_kg,geometry_confidence,geometry_deadline,geometry_travel
+SYNTHETIC-OUTLET-01,G1,gangue,True,6.0,product,2,2,"[""e01"", ""e02""]",6,6,,,,6,6,recovered,recovered,recovered
+SYNTHETIC-OUTLET-01,G2,gangue,True,2.0,reject,1,2,"[""e03""]",2,2,,,,2,2,recovered,recovered,recovered
+SYNTHETIC-OUTLET-01,G3,gangue,True,1.0,reject,1,1,"[""e04""]",1,1,,,,1,1,missed,missed,missed
+SYNTHETIC-OUTLET-01,G4,gangue,True,1.0,conflict,2,2,"[""e05"", ""e06""]",49/50,51/50,Synthetic per-piece tolerance,scale-A,1,49/50,51/50,recovered,recovered,recovered
+SYNTHETIC-OUTLET-01,C1,coal,False,4.0,reject,1,1,"[""e07""]",4,4,,,,4,4,non_target_contact,non_target_contact,non_target_contact
+SYNTHETIC-OUTLET-01,C2,coal,False,3.0,product,1,1,"[""e08""]",3,3,,,,3,3,non_target_untouched,non_target_untouched,non_target_untouched
+SYNTHETIC-OUTLET-01,C3,coal,False,1.02,unobserved,0,0,[],1,26/25,Synthetic per-piece tolerance,scale-A,51/50,1,26/25,non_target_untouched,non_target_untouched,non_target_untouched
