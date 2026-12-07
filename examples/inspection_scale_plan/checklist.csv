@@ -1,0 +1,4 @@
+step,action,object_id,if_product,if_reject,conclusion,feasible_assignments,lower_target_fraction,upper_target_fraction,empty_product_possible
+1,inspect,C3,2,3,,2,100/167,349/499,False
+2,conclusion,,,,at_or_below_limit,1,100/167,100/167,False
+3,conclusion,,,,above_limit,1,349/499,349/499,False

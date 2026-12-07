@@ -1,0 +1,16 @@
+{
+  "acquisition_order": [
+    "reference_before",
+    "device",
+    "reference_after"
+  ],
+  "anchor_stride": 10,
+  "count": 81,
+  "kind": "measured_same_host_clock_reads",
+  "local_clock": "CLOCK_MONOTONIC_RAW",
+  "os": "Linux",
+  "python": "3.12.16",
+  "reference_clock": "CLOCK_MONOTONIC",
+  "requested_interval_s": 0.05,
+  "units": "nanoseconds relative to the first read of each clock"
+}

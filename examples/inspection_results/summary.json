@@ -1,0 +1,81 @@
+{
+  "by_model": {
+    "common_scale": {
+      "adaptive_better": 0,
+      "cases": 108,
+      "feasible_routings": 270,
+      "statuses": {
+        "decided": 34,
+        "infeasible": 36,
+        "plan_found": 31,
+        "unresolvable_by_outlet_checks": 7
+      },
+      "tree_leaves": 136,
+      "tree_nodes": 207
+    },
+    "fixed": {
+      "adaptive_better": 0,
+      "cases": 192,
+      "feasible_routings": 918,
+      "statuses": {
+        "decided": 87,
+        "infeasible": 10,
+        "plan_found": 68,
+        "unresolvable_by_outlet_checks": 27
+      },
+      "tree_leaves": 294,
+      "tree_nodes": 433
+    },
+    "intervals": {
+      "adaptive_better": 0,
+      "cases": 108,
+      "feasible_routings": 249,
+      "statuses": {
+        "decided": 46,
+        "infeasible": 21,
+        "plan_found": 36,
+        "unresolvable_by_outlet_checks": 5
+      },
+      "tree_leaves": 146,
+      "tree_nodes": 210
+    }
+  },
+  "reweigh_checks": 4,
+  "six_piece_example": {
+    "adaptive_depth": 2,
+    "checked_fixed_pairs": 6,
+    "checked_leaves": 4,
+    "checked_nodes": 7,
+    "fixed_checks": 3,
+    "minimum_fixed_sets": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "routes": 8,
+    "state_evaluations": 19,
+    "status": "plan_found",
+    "threshold_bands": 9,
+    "threshold_probes": 17
+  },
+  "total": {
+    "adaptive_better": 0,
+    "cases": 408,
+    "feasible_routings": 1437,
+    "statuses": {
+      "decided": 167,
+      "infeasible": 67,
+      "plan_found": 135,
+      "unresolvable_by_outlet_checks": 39
+    },
+    "tree_leaves": 576,
+    "tree_nodes": 850
+  }
+}

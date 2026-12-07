@@ -1,0 +1,14 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Synthetic half-second recording cap per request",
+  "sources": {
+    "local": {
+      "setup_s": 0,
+      "record_s": "1/2"
+    },
+    "station3": {
+      "setup_s": 0,
+      "record_s": "1/2"
+    }
+  }
+}

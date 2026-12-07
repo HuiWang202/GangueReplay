@@ -1,0 +1,4 @@
+step,object_id,outlet,source_id,start_s,ready_s,end_s,gap_s,opening_s,allowed_opening_s,reading_s,allowed_reading_s,opening_overrun_s,reading_overrun_s,cumulative_work_s
+1,B,reject,local,0,3,5,0,3,3,2,2,0,0,5
+2,C,product,local,7,7,9,2,0,0,2,2,0,0,7
+3,D,reject,local,9,9,11,0,0,0,2,2,0,0,9

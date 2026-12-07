@@ -1,0 +1,78 @@
+{
+  "balance_budget": 100000,
+  "comparison": "<=",
+  "detail": null,
+  "eligible_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+  ],
+  "evaluated_states": 3,
+  "limit": "13/20",
+  "metric": "product_target_mass_share",
+  "minimum_worst_case_checks": 1,
+  "plan_budget": 512,
+  "reviewed": {},
+  "root": {
+    "bounds": {
+      "lower": "100/167",
+      "undefined_possible": false,
+      "upper": "349/499"
+    },
+    "feasible_assignments": 2,
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  },
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "status": "plan_found",
+  "target_labels": [
+    "gangue",
+    "debris"
+  ],
+  "tree": {
+    "bounds": {
+      "lower": "100/167",
+      "undefined_possible": false,
+      "upper": "349/499"
+    },
+    "branches": {
+      "product": {
+        "bounds": {
+          "lower": "100/167",
+          "undefined_possible": false,
+          "upper": "100/167"
+        },
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "possible_outcomes": [
+          "at_or_below_limit"
+        ]
+      },
+      "reject": {
+        "bounds": {
+          "lower": "349/499",
+          "undefined_possible": false,
+          "upper": "349/499"
+        },
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "possible_outcomes": [
+          "above_limit"
+        ]
+      }
+    },
+    "feasible_assignments": 2,
+    "kind": "inspect",
+    "object_id": "C3",
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  }
+}

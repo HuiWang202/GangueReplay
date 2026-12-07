@@ -1,0 +1,119 @@
+{
+  "balance_budget": 100000,
+  "comparison": "<=",
+  "detail": {
+    "bounds": {
+      "lower": "295/501",
+      "undefined_possible": false,
+      "upper": "305/501"
+    },
+    "eligible_signature": {
+      "C1": "reject",
+      "C2": "product",
+      "C3": "product",
+      "G1": "product",
+      "G2": "reject",
+      "G3": "reject",
+      "G4": "reject"
+    },
+    "endpoints": [
+      {
+        "denominator": 501,
+        "endpoint": "lower",
+        "metric": "product_target_mass_share",
+        "numerator": 295,
+        "object_masses_kg": {
+          "C1": "4",
+          "C2": "31/10",
+          "C3": "51/50",
+          "G1": "59/10",
+          "G2": "2",
+          "G3": "1",
+          "G4": "1"
+        },
+        "product_kg": "501/50",
+        "reject_kg": "8",
+        "rejected_ids": [
+          "C1",
+          "G2",
+          "G3",
+          "G4"
+        ]
+      },
+      {
+        "denominator": 501,
+        "endpoint": "upper",
+        "metric": "product_target_mass_share",
+        "numerator": 305,
+        "object_masses_kg": {
+          "C1": "4",
+          "C2": "291/100",
+          "C3": "101/100",
+          "G1": "61/10",
+          "G2": "2",
+          "G3": "1",
+          "G4": "1"
+        },
+        "product_kg": "501/50",
+        "reject_kg": "8",
+        "rejected_ids": [
+          "C1",
+          "G2",
+          "G3",
+          "G4"
+        ]
+      }
+    ],
+    "feasible_assignments": 1,
+    "hypothetical_checks": {},
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ],
+    "reason": "mass_uncertainty_at_fixed_outlets",
+    "sufficient_mass_check": {
+      "comparison": "<=",
+      "cutoff_kg": "1503/250",
+      "group": "target",
+      "known_product_net_kg": "501/50",
+      "object_ids": [
+        "G1"
+      ],
+      "quantity": "sum_of_true_masses_kg"
+    }
+  },
+  "eligible_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+  ],
+  "evaluated_states": 1,
+  "limit": "3/5",
+  "metric": "product_target_mass_share",
+  "minimum_worst_case_checks": null,
+  "plan_budget": 512,
+  "reviewed": {},
+  "root": {
+    "bounds": {
+      "lower": "295/501",
+      "undefined_possible": false,
+      "upper": "305/501"
+    },
+    "feasible_assignments": 1,
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  },
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "status": "unresolvable_by_outlet_checks",
+  "target_labels": [
+    "gangue",
+    "debris"
+  ],
+  "tree": null
+}

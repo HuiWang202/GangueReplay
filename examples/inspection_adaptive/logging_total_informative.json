@@ -1,0 +1,90 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Synthetic contrast selected from a fixed-seed search (seed 1807, candidate 28). Elapsed bounds are seconds.",
+  "scenarios": {
+    "mode_1": {
+      "open_s": {
+        "local": 1,
+        "archive": 2
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 7,
+          "reject_s": 8
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 6,
+          "reject_s": 4
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 7,
+          "reject_s": 7
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 4,
+          "reject_s": 8
+        }
+      }
+    },
+    "mode_2": {
+      "open_s": {
+        "local": 7,
+        "archive": 6
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 1,
+          "reject_s": 4
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 6
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 3,
+          "reject_s": 5
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 4,
+          "reject_s": 5
+        }
+      }
+    },
+    "mode_3": {
+      "open_s": {
+        "local": 6,
+        "archive": 4
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 7,
+          "reject_s": 8
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 3,
+          "reject_s": 2
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 1
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 2,
+          "reject_s": 2
+        }
+      }
+    }
+  }
+}

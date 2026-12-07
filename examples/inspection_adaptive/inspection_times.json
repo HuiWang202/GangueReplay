@@ -1,0 +1,11 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Illustrative review times in seconds. A belongs to an archived clip. B, C and D share a local clip.",
+  "open_s": {"archive": 12, "local": 3},
+  "checks": {
+    "A": {"source_id": "archive", "product_s": 2, "reject_s": 2},
+    "B": {"source_id": "local", "product_s": 2, "reject_s": 2},
+    "C": {"source_id": "local", "product_s": 2, "reject_s": 2},
+    "D": {"source_id": "local", "product_s": 2, "reject_s": 2}
+  }
+}

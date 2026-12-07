@@ -1,0 +1,14 @@
+{
+  "accepted_at_0_5mm": 0,
+  "accepted_at_2_5mm": 5,
+  "excluded_control_anchors": [
+    "F06"
+  ],
+  "held_out_corners": 640,
+  "known_map_checks": 800,
+  "known_map_trials": 32,
+  "maximum_known_map_error_m": 1.831026719408895e-15,
+  "offsets": 33,
+  "policies": 3,
+  "views": 5
+}

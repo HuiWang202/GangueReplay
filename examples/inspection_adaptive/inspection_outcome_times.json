@@ -1,0 +1,11 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Synthetic time bounds for one already indexed source. Confirming D in reject takes four seconds.",
+  "open_s": {"indexed": 0},
+  "checks": {
+    "A": {"source_id": "indexed", "product_s": 1, "reject_s": 1},
+    "B": {"source_id": "indexed", "product_s": 1, "reject_s": 1},
+    "C": {"source_id": "indexed", "product_s": 1, "reject_s": 1},
+    "D": {"source_id": "indexed", "product_s": 1, "reject_s": 4}
+  }
+}

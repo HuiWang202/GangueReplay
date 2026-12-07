@@ -1,0 +1,8 @@
+step,action,object_id,if_product,if_reject,conclusion,feasible_assignments,lower_target_fraction,upper_target_fraction,empty_product_possible
+1,inspect,C,2,3,,8,1/2,9/10,False
+2,inspect,D,4,5,,5,1/2,9/10,False
+3,inspect,A,6,7,,3,5/9,8/9,False
+4,conclusion,,,,above_limit,3,7/11,9/10,False
+5,conclusion,,,,at_or_below_limit,2,1/2,3/5,False
+6,conclusion,,,,at_or_below_limit,2,5/9,3/5,False
+7,conclusion,,,,above_limit,1,8/9,8/9,False

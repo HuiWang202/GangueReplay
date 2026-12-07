@@ -1,0 +1,62 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Synthetic outcome-specific bounds to exercise a distinct optimal first action.",
+  "scenarios": {
+    "station_1": {
+      "open_s": {
+        "archive": 1,
+        "local": 0
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 4,
+          "reject_s": 1
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 1
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 5
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 5,
+          "reject_s": 5
+        }
+      }
+    },
+    "station_2": {
+      "open_s": {
+        "archive": 3,
+        "local": 0
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 3,
+          "reject_s": 2
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 3
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 5,
+          "reject_s": 4
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 5
+        }
+      }
+    }
+  }
+}

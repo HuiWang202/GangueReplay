@@ -1,0 +1,62 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Synthetic whole-session upper bounds, seconds. Opening and identification costs vary together.",
+  "scenarios": {
+    "slow_retrieval": {
+      "open_s": {
+        "archive": 12,
+        "local": 3
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 2,
+          "reject_s": 2
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 2,
+          "reject_s": 2
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 2,
+          "reject_s": 2
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 2,
+          "reject_s": 2
+        }
+      }
+    },
+    "slow_reading": {
+      "open_s": {
+        "archive": 1,
+        "local": 1
+      },
+      "checks": {
+        "A": {
+          "source_id": "archive",
+          "product_s": 4,
+          "reject_s": 4
+        },
+        "B": {
+          "source_id": "local",
+          "product_s": 4,
+          "reject_s": 4
+        },
+        "C": {
+          "source_id": "local",
+          "product_s": 4,
+          "reject_s": 4
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 4,
+          "reject_s": 4
+        }
+      }
+    }
+  }
+}

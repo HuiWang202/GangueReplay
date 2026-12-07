@@ -1,0 +1,8 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Synthetic reject bin interval for a closed six-piece batch",
+  "reject_kg": [
+    2,
+    5
+  ]
+}

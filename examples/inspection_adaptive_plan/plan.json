@@ -1,0 +1,132 @@
+{
+  "balance_budget": 100000,
+  "comparison": "<=",
+  "detail": null,
+  "eligible_ids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G0",
+    "K0"
+  ],
+  "evaluated_states": 19,
+  "limit": "3/5",
+  "metric": "product_target_mass_share",
+  "minimum_worst_case_checks": 2,
+  "plan_budget": 512,
+  "reviewed": {},
+  "root": {
+    "bounds": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "9/10"
+    },
+    "feasible_assignments": 8,
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  },
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "status": "plan_found",
+  "target_labels": [
+    "gangue"
+  ],
+  "tree": {
+    "bounds": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "9/10"
+    },
+    "branches": {
+      "product": {
+        "bounds": {
+          "lower": "1/2",
+          "undefined_possible": false,
+          "upper": "9/10"
+        },
+        "branches": {
+          "product": {
+            "bounds": {
+              "lower": "7/11",
+              "undefined_possible": false,
+              "upper": "9/10"
+            },
+            "feasible_assignments": 3,
+            "kind": "conclusion",
+            "possible_outcomes": [
+              "above_limit"
+            ]
+          },
+          "reject": {
+            "bounds": {
+              "lower": "1/2",
+              "undefined_possible": false,
+              "upper": "3/5"
+            },
+            "feasible_assignments": 2,
+            "kind": "conclusion",
+            "possible_outcomes": [
+              "at_or_below_limit"
+            ]
+          }
+        },
+        "feasible_assignments": 5,
+        "kind": "inspect",
+        "object_id": "D",
+        "possible_outcomes": [
+          "at_or_below_limit",
+          "above_limit"
+        ]
+      },
+      "reject": {
+        "bounds": {
+          "lower": "5/9",
+          "undefined_possible": false,
+          "upper": "8/9"
+        },
+        "branches": {
+          "product": {
+            "bounds": {
+              "lower": "5/9",
+              "undefined_possible": false,
+              "upper": "3/5"
+            },
+            "feasible_assignments": 2,
+            "kind": "conclusion",
+            "possible_outcomes": [
+              "at_or_below_limit"
+            ]
+          },
+          "reject": {
+            "bounds": {
+              "lower": "8/9",
+              "undefined_possible": false,
+              "upper": "8/9"
+            },
+            "feasible_assignments": 1,
+            "kind": "conclusion",
+            "possible_outcomes": [
+              "above_limit"
+            ]
+          }
+        },
+        "feasible_assignments": 3,
+        "kind": "inspect",
+        "object_id": "A",
+        "possible_outcomes": [
+          "at_or_below_limit",
+          "above_limit"
+        ]
+      }
+    },
+    "feasible_assignments": 8,
+    "kind": "inspect",
+    "object_id": "C",
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  }
+}

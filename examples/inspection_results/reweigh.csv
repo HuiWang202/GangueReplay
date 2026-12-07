@@ -1,0 +1,5 @@
+object_id,low_kg,high_kg,cutoff_kg,possible_outcomes,status
+G1,5.995,6.005,1503/250,at_or_below_limit,decided
+G1,6.005,6.015,1503/250,"at_or_below_limit,above_limit",unresolvable_by_outlet_checks
+G1,6.012,6.012,1503/250,at_or_below_limit,decided
+G1,6.015,6.025,1503/250,above_limit,decided

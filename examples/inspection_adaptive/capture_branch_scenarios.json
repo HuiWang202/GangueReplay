@@ -1,0 +1,90 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Seed 1917, zero-based synthetic candidate 1434.",
+  "scenarios": {
+    "condition_1": {
+      "open_s": {
+        "local": 2,
+        "station3": 3
+      },
+      "checks": {
+        "A": {
+          "source_id": "local",
+          "product_s": 3,
+          "reject_s": 7
+        },
+        "B": {
+          "source_id": "station3",
+          "product_s": 3,
+          "reject_s": 5
+        },
+        "C": {
+          "source_id": "station3",
+          "product_s": 4,
+          "reject_s": 7
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 6,
+          "reject_s": 1
+        }
+      }
+    },
+    "condition_2": {
+      "open_s": {
+        "local": 5,
+        "station3": 8
+      },
+      "checks": {
+        "A": {
+          "source_id": "local",
+          "product_s": 2,
+          "reject_s": 4
+        },
+        "B": {
+          "source_id": "station3",
+          "product_s": 8,
+          "reject_s": 1
+        },
+        "C": {
+          "source_id": "station3",
+          "product_s": 7,
+          "reject_s": 2
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 2
+        }
+      }
+    },
+    "condition_3": {
+      "open_s": {
+        "local": 1,
+        "station3": 3
+      },
+      "checks": {
+        "A": {
+          "source_id": "local",
+          "product_s": 4,
+          "reject_s": 5
+        },
+        "B": {
+          "source_id": "station3",
+          "product_s": 7,
+          "reject_s": 8
+        },
+        "C": {
+          "source_id": "station3",
+          "product_s": 4,
+          "reject_s": 7
+        },
+        "D": {
+          "source_id": "local",
+          "product_s": 1,
+          "reject_s": 5
+        }
+      }
+    }
+  }
+}

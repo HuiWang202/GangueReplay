@@ -1,0 +1,10 @@
+low,high,upper_included,adaptive_checks,fixed_checks
+0,1/2,False,0,0
+1/2,5/9,False,2,2
+5/9,3/5,False,3,3
+3/5,7/11,False,2,3
+7/11,7/8,False,1,1
+7/8,8/9,False,2,2
+8/9,9/10,False,3,3
+9/10,1,False,0,0
+1,1,True,0,0

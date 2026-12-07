@@ -1,0 +1,18 @@
+{
+  "checklist": "selected",
+  "component_overruns": 2,
+  "conclusion": "above_limit",
+  "divergence": null,
+  "elapsed_within_limit": true,
+  "log_rows": 2,
+  "matched_elapsed_s": "9",
+  "matched_planned_work_s": "7",
+  "matched_steps": 2,
+  "matched_wait_s": "0",
+  "matched_work_s": "9",
+  "next_object_id": null,
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "status": "finished",
+  "time_limit_s": "9",
+  "work_within_limit": true
+}

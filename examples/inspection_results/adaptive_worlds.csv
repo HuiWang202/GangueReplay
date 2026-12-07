@@ -1,0 +1,9 @@
+rejected_ids,product_share,decision
+D,3/5,at_or_below_limit
+"C,D",5/9,at_or_below_limit
+B,7/11,above_limit
+"B,D",1/2,at_or_below_limit
+"B,C",3/5,at_or_below_limit
+A,9/10,above_limit
+"A,C",8/9,above_limit
+"A,B",7/8,above_limit

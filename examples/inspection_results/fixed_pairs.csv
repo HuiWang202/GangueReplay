@@ -1,0 +1,7 @@
+first,second,first_outlet,second_outlet,rejected_1,share_1,rejected_2,share_2
+A,B,product,reject,B,7/11,"B,D",1/2
+A,C,product,product,D,3/5,B,7/11
+A,D,product,product,B,7/11,"B,C",3/5
+B,C,product,product,D,3/5,A,9/10
+B,D,reject,product,B,7/11,"B,C",3/5
+C,D,reject,product,"B,C",3/5,"A,C",8/9

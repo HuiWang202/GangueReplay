@@ -1,0 +1,3 @@
+run_id,object_id,outlet,start_s,end_s
+SYNTHETIC-INSPECTION-01,C,reject,0,3
+SYNTHETIC-INSPECTION-01,B,product,3,5

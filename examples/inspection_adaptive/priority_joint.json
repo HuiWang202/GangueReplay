@@ -1,0 +1,13 @@
+{
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "source": "Illustrative review priorities for the synthetic batch; no empirical loss or frequency assumed.",
+  "weights": {
+    "above_limit": 4,
+    "at_or_below_limit": 1,
+    "empty_product": 1
+  },
+  "minimum_certified": {
+    "above_limit": 3,
+    "at_or_below_limit": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "anchors": 9,
+  "checks": 72,
+  "checks_with_overlap": 72,
+  "elapsed_device_s": 4.010745309,
+  "kind": "reanalysis_of_measured_pairs",
+  "max_abs_midpoint_to_bracket_center_us": 5.072,
+  "max_anchor_gap_s": 2.0,
+  "max_band_width_us": 248.5293745,
+  "max_rate_error_ppm": 500.0,
+  "median_bracket_width_us": 2.564,
+  "midpoints_in_brackets": 18,
+  "pairs": 81
+}
