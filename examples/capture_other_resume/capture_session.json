@@ -1,0 +1,56 @@
+{
+  "active_s": "5",
+  "bound_kind": "optimal",
+  "cap_already_exceeded": false,
+  "capture_costs": {
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "source": "Synthetic upper bounds on recorder setup and per-event work in seconds",
+    "sources": {
+      "local": {
+        "record_s": "1",
+        "setup_s": "0"
+      }
+    }
+  },
+  "capture_rule": "adaptive",
+  "captures": 0,
+  "captures_left": null,
+  "checks": 1,
+  "checks_left": null,
+  "clip_s": "5",
+  "compatible_scenarios": [
+    "slow_reading",
+    "slow_retrieval"
+  ],
+  "conclusion": null,
+  "confirmed_outlets": {
+    "B": "reject"
+  },
+  "currently_armed_sources": [],
+  "currently_open_sources": [
+    "local"
+  ],
+  "elapsed_s": "5",
+  "first_incompatible_step": null,
+  "first_overhead_overrun": null,
+  "initially_armed_sources": [],
+  "initially_open_sources": [],
+  "missed_markers": 0,
+  "next_mode": "total",
+  "next_object_id": "C",
+  "per_session_capture_cap": null,
+  "per_session_check_cap": null,
+  "per_session_time_limit_s": "12",
+  "possible_outcomes": [
+    "at_or_below_limit",
+    "above_limit"
+  ],
+  "projected_finish_active_s": "13",
+  "record_s": "0",
+  "remaining_allowance_s": "7",
+  "remaining_worst_s": "8",
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "setup_s": "0",
+  "time_verdict": "exceeds",
+  "waiting_s": "0"
+}

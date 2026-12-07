@@ -1,0 +1,53 @@
+{
+  "capture_costs": {
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "source": "Synthetic upper bounds on recorder setup and per-event work in seconds",
+    "sources": {
+      "local": {
+        "record_s": "1",
+        "setup_s": "0"
+      }
+    }
+  },
+  "max_captures": null,
+  "max_checks": null,
+  "policies": [
+    {
+      "first_mode": "total",
+      "first_object_id": "B",
+      "max_captures": 0,
+      "max_checks": 3,
+      "minimum_worst_s": "13",
+      "rule": "never",
+      "status": "plan_found",
+      "time_verdict": "exceeds",
+      "verified_worst_s": null
+    },
+    {
+      "first_mode": "components",
+      "first_object_id": "C",
+      "max_captures": 3,
+      "max_checks": 3,
+      "minimum_worst_s": "14",
+      "rule": "always",
+      "status": "plan_found",
+      "time_verdict": "exceeds",
+      "verified_worst_s": null
+    },
+    {
+      "first_mode": "components",
+      "first_object_id": "C",
+      "max_captures": 1,
+      "max_checks": 3,
+      "minimum_worst_s": "12",
+      "rule": "adaptive",
+      "status": "plan_found",
+      "time_verdict": "meets",
+      "verified_worst_s": null
+    }
+  ],
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "saved_vs_always_s": "2",
+  "saved_vs_never_s": "1",
+  "time_limit_s": "12"
+}

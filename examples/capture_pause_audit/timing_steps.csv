@@ -1,0 +1,4 @@
+step,object_id,outlet,source_id,capture_mode,timing_observation,work_start_s,start_s,ready_s,end_s,work_end_s,gap_s,setup_s,opening_s,reading_s,clip_s,record_s,work_s,cumulative_work_s,setup_bound_s,record_bound_s,overhead_overrun,compatible_after
+1,C,reject,local,components,components,0,0,1,3,4,0,0,1,2,3,1,4,4,0,1,False,"[""slow_reading"", ""slow_retrieval""]"
+2,B,product,local,total,total,6,6,,10,10,2,0,,,4,0,4,8,0,0,False,"[""slow_reading""]"
+3,D,product,local,total,total,10,10,,14,14,0,0,,,4,0,4,12,0,0,False,"[""slow_reading""]"

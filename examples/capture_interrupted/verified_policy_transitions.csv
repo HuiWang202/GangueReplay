@@ -1,0 +1,11 @@
+node,outlet,compatible_scenarios,max_opening_s,max_reading_s,max_step_s,next_node,worst_within_class_s,max_clip_s
+1,product,"[""slow_reading"", ""slow_retrieval""]",,,5,2,9,5
+1,reject,"[""slow_reading"", ""slow_retrieval""]",,,5,3,19,5
+2,product,"[""slow_reading"", ""slow_retrieval""]",,,2,4,2,2
+2,product,"[""slow_reading""]",,,4,5,4,4
+2,reject,"[""slow_reading"", ""slow_retrieval""]",,,2,6,2,2
+2,reject,"[""slow_reading""]",,,4,7,4,4
+3,product,"[""slow_reading"", ""slow_retrieval""]",,,5,8,5,5
+3,product,"[""slow_retrieval""]",,,14,9,14,14
+3,reject,"[""slow_reading"", ""slow_retrieval""]",,,5,10,5,5
+3,reject,"[""slow_retrieval""]",,,14,11,14,14

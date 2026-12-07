@@ -1,0 +1,738 @@
+{
+  "balance_budget": 100000,
+  "capture_costs": {
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "source": "Synthetic upper bounds on recorder setup and per-event work in seconds",
+    "sources": {
+      "local": {
+        "record_s": "1",
+        "setup_s": "0"
+      }
+    }
+  },
+  "capture_rule": "adaptive",
+  "capture_session": {
+    "active_s": "5",
+    "bound_kind": "optimal",
+    "cap_already_exceeded": false,
+    "capture_costs": {
+      "run_id": "SYNTHETIC-INSPECTION-01",
+      "source": "Synthetic upper bounds on recorder setup and per-event work in seconds",
+      "sources": {
+        "local": {
+          "record_s": "1",
+          "setup_s": "0"
+        }
+      }
+    },
+    "capture_rule": "adaptive",
+    "captures": 1,
+    "captures_left": null,
+    "checks": 1,
+    "checks_left": null,
+    "clip_s": "4",
+    "compatible_scenarios": [
+      "slow_reading",
+      "slow_retrieval"
+    ],
+    "conclusion": null,
+    "confirmed_outlets": {
+      "C": "reject"
+    },
+    "currently_armed_sources": [
+      "local"
+    ],
+    "currently_open_sources": [
+      "local"
+    ],
+    "elapsed_s": "5",
+    "first_incompatible_step": null,
+    "first_overhead_overrun": null,
+    "history_steps": [
+      {
+        "capture_mode": "components",
+        "clip_s": "4",
+        "compatible_after": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "cumulative_work_s": "5",
+        "end_s": "4",
+        "gap_s": "0",
+        "object_id": "C",
+        "opening_s": null,
+        "outlet": "reject",
+        "overhead_overrun": false,
+        "reading_s": null,
+        "ready_s": null,
+        "record_bound_s": "1",
+        "record_s": "1",
+        "setup_bound_s": "0",
+        "setup_s": "0",
+        "source_id": "local",
+        "start_s": "0",
+        "step": 1,
+        "timing_observation": "total",
+        "work_end_s": "5",
+        "work_s": "5",
+        "work_start_s": "0"
+      }
+    ],
+    "initially_armed_sources": [],
+    "initially_open_sources": [],
+    "missed_markers": 1,
+    "next_mode": "total",
+    "next_object_id": "B",
+    "per_session_capture_cap": null,
+    "per_session_check_cap": null,
+    "per_session_time_limit_s": "12",
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ],
+    "projected_finish_active_s": "13",
+    "record_s": "1",
+    "remaining_allowance_s": "7",
+    "remaining_worst_s": "8",
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "setup_s": "0",
+    "time_verdict": "exceeds",
+    "waiting_s": "0"
+  },
+  "comparison": "<=",
+  "detail": null,
+  "eligible_ids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G0",
+    "K0"
+  ],
+  "evaluated_states": 14,
+  "frontier_complete_through_checks": 3,
+  "information_comparison": null,
+  "initially_armed_sources": [
+    "local"
+  ],
+  "initially_open_sources": [
+    "local"
+  ],
+  "limit": "3/5",
+  "material_complete_through_checks": 3,
+  "max_captures": null,
+  "max_checks": null,
+  "metric": "product_target_mass_share",
+  "minimum_worst_case_checks": 1,
+  "minimum_worst_case_s": "8",
+  "observed_policy": {
+    "nodes": [
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "5/9",
+          "undefined_possible": false,
+          "upper": "8/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "feasible_assignments": 3,
+        "kind": "inspect",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 2,
+        "node": 1,
+        "object_id": "B",
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit",
+          "above_limit"
+        ],
+        "record_bound_s": "0",
+        "reviewed_here": {},
+        "setup_bound_s": "0",
+        "source_id": "local",
+        "time_bounds": {
+          "slow_reading": {
+            "opening_s": "0",
+            "product_read_s": "4",
+            "reject_read_s": "4"
+          },
+          "slow_retrieval": {
+            "opening_s": "0",
+            "product_read_s": "2",
+            "reject_read_s": "2"
+          }
+        },
+        "timing_observation": "total",
+        "transitions": [
+          {
+            "compatible_scenarios": [
+              "slow_reading",
+              "slow_retrieval"
+            ],
+            "max_clip_s": "2",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "2",
+            "next_node": 2,
+            "outlet": "product",
+            "worst_within_class_s": "6"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading"
+            ],
+            "max_clip_s": "4",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "4",
+            "next_node": 3,
+            "outlet": "product",
+            "worst_within_class_s": "8"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading",
+              "slow_retrieval"
+            ],
+            "max_clip_s": "2",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "2",
+            "next_node": 4,
+            "outlet": "reject",
+            "worst_within_class_s": "2"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading"
+            ],
+            "max_clip_s": "4",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "4",
+            "next_node": 5,
+            "outlet": "reject",
+            "worst_within_class_s": "4"
+          }
+        ],
+        "worst_remaining_s": "8"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "5/9",
+          "undefined_possible": false,
+          "upper": "8/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "feasible_assignments": 2,
+        "kind": "inspect",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 1,
+        "node": 2,
+        "object_id": "D",
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit",
+          "above_limit"
+        ],
+        "record_bound_s": "0",
+        "reviewed_here": {
+          "B": "product"
+        },
+        "setup_bound_s": "0",
+        "source_id": "local",
+        "time_bounds": {
+          "slow_reading": {
+            "opening_s": "0",
+            "product_read_s": "4",
+            "reject_read_s": "4"
+          },
+          "slow_retrieval": {
+            "opening_s": "0",
+            "product_read_s": "2",
+            "reject_read_s": "2"
+          }
+        },
+        "timing_observation": "total",
+        "transitions": [
+          {
+            "compatible_scenarios": [
+              "slow_reading",
+              "slow_retrieval"
+            ],
+            "max_clip_s": "2",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "2",
+            "next_node": 6,
+            "outlet": "product",
+            "worst_within_class_s": "2"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading"
+            ],
+            "max_clip_s": "4",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "4",
+            "next_node": 7,
+            "outlet": "product",
+            "worst_within_class_s": "4"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading",
+              "slow_retrieval"
+            ],
+            "max_clip_s": "2",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "2",
+            "next_node": 8,
+            "outlet": "reject",
+            "worst_within_class_s": "2"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading"
+            ],
+            "max_clip_s": "4",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "4",
+            "next_node": 9,
+            "outlet": "reject",
+            "worst_within_class_s": "4"
+          }
+        ],
+        "worst_remaining_s": "4"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "5/9",
+          "undefined_possible": false,
+          "upper": "8/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading"
+        ],
+        "feasible_assignments": 2,
+        "kind": "inspect",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 1,
+        "node": 3,
+        "object_id": "D",
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit",
+          "above_limit"
+        ],
+        "record_bound_s": "0",
+        "reviewed_here": {
+          "B": "product"
+        },
+        "setup_bound_s": "0",
+        "source_id": "local",
+        "time_bounds": {
+          "slow_reading": {
+            "opening_s": "0",
+            "product_read_s": "4",
+            "reject_read_s": "4"
+          }
+        },
+        "timing_observation": "total",
+        "transitions": [
+          {
+            "compatible_scenarios": [
+              "slow_reading"
+            ],
+            "max_clip_s": "4",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "4",
+            "next_node": 7,
+            "outlet": "product",
+            "worst_within_class_s": "4"
+          },
+          {
+            "compatible_scenarios": [
+              "slow_reading"
+            ],
+            "max_clip_s": "4",
+            "max_opening_s": null,
+            "max_reading_s": null,
+            "max_step_s": "4",
+            "next_node": 9,
+            "outlet": "reject",
+            "worst_within_class_s": "4"
+          }
+        ],
+        "worst_remaining_s": "4"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "3/5",
+          "undefined_possible": false,
+          "upper": "3/5"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 0,
+        "node": 4,
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit"
+        ],
+        "reviewed_here": {
+          "B": "reject"
+        },
+        "worst_remaining_s": "0"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "3/5",
+          "undefined_possible": false,
+          "upper": "3/5"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading"
+        ],
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 0,
+        "node": 5,
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit"
+        ],
+        "reviewed_here": {
+          "B": "reject"
+        },
+        "worst_remaining_s": "0"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "8/9",
+          "undefined_possible": false,
+          "upper": "8/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 0,
+        "node": 6,
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "above_limit"
+        ],
+        "reviewed_here": {
+          "B": "product",
+          "D": "product"
+        },
+        "worst_remaining_s": "0"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "8/9",
+          "undefined_possible": false,
+          "upper": "8/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading"
+        ],
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 0,
+        "node": 7,
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "above_limit"
+        ],
+        "reviewed_here": {
+          "B": "product",
+          "D": "product"
+        },
+        "worst_remaining_s": "0"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "5/9",
+          "undefined_possible": false,
+          "upper": "5/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading",
+          "slow_retrieval"
+        ],
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 0,
+        "node": 8,
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit"
+        ],
+        "reviewed_here": {
+          "B": "product",
+          "D": "reject"
+        },
+        "worst_remaining_s": "0"
+      },
+      {
+        "armed_sources": [
+          "local"
+        ],
+        "bounds": {
+          "lower": "5/9",
+          "undefined_possible": false,
+          "upper": "5/9"
+        },
+        "captures_left": null,
+        "compatible_scenarios": [
+          "slow_reading"
+        ],
+        "feasible_assignments": 1,
+        "kind": "conclusion",
+        "max_remaining_captures": 0,
+        "max_remaining_checks": 0,
+        "node": 9,
+        "open_sources": [
+          "local"
+        ],
+        "possible_outcomes": [
+          "at_or_below_limit"
+        ],
+        "reviewed_here": {
+          "B": "product",
+          "D": "reject"
+        },
+        "worst_remaining_s": "0"
+      }
+    ],
+    "root_node": 1,
+    "worst_case_witness": {
+      "active_s": "8",
+      "compatible_scenarios": [
+        "slow_reading"
+      ],
+      "conclusion": "above_limit",
+      "one_feasible_realization": {
+        "scenario": "slow_reading",
+        "steps": [
+          {
+            "object_id": "B",
+            "opening_s": "0",
+            "outlet": "product",
+            "reading_s": "4",
+            "record_s": "0",
+            "setup_s": "0"
+          },
+          {
+            "object_id": "D",
+            "opening_s": "0",
+            "outlet": "product",
+            "reading_s": "4",
+            "record_s": "0",
+            "setup_s": "0"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "capture_mode": "total",
+          "clip_s": "4",
+          "object_id": "B",
+          "outlet": "product",
+          "record_s": "0",
+          "setup_s": "0"
+        },
+        {
+          "capture_mode": "total",
+          "clip_s": "4",
+          "object_id": "D",
+          "outlet": "product",
+          "record_s": "0",
+          "setup_s": "0"
+        }
+      ]
+    }
+  },
+  "plan_budget": 512,
+  "plan_scope": "remaining_after_recorded_history",
+  "policy_budget": 200000,
+  "policy_work": {
+    "subproblems": 11,
+    "timing_corners": 18
+  },
+  "reviewed": {
+    "C": "reject"
+  },
+  "root": {
+    "bounds": {
+      "lower": "5/9",
+      "undefined_possible": false,
+      "upper": "8/9"
+    },
+    "feasible_assignments": 3,
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  },
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "scenario_comparison": null,
+  "scenario_witnesses": null,
+  "selected_worst_case_checks": 2,
+  "status": "plan_found",
+  "target_labels": [
+    "gangue"
+  ],
+  "time_frontier": [
+    {
+      "first_object_id": "A",
+      "worst_case_checks": 1,
+      "worst_case_s": "14"
+    },
+    {
+      "first_object_id": "B",
+      "worst_case_checks": 2,
+      "worst_case_s": "8"
+    }
+  ],
+  "time_limit_s": "7",
+  "time_limit_verdict": "exceeds",
+  "time_margin_s": "-1",
+  "time_profile": {
+    "run_id": "SYNTHETIC-INSPECTION-01",
+    "scenarios": {
+      "slow_reading": {
+        "checks": {
+          "A": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "archive"
+          },
+          "B": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "local"
+          },
+          "C": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "local"
+          },
+          "D": {
+            "product_s": "4",
+            "reject_s": "4",
+            "source_id": "local"
+          }
+        },
+        "open_s": {
+          "archive": "1",
+          "local": "1"
+        }
+      },
+      "slow_retrieval": {
+        "checks": {
+          "A": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "archive"
+          },
+          "B": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "local"
+          },
+          "C": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "local"
+          },
+          "D": {
+            "product_s": "2",
+            "reject_s": "2",
+            "source_id": "local"
+          }
+        },
+        "open_s": {
+          "archive": "12",
+          "local": "3"
+        }
+      }
+    },
+    "source": "Synthetic whole-session upper bounds, seconds. Opening and identification costs vary together."
+  },
+  "timing_model": "costed_capture_scenarios",
+  "tree": null,
+  "verified_observed_policy": null,
+  "verified_tree": null,
+  "verified_worst_case_s": null
+}

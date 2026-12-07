@@ -1,0 +1,32 @@
+{
+  "active_s": "12",
+  "captures": 1,
+  "checks": 3,
+  "clip_s": "11",
+  "compatible_scenarios": [
+    "slow_reading"
+  ],
+  "conclusion": "above_limit",
+  "divergence": null,
+  "elapsed_s": "14",
+  "first_incompatible_step": null,
+  "first_overhead_overrun": null,
+  "matched_steps": 3,
+  "missed_markers": 0,
+  "missing_ready_step": null,
+  "next_mode": null,
+  "next_object_id": null,
+  "possible_outcomes": [
+    "above_limit"
+  ],
+  "projected_finish_active_s": "12",
+  "record_s": "1",
+  "remaining_worst_s": "0",
+  "run_id": "SYNTHETIC-INSPECTION-01",
+  "setup_s": "0",
+  "status": "finished",
+  "time_limit_s": "12",
+  "time_verdict": "meets",
+  "unprocessed_rows": 0,
+  "waiting_s": "2"
+}

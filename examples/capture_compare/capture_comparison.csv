@@ -1,0 +1,4 @@
+rule,status,minimum_worst_s,verified_worst_s,time_verdict,first_object_id,first_mode,max_checks,max_captures
+never,plan_found,13,,exceeds,B,total,3,0
+always,plan_found,14,,exceeds,C,components,3,3
+adaptive,plan_found,12,,meets,C,components,3,1

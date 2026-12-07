@@ -1,0 +1,12 @@
+node,action,object_id,source_id,compatible_scenarios,worst_remaining_s,max_remaining_checks,conclusion,armed_sources,captures_left,max_remaining_captures,setup_bound_s,record_bound_s,timing_observation
+1,inspect,C,local,"[""slow_reading"", ""slow_retrieval""]",19,2,,[],,0,0,0,total
+2,inspect,D,local,"[""slow_reading"", ""slow_retrieval""]",4,1,,[],,0,0,0,total
+3,inspect,A,archive,"[""slow_reading"", ""slow_retrieval""]",14,1,,[],,0,0,0,total
+4,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,above_limit,[],,0,,,
+5,conclusion,,,"[""slow_reading""]",0,0,above_limit,[],,0,,,
+6,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,at_or_below_limit,[],,0,,,
+7,conclusion,,,"[""slow_reading""]",0,0,at_or_below_limit,[],,0,,,
+8,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,at_or_below_limit,[],,0,,,
+9,conclusion,,,"[""slow_retrieval""]",0,0,at_or_below_limit,[],,0,,,
+10,conclusion,,,"[""slow_reading"", ""slow_retrieval""]",0,0,above_limit,[],,0,,,
+11,conclusion,,,"[""slow_retrieval""]",0,0,above_limit,[],,0,,,

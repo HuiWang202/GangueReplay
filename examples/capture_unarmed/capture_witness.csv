@@ -1,0 +1,4 @@
+run_id,object_id,outlet,capture_mode,work_start_s,start_s,ready_s,end_s,work_end_s
+SYNTHETIC-INSPECTION-01,B,reject,total,0,0,,5,5
+SYNTHETIC-INSPECTION-01,C,product,total,5,5,,9,9
+SYNTHETIC-INSPECTION-01,D,product,total,9,9,,13,13
