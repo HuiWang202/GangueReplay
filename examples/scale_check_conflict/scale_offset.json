@@ -1,0 +1,32 @@
+{
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "source": "Synthetic scale A, same session and tare",
+  "scale_id": "scale-A",
+  "object_ids": [
+    "G4",
+    "C3"
+  ],
+  "correction_kg": [
+    "-0.020",
+    "0.020"
+  ],
+  "repeatability_kg": "0",
+  "checks": [
+    {
+      "check_id": "REF-H",
+      "indicated_kg": "1.000",
+      "reference_kg": [
+        "1.010",
+        "1.015"
+      ]
+    },
+    {
+      "check_id": "REF-L",
+      "indicated_kg": "1.000",
+      "reference_kg": [
+        "0.985",
+        "0.990"
+      ]
+    }
+  ]
+}

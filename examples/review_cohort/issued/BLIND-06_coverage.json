@@ -1,0 +1,305 @@
+{
+  "assignments": 8,
+  "certified_assignments": 5,
+  "checks_left": null,
+  "comparison": "<=",
+  "coverage_optimal": true,
+  "coverage_upper_bound": 5,
+  "deadline_s": "6",
+  "deferred_assignments": 3,
+  "detail": null,
+  "eligible_ids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G0",
+    "K0"
+  ],
+  "history": {
+    "active_s": "0",
+    "as_of_s": "0",
+    "compatible_scenarios": [
+      "station_1",
+      "station_2"
+    ],
+    "confirmed_outlets": {},
+    "end_elapsed_s": "0",
+    "first_outside_step": null,
+    "idle_after_history_s": "0",
+    "open_sources": [],
+    "past_wait_overrun_steps": [],
+    "steps": [],
+    "waiting_s": "0"
+  },
+  "initially_open_sources": [],
+  "limit": "3/5",
+  "material_states": 14,
+  "max_checks": null,
+  "metric": "product_target_mass_share",
+  "nodes": [
+    {
+      "bounds": {
+        "lower": "1/2",
+        "undefined_possible": false,
+        "upper": "9/10"
+      },
+      "branches": {
+        "product": 2,
+        "reject": 5
+      },
+      "certified_below_node": 5,
+      "checkable_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "checked": {},
+      "earliest_check_ids": [],
+      "earliest_safe_next_finish_s": null,
+      "extra_s_to_start_one_check": null,
+      "feasible_assignments": 8,
+      "finish_by_s": {
+        "station_1": "0",
+        "station_2": "0"
+      },
+      "kind": "inspect",
+      "mass_check": null,
+      "node": 1,
+      "object_id": "D",
+      "possible_outcomes": [
+        "at_or_below_limit",
+        "above_limit"
+      ],
+      "reason": null,
+      "worst_terminal_elapsed_s": "6"
+    },
+    {
+      "bounds": {
+        "lower": "3/5",
+        "undefined_possible": false,
+        "upper": "9/10"
+      },
+      "branches": {
+        "product": 3,
+        "reject": 4
+      },
+      "certified_below_node": 2,
+      "checkable_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "checked": {
+        "D": "product"
+      },
+      "earliest_check_ids": [],
+      "earliest_safe_next_finish_s": null,
+      "extra_s_to_start_one_check": null,
+      "feasible_assignments": 5,
+      "finish_by_s": {
+        "station_1": "5",
+        "station_2": "1"
+      },
+      "kind": "inspect",
+      "mass_check": null,
+      "node": 2,
+      "object_id": "B",
+      "possible_outcomes": [
+        "at_or_below_limit",
+        "above_limit"
+      ],
+      "reason": null,
+      "worst_terminal_elapsed_s": "6"
+    },
+    {
+      "bounds": {
+        "lower": "8/9",
+        "undefined_possible": false,
+        "upper": "9/10"
+      },
+      "branches": {},
+      "certified_below_node": 2,
+      "checkable_ids": [
+        "C"
+      ],
+      "checked": {
+        "B": "product",
+        "D": "product"
+      },
+      "earliest_check_ids": [],
+      "earliest_safe_next_finish_s": null,
+      "extra_s_to_start_one_check": null,
+      "feasible_assignments": 2,
+      "finish_by_s": {
+        "station_1": "6",
+        "station_2": "2"
+      },
+      "kind": "classify",
+      "mass_check": null,
+      "node": 3,
+      "object_id": null,
+      "possible_outcomes": [
+        "above_limit"
+      ],
+      "reason": null,
+      "worst_terminal_elapsed_s": "6"
+    },
+    {
+      "bounds": {
+        "lower": "3/5",
+        "undefined_possible": false,
+        "upper": "7/8"
+      },
+      "branches": {},
+      "certified_below_node": 0,
+      "checkable_ids": [
+        "A",
+        "C"
+      ],
+      "checked": {
+        "B": "reject",
+        "D": "product"
+      },
+      "earliest_check_ids": [
+        "A",
+        "C"
+      ],
+      "earliest_safe_next_finish_s": "11",
+      "extra_s_to_start_one_check": "5",
+      "feasible_assignments": 3,
+      "finish_by_s": {
+        "station_1": "6",
+        "station_2": "4"
+      },
+      "kind": "defer",
+      "mass_check": null,
+      "node": 4,
+      "object_id": null,
+      "possible_outcomes": [
+        "at_or_below_limit",
+        "above_limit"
+      ],
+      "reason": "no_whole_check_fits",
+      "worst_terminal_elapsed_s": "6"
+    },
+    {
+      "bounds": {
+        "lower": "1/2",
+        "undefined_possible": false,
+        "upper": "3/5"
+      },
+      "branches": {},
+      "certified_below_node": 3,
+      "checkable_ids": [
+        "B",
+        "C"
+      ],
+      "checked": {
+        "D": "reject"
+      },
+      "earliest_check_ids": [],
+      "earliest_safe_next_finish_s": null,
+      "extra_s_to_start_one_check": null,
+      "feasible_assignments": 3,
+      "finish_by_s": {
+        "station_1": "5",
+        "station_2": "5"
+      },
+      "kind": "classify",
+      "mass_check": null,
+      "node": 5,
+      "object_id": null,
+      "possible_outcomes": [
+        "at_or_below_limit"
+      ],
+      "reason": null,
+      "worst_terminal_elapsed_s": "5"
+    }
+  ],
+  "per_check_wait_bound_s": "0",
+  "policy_states": 3,
+  "root": {
+    "bounds": {
+      "lower": "1/2",
+      "undefined_possible": false,
+      "upper": "9/10"
+    },
+    "feasible_assignments": 8,
+    "possible_outcomes": [
+      "at_or_below_limit",
+      "above_limit"
+    ]
+  },
+  "root_node": 1,
+  "run_id": "BLIND-06",
+  "search_complete": true,
+  "status": "partly_classified",
+  "target_labels": [
+    "gangue"
+  ],
+  "time_profile": {
+    "run_id": "BLIND-06",
+    "scenarios": {
+      "station_1": {
+        "checks": {
+          "A": {
+            "product_s": "4",
+            "reject_s": "1",
+            "source_id": "archive"
+          },
+          "B": {
+            "product_s": "1",
+            "reject_s": "1",
+            "source_id": "local"
+          },
+          "C": {
+            "product_s": "1",
+            "reject_s": "5",
+            "source_id": "local"
+          },
+          "D": {
+            "product_s": "5",
+            "reject_s": "5",
+            "source_id": "local"
+          }
+        },
+        "open_s": {
+          "archive": "1",
+          "local": "0"
+        }
+      },
+      "station_2": {
+        "checks": {
+          "A": {
+            "product_s": "3",
+            "reject_s": "2",
+            "source_id": "archive"
+          },
+          "B": {
+            "product_s": "1",
+            "reject_s": "3",
+            "source_id": "local"
+          },
+          "C": {
+            "product_s": "5",
+            "reject_s": "4",
+            "source_id": "local"
+          },
+          "D": {
+            "product_s": "1",
+            "reject_s": "5",
+            "source_id": "local"
+          }
+        },
+        "open_s": {
+          "archive": "3",
+          "local": "0"
+        }
+      }
+    },
+    "source": "Synthetic outcome-specific bounds to exercise a distinct optimal first action."
+  },
+  "worst_finish_elapsed_s": "6"
+}

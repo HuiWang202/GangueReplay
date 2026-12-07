@@ -1,0 +1,157 @@
+{
+  "batches": [
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-01_above4.json",
+          "sha256": "38104de43304e6b81260f135355198445c78e0a4f7736fbda9988513844e755b"
+        },
+        "coverage": {
+          "path": "issued/BLIND-01_coverage.json",
+          "sha256": "52df7dad7bdd62ef460a3853774c7873370bf246af8e243b34229237b841594b"
+        }
+      },
+      "run_id": "BLIND-01",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-02_above4.json",
+          "sha256": "c4cd2b0a116228ec9f033f3872277c4ebb2a3e6e7f140bba66ec86d495d424ce"
+        },
+        "coverage": {
+          "path": "issued/BLIND-02_coverage.json",
+          "sha256": "1e591150be443f92764495fb1422a71682857bb397fb0fd30f86ed8473755947"
+        }
+      },
+      "run_id": "BLIND-02",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-03_above4.json",
+          "sha256": "4b448645362144c8f804faadced9365a763c324b4ea7dde18e70a23fe28daa0e"
+        },
+        "coverage": {
+          "path": "issued/BLIND-03_coverage.json",
+          "sha256": "e26d3ec451567b0db8082e3bb07c40beb235291029ac244320588c45f0fe2b23"
+        }
+      },
+      "run_id": "BLIND-03",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-04_above4.json",
+          "sha256": "26e06f40054815a857f366c0ae101aac57b596dd40694ea56831ab96ff534659"
+        },
+        "coverage": {
+          "path": "issued/BLIND-04_coverage.json",
+          "sha256": "7f33f705adb81b9a2ba096562790bb04a714a486149780d818ffaa7a65c6399b"
+        }
+      },
+      "run_id": "BLIND-04",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-05_above4.json",
+          "sha256": "e54615b744ef0220b2555ab843657c265a88c0f80a45908d9744e5491358d864"
+        },
+        "coverage": {
+          "path": "issued/BLIND-05_coverage.json",
+          "sha256": "f05d66823a0b02827c8a201f9c7cabc024a5c25ec73e2e26378c24122768681c"
+        }
+      },
+      "run_id": "BLIND-05",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-06_above4.json",
+          "sha256": "565e318124a4623e5b92798bf4e36e7a2cf81937769e278662380f63dc3e1b8a"
+        },
+        "coverage": {
+          "path": "issued/BLIND-06_coverage.json",
+          "sha256": "f34b2d17d6cfa58a6cd706d3e9171394755ce4dcb3b1571e64879c6369c7841a"
+        }
+      },
+      "run_id": "BLIND-06",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-07_above4.json",
+          "sha256": "1e500e333cc8f4f4947e3d9c8f1c0683c30f6bf73027e373ddc0c0672dd22600"
+        },
+        "coverage": {
+          "path": "issued/BLIND-07_coverage.json",
+          "sha256": "6db730b26ca573b541c2b55d5a5d680713ef178708d7bd9c5e0025c22333d02f"
+        }
+      },
+      "run_id": "BLIND-07",
+      "target_labels": [
+        "gangue"
+      ]
+    },
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-08_above4.json",
+          "sha256": "062e938f485484577e1ca3bc1a165e85739d9a24de8c5b72529963ebe9c592a7"
+        },
+        "coverage": {
+          "path": "issued/BLIND-08_coverage.json",
+          "sha256": "b858a4c8bdbd6370315f4be41ae31e73741cf454eed210133575d4ff4c5e5665"
+        }
+      },
+      "run_id": "BLIND-08",
+      "target_labels": [
+        "gangue"
+      ]
+    }
+  ],
+  "format": "ganguereplay-review-audit-1",
+  "logs": "logs_complete.csv",
+  "policies": [
+    "coverage",
+    "above4"
+  ],
+  "reference": "closing_complete.csv",
+  "roster": "roster.csv",
+  "source": "Synthetic six-piece batches. Each feasible routing is represented once. Review logs and final measurements are constructed. Variant: complete"
+}

@@ -1,0 +1,8 @@
+object_id,observed_status,allowed_outlets,basis
+C1,reject,reject,identified_event
+C2,product,product,identified_event
+C3,unobserved,reject,net_mass_and_events
+G1,product,product,identified_event
+G2,reject,reject,identified_event
+G3,reject,reject,identified_event
+G4,conflict,product,net_mass_and_events

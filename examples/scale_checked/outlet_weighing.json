@@ -1,0 +1,8 @@
+{
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "source": "Synthetic independently tared bin readings",
+  "reject_kg": [
+    "8.00",
+    "8.00"
+  ]
+}

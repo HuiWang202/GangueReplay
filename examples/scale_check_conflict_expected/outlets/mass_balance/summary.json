@@ -1,0 +1,101 @@
+{
+  "attainable_mass_ranges": null,
+  "bounds": null,
+  "budget": 100000,
+  "check_ids": [
+    "REF-H",
+    "REF-L"
+  ],
+  "checked_correction_kg": null,
+  "cohort_objects": 7,
+  "correction_constraints": [
+    {
+      "correction_kg": [
+        "-1/50",
+        "1/50"
+      ],
+      "id": "scale-A",
+      "kind": "declared_scale"
+    },
+    {
+      "correction_kg": [
+        "1/100",
+        "3/200"
+      ],
+      "id": "REF-H",
+      "kind": "reference_check"
+    },
+    {
+      "correction_kg": [
+        "-3/200",
+        "-1/100"
+      ],
+      "id": "REF-L",
+      "kind": "reference_check"
+    },
+    {
+      "correction_kg": [
+        "-1/50",
+        "1/50"
+      ],
+      "id": "C3",
+      "kind": "absolute_piece_mass"
+    },
+    {
+      "correction_kg": [
+        "-1/50",
+        "1/50"
+      ],
+      "id": "G4",
+      "kind": "absolute_piece_mass"
+    }
+  ],
+  "correction_sign": "true = indicated + correction + residual",
+  "event_only_bounds": null,
+  "feasible_assignments": 0,
+  "feasible_correction_ranges_kg": [],
+  "input_conflict": {
+    "gap_kg": "1/50",
+    "lower_from": {
+      "id": "REF-H",
+      "kg": "1/100",
+      "kind": "reference_check"
+    },
+    "upper_from": {
+      "id": "REF-L",
+      "kg": "-1/100",
+      "kind": "reference_check"
+    }
+  },
+  "input_correction_kg": null,
+  "mass_model": "shared_additive_correction",
+  "missing_weight_ids": [],
+  "net_intervals_kg": {
+    "product_kg": [
+      "501/50",
+      "501/50"
+    ],
+    "reject_kg": [
+      "8",
+      "8"
+    ]
+  },
+  "peak_states": 0,
+  "prior_correction_kg": [
+    "-1/50",
+    "1/50"
+  ],
+  "reason": "no_common_input_correction",
+  "repeatability_kg": "0",
+  "run_id": "SYNTHETIC-OUTLET-01",
+  "scale_id": "scale-A",
+  "scale_object_ids": [
+    "C3",
+    "G4"
+  ],
+  "scale_source": "Synthetic scale A, same session and tare",
+  "source": "Synthetic independently tared bin readings",
+  "status": "infeasible",
+  "transitions": 0,
+  "unit": "kg"
+}
