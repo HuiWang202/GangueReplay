@@ -1,0 +1,437 @@
+policy,steps,ends_s,status,decision,matched
+coverage,,,missing_step,,0
+coverage,A:reject,5,off_plan,,0
+coverage,A:reject,6,off_plan,,0
+coverage,A:reject,6001/1000,off_plan,,0
+coverage,A:product,5,off_plan,,0
+coverage,A:product,6,off_plan,,0
+coverage,A:product,6001/1000,off_plan,,0
+coverage,B:reject,5,off_plan,,0
+coverage,B:reject,6,off_plan,,0
+coverage,B:reject,6001/1000,off_plan,,0
+coverage,B:product,5,off_plan,,0
+coverage,B:product,6,off_plan,,0
+coverage,B:product,6001/1000,off_plan,,0
+coverage,D:reject,5,classified,at_or_below_limit,1
+coverage,D:reject,6,classified,at_or_below_limit,1
+coverage,D:reject,6001/1000,late_step,,0
+coverage,D:product,5,missing_step,,1
+coverage,D:product,6,missing_step,,1
+coverage,D:product,6001/1000,late_step,,0
+coverage,C:product,5,off_plan,,0
+coverage,C:product,6,off_plan,,0
+coverage,C:product,6001/1000,off_plan,,0
+coverage,A:reject A:reject,2 6,off_plan,,0
+coverage,A:reject A:reject,5 6001/1000,off_plan,,0
+coverage,A:reject A:reject,6 6,off_plan,,0
+coverage,A:reject A:reject,6 7,off_plan,,0
+coverage,A:reject A:product,2 6,off_plan,,0
+coverage,A:reject A:product,5 6001/1000,off_plan,,0
+coverage,A:reject A:product,6 6,off_plan,,0
+coverage,A:reject A:product,6 7,off_plan,,0
+coverage,A:reject B:reject,2 6,off_plan,,0
+coverage,A:reject B:reject,5 6001/1000,off_plan,,0
+coverage,A:reject B:reject,6 6,off_plan,,0
+coverage,A:reject B:reject,6 7,off_plan,,0
+coverage,A:reject B:product,2 6,off_plan,,0
+coverage,A:reject B:product,5 6001/1000,off_plan,,0
+coverage,A:reject B:product,6 6,off_plan,,0
+coverage,A:reject B:product,6 7,off_plan,,0
+coverage,A:reject D:reject,2 6,off_plan,,0
+coverage,A:reject D:reject,5 6001/1000,off_plan,,0
+coverage,A:reject D:reject,6 6,off_plan,,0
+coverage,A:reject D:reject,6 7,off_plan,,0
+coverage,A:reject D:product,2 6,off_plan,,0
+coverage,A:reject D:product,5 6001/1000,off_plan,,0
+coverage,A:reject D:product,6 6,off_plan,,0
+coverage,A:reject D:product,6 7,off_plan,,0
+coverage,A:reject C:product,2 6,off_plan,,0
+coverage,A:reject C:product,5 6001/1000,off_plan,,0
+coverage,A:reject C:product,6 6,off_plan,,0
+coverage,A:reject C:product,6 7,off_plan,,0
+coverage,A:product A:reject,2 6,off_plan,,0
+coverage,A:product A:reject,5 6001/1000,off_plan,,0
+coverage,A:product A:reject,6 6,off_plan,,0
+coverage,A:product A:reject,6 7,off_plan,,0
+coverage,A:product A:product,2 6,off_plan,,0
+coverage,A:product A:product,5 6001/1000,off_plan,,0
+coverage,A:product A:product,6 6,off_plan,,0
+coverage,A:product A:product,6 7,off_plan,,0
+coverage,A:product B:reject,2 6,off_plan,,0
+coverage,A:product B:reject,5 6001/1000,off_plan,,0
+coverage,A:product B:reject,6 6,off_plan,,0
+coverage,A:product B:reject,6 7,off_plan,,0
+coverage,A:product B:product,2 6,off_plan,,0
+coverage,A:product B:product,5 6001/1000,off_plan,,0
+coverage,A:product B:product,6 6,off_plan,,0
+coverage,A:product B:product,6 7,off_plan,,0
+coverage,A:product D:reject,2 6,off_plan,,0
+coverage,A:product D:reject,5 6001/1000,off_plan,,0
+coverage,A:product D:reject,6 6,off_plan,,0
+coverage,A:product D:reject,6 7,off_plan,,0
+coverage,A:product D:product,2 6,off_plan,,0
+coverage,A:product D:product,5 6001/1000,off_plan,,0
+coverage,A:product D:product,6 6,off_plan,,0
+coverage,A:product D:product,6 7,off_plan,,0
+coverage,A:product C:product,2 6,off_plan,,0
+coverage,A:product C:product,5 6001/1000,off_plan,,0
+coverage,A:product C:product,6 6,off_plan,,0
+coverage,A:product C:product,6 7,off_plan,,0
+coverage,B:reject A:reject,2 6,off_plan,,0
+coverage,B:reject A:reject,5 6001/1000,off_plan,,0
+coverage,B:reject A:reject,6 6,off_plan,,0
+coverage,B:reject A:reject,6 7,off_plan,,0
+coverage,B:reject A:product,2 6,off_plan,,0
+coverage,B:reject A:product,5 6001/1000,off_plan,,0
+coverage,B:reject A:product,6 6,off_plan,,0
+coverage,B:reject A:product,6 7,off_plan,,0
+coverage,B:reject B:reject,2 6,off_plan,,0
+coverage,B:reject B:reject,5 6001/1000,off_plan,,0
+coverage,B:reject B:reject,6 6,off_plan,,0
+coverage,B:reject B:reject,6 7,off_plan,,0
+coverage,B:reject B:product,2 6,off_plan,,0
+coverage,B:reject B:product,5 6001/1000,off_plan,,0
+coverage,B:reject B:product,6 6,off_plan,,0
+coverage,B:reject B:product,6 7,off_plan,,0
+coverage,B:reject D:reject,2 6,off_plan,,0
+coverage,B:reject D:reject,5 6001/1000,off_plan,,0
+coverage,B:reject D:reject,6 6,off_plan,,0
+coverage,B:reject D:reject,6 7,off_plan,,0
+coverage,B:reject D:product,2 6,off_plan,,0
+coverage,B:reject D:product,5 6001/1000,off_plan,,0
+coverage,B:reject D:product,6 6,off_plan,,0
+coverage,B:reject D:product,6 7,off_plan,,0
+coverage,B:reject C:product,2 6,off_plan,,0
+coverage,B:reject C:product,5 6001/1000,off_plan,,0
+coverage,B:reject C:product,6 6,off_plan,,0
+coverage,B:reject C:product,6 7,off_plan,,0
+coverage,B:product A:reject,2 6,off_plan,,0
+coverage,B:product A:reject,5 6001/1000,off_plan,,0
+coverage,B:product A:reject,6 6,off_plan,,0
+coverage,B:product A:reject,6 7,off_plan,,0
+coverage,B:product A:product,2 6,off_plan,,0
+coverage,B:product A:product,5 6001/1000,off_plan,,0
+coverage,B:product A:product,6 6,off_plan,,0
+coverage,B:product A:product,6 7,off_plan,,0
+coverage,B:product B:reject,2 6,off_plan,,0
+coverage,B:product B:reject,5 6001/1000,off_plan,,0
+coverage,B:product B:reject,6 6,off_plan,,0
+coverage,B:product B:reject,6 7,off_plan,,0
+coverage,B:product B:product,2 6,off_plan,,0
+coverage,B:product B:product,5 6001/1000,off_plan,,0
+coverage,B:product B:product,6 6,off_plan,,0
+coverage,B:product B:product,6 7,off_plan,,0
+coverage,B:product D:reject,2 6,off_plan,,0
+coverage,B:product D:reject,5 6001/1000,off_plan,,0
+coverage,B:product D:reject,6 6,off_plan,,0
+coverage,B:product D:reject,6 7,off_plan,,0
+coverage,B:product D:product,2 6,off_plan,,0
+coverage,B:product D:product,5 6001/1000,off_plan,,0
+coverage,B:product D:product,6 6,off_plan,,0
+coverage,B:product D:product,6 7,off_plan,,0
+coverage,B:product C:product,2 6,off_plan,,0
+coverage,B:product C:product,5 6001/1000,off_plan,,0
+coverage,B:product C:product,6 6,off_plan,,0
+coverage,B:product C:product,6 7,off_plan,,0
+coverage,D:reject A:reject,2 6,classified,at_or_below_limit,1
+coverage,D:reject A:reject,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject A:reject,6 6,classified,at_or_below_limit,1
+coverage,D:reject A:reject,6 7,classified,at_or_below_limit,1
+coverage,D:reject A:product,2 6,classified,at_or_below_limit,1
+coverage,D:reject A:product,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject A:product,6 6,classified,at_or_below_limit,1
+coverage,D:reject A:product,6 7,classified,at_or_below_limit,1
+coverage,D:reject B:reject,2 6,classified,at_or_below_limit,1
+coverage,D:reject B:reject,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject B:reject,6 6,classified,at_or_below_limit,1
+coverage,D:reject B:reject,6 7,classified,at_or_below_limit,1
+coverage,D:reject B:product,2 6,classified,at_or_below_limit,1
+coverage,D:reject B:product,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject B:product,6 6,classified,at_or_below_limit,1
+coverage,D:reject B:product,6 7,classified,at_or_below_limit,1
+coverage,D:reject D:reject,2 6,classified,at_or_below_limit,1
+coverage,D:reject D:reject,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject D:reject,6 6,classified,at_or_below_limit,1
+coverage,D:reject D:reject,6 7,classified,at_or_below_limit,1
+coverage,D:reject D:product,2 6,classified,at_or_below_limit,1
+coverage,D:reject D:product,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject D:product,6 6,classified,at_or_below_limit,1
+coverage,D:reject D:product,6 7,classified,at_or_below_limit,1
+coverage,D:reject C:product,2 6,classified,at_or_below_limit,1
+coverage,D:reject C:product,5 6001/1000,classified,at_or_below_limit,1
+coverage,D:reject C:product,6 6,classified,at_or_below_limit,1
+coverage,D:reject C:product,6 7,classified,at_or_below_limit,1
+coverage,D:product A:reject,2 6,off_plan,,1
+coverage,D:product A:reject,5 6001/1000,off_plan,,1
+coverage,D:product A:reject,6 6,off_plan,,1
+coverage,D:product A:reject,6 7,off_plan,,1
+coverage,D:product A:product,2 6,off_plan,,1
+coverage,D:product A:product,5 6001/1000,off_plan,,1
+coverage,D:product A:product,6 6,off_plan,,1
+coverage,D:product A:product,6 7,off_plan,,1
+coverage,D:product B:reject,2 6,deferred,,2
+coverage,D:product B:reject,5 6001/1000,late_step,,1
+coverage,D:product B:reject,6 6,deferred,,2
+coverage,D:product B:reject,6 7,late_step,,1
+coverage,D:product B:product,2 6,classified,above_limit,2
+coverage,D:product B:product,5 6001/1000,late_step,,1
+coverage,D:product B:product,6 6,classified,above_limit,2
+coverage,D:product B:product,6 7,late_step,,1
+coverage,D:product D:reject,2 6,off_plan,,1
+coverage,D:product D:reject,5 6001/1000,off_plan,,1
+coverage,D:product D:reject,6 6,off_plan,,1
+coverage,D:product D:reject,6 7,off_plan,,1
+coverage,D:product D:product,2 6,off_plan,,1
+coverage,D:product D:product,5 6001/1000,off_plan,,1
+coverage,D:product D:product,6 6,off_plan,,1
+coverage,D:product D:product,6 7,off_plan,,1
+coverage,D:product C:product,2 6,off_plan,,1
+coverage,D:product C:product,5 6001/1000,off_plan,,1
+coverage,D:product C:product,6 6,off_plan,,1
+coverage,D:product C:product,6 7,off_plan,,1
+coverage,C:product A:reject,2 6,off_plan,,0
+coverage,C:product A:reject,5 6001/1000,off_plan,,0
+coverage,C:product A:reject,6 6,off_plan,,0
+coverage,C:product A:reject,6 7,off_plan,,0
+coverage,C:product A:product,2 6,off_plan,,0
+coverage,C:product A:product,5 6001/1000,off_plan,,0
+coverage,C:product A:product,6 6,off_plan,,0
+coverage,C:product A:product,6 7,off_plan,,0
+coverage,C:product B:reject,2 6,off_plan,,0
+coverage,C:product B:reject,5 6001/1000,off_plan,,0
+coverage,C:product B:reject,6 6,off_plan,,0
+coverage,C:product B:reject,6 7,off_plan,,0
+coverage,C:product B:product,2 6,off_plan,,0
+coverage,C:product B:product,5 6001/1000,off_plan,,0
+coverage,C:product B:product,6 6,off_plan,,0
+coverage,C:product B:product,6 7,off_plan,,0
+coverage,C:product D:reject,2 6,off_plan,,0
+coverage,C:product D:reject,5 6001/1000,off_plan,,0
+coverage,C:product D:reject,6 6,off_plan,,0
+coverage,C:product D:reject,6 7,off_plan,,0
+coverage,C:product D:product,2 6,off_plan,,0
+coverage,C:product D:product,5 6001/1000,off_plan,,0
+coverage,C:product D:product,6 6,off_plan,,0
+coverage,C:product D:product,6 7,off_plan,,0
+coverage,C:product C:product,2 6,off_plan,,0
+coverage,C:product C:product,5 6001/1000,off_plan,,0
+coverage,C:product C:product,6 6,off_plan,,0
+coverage,C:product C:product,6 7,off_plan,,0
+above4,,,missing_step,,0
+above4,A:reject,5,classified,above_limit,1
+above4,A:reject,6,classified,above_limit,1
+above4,A:reject,6001/1000,late_step,,0
+above4,A:product,5,deferred,,1
+above4,A:product,6,deferred,,1
+above4,A:product,6001/1000,late_step,,0
+above4,B:reject,5,off_plan,,0
+above4,B:reject,6,off_plan,,0
+above4,B:reject,6001/1000,off_plan,,0
+above4,B:product,5,off_plan,,0
+above4,B:product,6,off_plan,,0
+above4,B:product,6001/1000,off_plan,,0
+above4,D:reject,5,off_plan,,0
+above4,D:reject,6,off_plan,,0
+above4,D:reject,6001/1000,off_plan,,0
+above4,D:product,5,off_plan,,0
+above4,D:product,6,off_plan,,0
+above4,D:product,6001/1000,off_plan,,0
+above4,C:product,5,off_plan,,0
+above4,C:product,6,off_plan,,0
+above4,C:product,6001/1000,off_plan,,0
+above4,A:reject A:reject,2 6,classified,above_limit,1
+above4,A:reject A:reject,5 6001/1000,classified,above_limit,1
+above4,A:reject A:reject,6 6,classified,above_limit,1
+above4,A:reject A:reject,6 7,classified,above_limit,1
+above4,A:reject A:product,2 6,classified,above_limit,1
+above4,A:reject A:product,5 6001/1000,classified,above_limit,1
+above4,A:reject A:product,6 6,classified,above_limit,1
+above4,A:reject A:product,6 7,classified,above_limit,1
+above4,A:reject B:reject,2 6,classified,above_limit,1
+above4,A:reject B:reject,5 6001/1000,classified,above_limit,1
+above4,A:reject B:reject,6 6,classified,above_limit,1
+above4,A:reject B:reject,6 7,classified,above_limit,1
+above4,A:reject B:product,2 6,classified,above_limit,1
+above4,A:reject B:product,5 6001/1000,classified,above_limit,1
+above4,A:reject B:product,6 6,classified,above_limit,1
+above4,A:reject B:product,6 7,classified,above_limit,1
+above4,A:reject D:reject,2 6,classified,above_limit,1
+above4,A:reject D:reject,5 6001/1000,classified,above_limit,1
+above4,A:reject D:reject,6 6,classified,above_limit,1
+above4,A:reject D:reject,6 7,classified,above_limit,1
+above4,A:reject D:product,2 6,classified,above_limit,1
+above4,A:reject D:product,5 6001/1000,classified,above_limit,1
+above4,A:reject D:product,6 6,classified,above_limit,1
+above4,A:reject D:product,6 7,classified,above_limit,1
+above4,A:reject C:product,2 6,classified,above_limit,1
+above4,A:reject C:product,5 6001/1000,classified,above_limit,1
+above4,A:reject C:product,6 6,classified,above_limit,1
+above4,A:reject C:product,6 7,classified,above_limit,1
+above4,A:product A:reject,2 6,deferred,,1
+above4,A:product A:reject,5 6001/1000,deferred,,1
+above4,A:product A:reject,6 6,deferred,,1
+above4,A:product A:reject,6 7,deferred,,1
+above4,A:product A:product,2 6,deferred,,1
+above4,A:product A:product,5 6001/1000,deferred,,1
+above4,A:product A:product,6 6,deferred,,1
+above4,A:product A:product,6 7,deferred,,1
+above4,A:product B:reject,2 6,deferred,,1
+above4,A:product B:reject,5 6001/1000,deferred,,1
+above4,A:product B:reject,6 6,deferred,,1
+above4,A:product B:reject,6 7,deferred,,1
+above4,A:product B:product,2 6,deferred,,1
+above4,A:product B:product,5 6001/1000,deferred,,1
+above4,A:product B:product,6 6,deferred,,1
+above4,A:product B:product,6 7,deferred,,1
+above4,A:product D:reject,2 6,deferred,,1
+above4,A:product D:reject,5 6001/1000,deferred,,1
+above4,A:product D:reject,6 6,deferred,,1
+above4,A:product D:reject,6 7,deferred,,1
+above4,A:product D:product,2 6,deferred,,1
+above4,A:product D:product,5 6001/1000,deferred,,1
+above4,A:product D:product,6 6,deferred,,1
+above4,A:product D:product,6 7,deferred,,1
+above4,A:product C:product,2 6,deferred,,1
+above4,A:product C:product,5 6001/1000,deferred,,1
+above4,A:product C:product,6 6,deferred,,1
+above4,A:product C:product,6 7,deferred,,1
+above4,B:reject A:reject,2 6,off_plan,,0
+above4,B:reject A:reject,5 6001/1000,off_plan,,0
+above4,B:reject A:reject,6 6,off_plan,,0
+above4,B:reject A:reject,6 7,off_plan,,0
+above4,B:reject A:product,2 6,off_plan,,0
+above4,B:reject A:product,5 6001/1000,off_plan,,0
+above4,B:reject A:product,6 6,off_plan,,0
+above4,B:reject A:product,6 7,off_plan,,0
+above4,B:reject B:reject,2 6,off_plan,,0
+above4,B:reject B:reject,5 6001/1000,off_plan,,0
+above4,B:reject B:reject,6 6,off_plan,,0
+above4,B:reject B:reject,6 7,off_plan,,0
+above4,B:reject B:product,2 6,off_plan,,0
+above4,B:reject B:product,5 6001/1000,off_plan,,0
+above4,B:reject B:product,6 6,off_plan,,0
+above4,B:reject B:product,6 7,off_plan,,0
+above4,B:reject D:reject,2 6,off_plan,,0
+above4,B:reject D:reject,5 6001/1000,off_plan,,0
+above4,B:reject D:reject,6 6,off_plan,,0
+above4,B:reject D:reject,6 7,off_plan,,0
+above4,B:reject D:product,2 6,off_plan,,0
+above4,B:reject D:product,5 6001/1000,off_plan,,0
+above4,B:reject D:product,6 6,off_plan,,0
+above4,B:reject D:product,6 7,off_plan,,0
+above4,B:reject C:product,2 6,off_plan,,0
+above4,B:reject C:product,5 6001/1000,off_plan,,0
+above4,B:reject C:product,6 6,off_plan,,0
+above4,B:reject C:product,6 7,off_plan,,0
+above4,B:product A:reject,2 6,off_plan,,0
+above4,B:product A:reject,5 6001/1000,off_plan,,0
+above4,B:product A:reject,6 6,off_plan,,0
+above4,B:product A:reject,6 7,off_plan,,0
+above4,B:product A:product,2 6,off_plan,,0
+above4,B:product A:product,5 6001/1000,off_plan,,0
+above4,B:product A:product,6 6,off_plan,,0
+above4,B:product A:product,6 7,off_plan,,0
+above4,B:product B:reject,2 6,off_plan,,0
+above4,B:product B:reject,5 6001/1000,off_plan,,0
+above4,B:product B:reject,6 6,off_plan,,0
+above4,B:product B:reject,6 7,off_plan,,0
+above4,B:product B:product,2 6,off_plan,,0
+above4,B:product B:product,5 6001/1000,off_plan,,0
+above4,B:product B:product,6 6,off_plan,,0
+above4,B:product B:product,6 7,off_plan,,0
+above4,B:product D:reject,2 6,off_plan,,0
+above4,B:product D:reject,5 6001/1000,off_plan,,0
+above4,B:product D:reject,6 6,off_plan,,0
+above4,B:product D:reject,6 7,off_plan,,0
+above4,B:product D:product,2 6,off_plan,,0
+above4,B:product D:product,5 6001/1000,off_plan,,0
+above4,B:product D:product,6 6,off_plan,,0
+above4,B:product D:product,6 7,off_plan,,0
+above4,B:product C:product,2 6,off_plan,,0
+above4,B:product C:product,5 6001/1000,off_plan,,0
+above4,B:product C:product,6 6,off_plan,,0
+above4,B:product C:product,6 7,off_plan,,0
+above4,D:reject A:reject,2 6,off_plan,,0
+above4,D:reject A:reject,5 6001/1000,off_plan,,0
+above4,D:reject A:reject,6 6,off_plan,,0
+above4,D:reject A:reject,6 7,off_plan,,0
+above4,D:reject A:product,2 6,off_plan,,0
+above4,D:reject A:product,5 6001/1000,off_plan,,0
+above4,D:reject A:product,6 6,off_plan,,0
+above4,D:reject A:product,6 7,off_plan,,0
+above4,D:reject B:reject,2 6,off_plan,,0
+above4,D:reject B:reject,5 6001/1000,off_plan,,0
+above4,D:reject B:reject,6 6,off_plan,,0
+above4,D:reject B:reject,6 7,off_plan,,0
+above4,D:reject B:product,2 6,off_plan,,0
+above4,D:reject B:product,5 6001/1000,off_plan,,0
+above4,D:reject B:product,6 6,off_plan,,0
+above4,D:reject B:product,6 7,off_plan,,0
+above4,D:reject D:reject,2 6,off_plan,,0
+above4,D:reject D:reject,5 6001/1000,off_plan,,0
+above4,D:reject D:reject,6 6,off_plan,,0
+above4,D:reject D:reject,6 7,off_plan,,0
+above4,D:reject D:product,2 6,off_plan,,0
+above4,D:reject D:product,5 6001/1000,off_plan,,0
+above4,D:reject D:product,6 6,off_plan,,0
+above4,D:reject D:product,6 7,off_plan,,0
+above4,D:reject C:product,2 6,off_plan,,0
+above4,D:reject C:product,5 6001/1000,off_plan,,0
+above4,D:reject C:product,6 6,off_plan,,0
+above4,D:reject C:product,6 7,off_plan,,0
+above4,D:product A:reject,2 6,off_plan,,0
+above4,D:product A:reject,5 6001/1000,off_plan,,0
+above4,D:product A:reject,6 6,off_plan,,0
+above4,D:product A:reject,6 7,off_plan,,0
+above4,D:product A:product,2 6,off_plan,,0
+above4,D:product A:product,5 6001/1000,off_plan,,0
+above4,D:product A:product,6 6,off_plan,,0
+above4,D:product A:product,6 7,off_plan,,0
+above4,D:product B:reject,2 6,off_plan,,0
+above4,D:product B:reject,5 6001/1000,off_plan,,0
+above4,D:product B:reject,6 6,off_plan,,0
+above4,D:product B:reject,6 7,off_plan,,0
+above4,D:product B:product,2 6,off_plan,,0
+above4,D:product B:product,5 6001/1000,off_plan,,0
+above4,D:product B:product,6 6,off_plan,,0
+above4,D:product B:product,6 7,off_plan,,0
+above4,D:product D:reject,2 6,off_plan,,0
+above4,D:product D:reject,5 6001/1000,off_plan,,0
+above4,D:product D:reject,6 6,off_plan,,0
+above4,D:product D:reject,6 7,off_plan,,0
+above4,D:product D:product,2 6,off_plan,,0
+above4,D:product D:product,5 6001/1000,off_plan,,0
+above4,D:product D:product,6 6,off_plan,,0
+above4,D:product D:product,6 7,off_plan,,0
+above4,D:product C:product,2 6,off_plan,,0
+above4,D:product C:product,5 6001/1000,off_plan,,0
+above4,D:product C:product,6 6,off_plan,,0
+above4,D:product C:product,6 7,off_plan,,0
+above4,C:product A:reject,2 6,off_plan,,0
+above4,C:product A:reject,5 6001/1000,off_plan,,0
+above4,C:product A:reject,6 6,off_plan,,0
+above4,C:product A:reject,6 7,off_plan,,0
+above4,C:product A:product,2 6,off_plan,,0
+above4,C:product A:product,5 6001/1000,off_plan,,0
+above4,C:product A:product,6 6,off_plan,,0
+above4,C:product A:product,6 7,off_plan,,0
+above4,C:product B:reject,2 6,off_plan,,0
+above4,C:product B:reject,5 6001/1000,off_plan,,0
+above4,C:product B:reject,6 6,off_plan,,0
+above4,C:product B:reject,6 7,off_plan,,0
+above4,C:product B:product,2 6,off_plan,,0
+above4,C:product B:product,5 6001/1000,off_plan,,0
+above4,C:product B:product,6 6,off_plan,,0
+above4,C:product B:product,6 7,off_plan,,0
+above4,C:product D:reject,2 6,off_plan,,0
+above4,C:product D:reject,5 6001/1000,off_plan,,0
+above4,C:product D:reject,6 6,off_plan,,0
+above4,C:product D:reject,6 7,off_plan,,0
+above4,C:product D:product,2 6,off_plan,,0
+above4,C:product D:product,5 6001/1000,off_plan,,0
+above4,C:product D:product,6 6,off_plan,,0
+above4,C:product D:product,6 7,off_plan,,0
+above4,C:product C:product,2 6,off_plan,,0
+above4,C:product C:product,5 6001/1000,off_plan,,0
+above4,C:product C:product,6 6,off_plan,,0
+above4,C:product C:product,6 7,off_plan,,0

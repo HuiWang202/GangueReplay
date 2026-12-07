@@ -1,0 +1,5 @@
+session_id,kind,id,run_id,object_id,low_kg,high_kg
+T1,declared_scale,SCALE-A,,,-1/50,1/50
+T1,reference_check,REF-N,,,1/100,1/100
+T2,declared_scale,SCALE-A,,,-1/50,1/50
+T2,reference_check,REF-P,,,1/100,1/100

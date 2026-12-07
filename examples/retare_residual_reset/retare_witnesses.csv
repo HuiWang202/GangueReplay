@@ -1,0 +1,4 @@
+left,right,difference,correction_kg,component_differences
+coverage,above4,-2,"{""T1"": ""0"", ""T2"": ""-1/80""}","[-1, -1]"
+coverage,above4,0,"{""T1"": ""-1/80"", ""T2"": ""-1/80""}","[1, -1]"
+coverage,above4,2,"{""T1"": ""-1/80"", ""T2"": ""0""}","[1, 1]"

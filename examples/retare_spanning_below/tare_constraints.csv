@@ -1,0 +1,5 @@
+session_id,kind,id,run_id,object_id,low_kg,high_kg
+T1,declared_scale,SCALE-A,,,-1/50,1/50
+T1,absolute_piece_mass,"[""BLIND-06"",""K0""]",BLIND-06,K0,2/125,2/125
+T2,declared_scale,SCALE-A,,,-1/50,1/50
+T2,reference_check,AFTER,,,1/100,1/100

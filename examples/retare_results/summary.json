@@ -1,0 +1,8 @@
+{
+  "batches": 144,
+  "cohorts": 64,
+  "geometry_feasible": 75,
+  "geometry_problems": 153,
+  "planar_points": 11053,
+  "score_witnesses": 226
+}

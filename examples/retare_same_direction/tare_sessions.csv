@@ -1,0 +1,3 @@
+session_id,scale_id,source,status,prior_kg,repeatability_kg,admissible_kg,conflict
+T1,SCALE-A,Synthetic closing scale before recorded tare reset,feasible,"[""-1/50"", ""1/50""]",0,"[""1/100"", ""1/100""]",
+T2,SCALE-A,Synthetic closing scale after recorded tare reset,feasible,"[""-1/50"", ""1/50""]",0,"[""1/100"", ""1/100""]",

@@ -1,0 +1,15 @@
+{
+  "changed_reference_reviews": 16,
+  "changed_reference_steps": 19,
+  "independent_mass_comparisons": 320,
+  "paired_signature_comparisons": 160,
+  "transcript_reference_comparisons": 1744,
+  "transcript_statuses": {
+    "classified": 62,
+    "deferred": 32,
+    "late_step": 8,
+    "missing_step": 4,
+    "off_plan": 330
+  },
+  "transcripts": 436
+}

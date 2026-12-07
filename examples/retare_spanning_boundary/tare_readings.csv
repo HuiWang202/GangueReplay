@@ -1,0 +1,4 @@
+session_id,run_id,object_id,indicated_kg,marginal_low_kg,marginal_high_kg
+T1,BLIND-06,K0,599/100,901/150,901/150
+T2,BLIND-06,G0,3,301/100,301/100
+T2,BLIND-07,G0,3,301/100,301/100

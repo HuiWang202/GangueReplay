@@ -1,0 +1,324 @@
+{
+  "format": "ganguereplay-review-audit-3",
+  "input_sha256": {
+    "closing_scale": "902288ca9e06ecdea8b9c8db7d1e0c2e15763365909936b64adb91bf42b4eb3b",
+    "logs": "6c64230919bcbac4ebc4d1508bbfc6b786fb786138b7799ae6aa8357d516fc35",
+    "manifest": "bd67b1e1fed0978540829b77fa53dc87e5a41518fbac1320cc0ed712a72dd806",
+    "reference": "6690706432a26935ec7d53866db0961f20cbe2bb8bcd8fa1ba477b0d7460364e",
+    "roster": "442ac7f7de956a976d1cc0ab368cbc41c0172790121d11a90983dd200305d8df"
+  },
+  "policies": [
+    "coverage",
+    "above4"
+  ],
+  "retare": {
+    "component_pairs": [
+      {
+        "attainable_differences": [
+          2
+        ],
+        "component": 1,
+        "left": "coverage",
+        "right": "above4"
+      }
+    ],
+    "components": [
+      {
+        "batches": [
+          "BLIND-06",
+          "BLIND-07"
+        ],
+        "component": 1,
+        "method": "coupled_tares",
+        "search_work": 2,
+        "sessions": [
+          "T1",
+          "T2"
+        ]
+      }
+    ],
+    "conflicting_sessions": [],
+    "pairs": [
+      {
+        "attainable_differences": [
+          2
+        ],
+        "difference_max": 2,
+        "difference_min": 2,
+        "difference_rates": [
+          "1"
+        ],
+        "enrolled": 2,
+        "left": "coverage",
+        "orderings": [
+          "right_better"
+        ],
+        "right": "above4",
+        "tie_possible": false
+      }
+    ],
+    "search_budget": 1000000,
+    "search_work": 2,
+    "sessions": [
+      {
+        "admissible_kg": [
+          "2/125",
+          "2/125"
+        ],
+        "conflict": null,
+        "constraints": [
+          {
+            "high_kg": "1/50",
+            "id": "SCALE-A",
+            "kind": "declared_scale",
+            "low_kg": "-1/50",
+            "object_id": null,
+            "run_id": null
+          },
+          {
+            "high_kg": "2/125",
+            "id": "[\"BLIND-06\",\"K0\"]",
+            "kind": "absolute_piece_mass",
+            "low_kg": "2/125",
+            "object_id": "K0",
+            "run_id": "BLIND-06"
+          }
+        ],
+        "correction_sign": "true = indicated + correction + residual",
+        "prior_kg": [
+          "-1/50",
+          "1/50"
+        ],
+        "readings": [
+          {
+            "indicated_kg": "599/100",
+            "marginal_high_kg": "3003/500",
+            "marginal_low_kg": "3003/500",
+            "object_id": "K0",
+            "run_id": "BLIND-06"
+          }
+        ],
+        "repeatability_kg": "0",
+        "scale_id": "SCALE-A",
+        "session_id": "T1",
+        "source": "Synthetic closing scale before recorded tare reset",
+        "status": "feasible"
+      },
+      {
+        "admissible_kg": [
+          "1/100",
+          "1/100"
+        ],
+        "conflict": null,
+        "constraints": [
+          {
+            "high_kg": "1/50",
+            "id": "SCALE-A",
+            "kind": "declared_scale",
+            "low_kg": "-1/50",
+            "object_id": null,
+            "run_id": null
+          },
+          {
+            "high_kg": "1/100",
+            "id": "AFTER",
+            "kind": "reference_check",
+            "low_kg": "1/100",
+            "object_id": null,
+            "run_id": null
+          }
+        ],
+        "correction_sign": "true = indicated + correction + residual",
+        "prior_kg": [
+          "-1/50",
+          "1/50"
+        ],
+        "readings": [
+          {
+            "indicated_kg": "3",
+            "marginal_high_kg": "301/100",
+            "marginal_low_kg": "301/100",
+            "object_id": "G0",
+            "run_id": "BLIND-06"
+          },
+          {
+            "indicated_kg": "3",
+            "marginal_high_kg": "301/100",
+            "marginal_low_kg": "301/100",
+            "object_id": "G0",
+            "run_id": "BLIND-07"
+          }
+        ],
+        "repeatability_kg": "0",
+        "scale_id": "SCALE-A",
+        "session_id": "T2",
+        "source": "Synthetic closing scale after recorded tare reset",
+        "status": "feasible"
+      }
+    ],
+    "status": "feasible",
+    "witnesses": [
+      {
+        "component_differences": [
+          2
+        ],
+        "correction_kg": {
+          "T1": "2/125",
+          "T2": "1/100"
+        },
+        "difference": 2,
+        "left": "coverage",
+        "right": "above4"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "deadline_s": "6",
+      "decision": "at_or_below_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 1,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "f34b2d17d6cfa58a6cd706d3e9171394755ce4dcb3b1571e64879c6369c7841a",
+      "plan_status": "partly_classified",
+      "policy": "coverage",
+      "reachable_decisions": [
+        "at_or_below_limit"
+      ],
+      "recorded_active_by_cutoff_s": "5",
+      "recorded_active_s": "5",
+      "recorded_steps": 1,
+      "run_id": "BLIND-06",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "5",
+      "terminal_node": 5
+    },
+    {
+      "deadline_s": "6",
+      "decision": "above_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 0,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "565e318124a4623e5b92798bf4e36e7a2cf81937769e278662380f63dc3e1b8a",
+      "plan_status": "partly_classified",
+      "policy": "above4",
+      "reachable_decisions": [
+        "above_limit"
+      ],
+      "recorded_active_by_cutoff_s": "5",
+      "recorded_active_s": "5",
+      "recorded_steps": 1,
+      "run_id": "BLIND-06",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "5",
+      "terminal_node": 3
+    },
+    {
+      "deadline_s": "6",
+      "decision": "at_or_below_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 1,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "6db730b26ca573b541c2b55d5a5d680713ef178708d7bd9c5e0025c22333d02f",
+      "plan_status": "partly_classified",
+      "policy": "coverage",
+      "reachable_decisions": [
+        "at_or_below_limit"
+      ],
+      "recorded_active_by_cutoff_s": "5",
+      "recorded_active_s": "5",
+      "recorded_steps": 1,
+      "run_id": "BLIND-07",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "5",
+      "terminal_node": 5
+    },
+    {
+      "deadline_s": "6",
+      "decision": "above_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 0,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "1e500e333cc8f4f4947e3d9c8f1c0683c30f6bf73027e373ddc0c0672dd22600",
+      "plan_status": "partly_classified",
+      "policy": "above4",
+      "reachable_decisions": [
+        "above_limit"
+      ],
+      "recorded_active_by_cutoff_s": "2",
+      "recorded_active_s": "2",
+      "recorded_steps": 1,
+      "run_id": "BLIND-07",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "2",
+      "terminal_node": 3
+    }
+  ],
+  "source": "Synthetic matched tare-reset audit. Same frozen trees and operator logs in every case: spanning_below",
+  "steps": [
+    {
+      "disposition": "followed",
+      "expected_id": "D",
+      "observed_id": "D",
+      "outlet_agreement": false,
+      "policy": "coverage",
+      "read_outlet": "reject",
+      "reference_outlet": "product",
+      "run_id": "BLIND-06",
+      "step": 1,
+      "work_end_s": "5",
+      "work_start_s": "0"
+    },
+    {
+      "disposition": "followed",
+      "expected_id": "A",
+      "observed_id": "A",
+      "outlet_agreement": true,
+      "policy": "above4",
+      "read_outlet": "reject",
+      "reference_outlet": "reject",
+      "run_id": "BLIND-06",
+      "step": 1,
+      "work_end_s": "5",
+      "work_start_s": "0"
+    },
+    {
+      "disposition": "followed",
+      "expected_id": "D",
+      "observed_id": "D",
+      "outlet_agreement": false,
+      "policy": "coverage",
+      "read_outlet": "reject",
+      "reference_outlet": "product",
+      "run_id": "BLIND-07",
+      "step": 1,
+      "work_end_s": "5",
+      "work_start_s": "0"
+    },
+    {
+      "disposition": "followed",
+      "expected_id": "A",
+      "observed_id": "A",
+      "outlet_agreement": true,
+      "policy": "above4",
+      "read_outlet": "reject",
+      "reference_outlet": "reject",
+      "run_id": "BLIND-07",
+      "step": 1,
+      "work_end_s": "2",
+      "work_start_s": "0"
+    }
+  ]
+}
