@@ -1,0 +1,19 @@
+{
+  "run_id": "M1",
+  "reference_clock": "line",
+  "channels": {
+    "meter.csv": {
+      "t_s": "meter"
+    },
+    "cycles.csv": {
+      "start_s": "line",
+      "end_s": "line"
+    }
+  },
+  "devices": {
+    "meter": {
+      "max_rate_error_ppm": 0,
+      "max_anchor_gap_s": 2
+    }
+  }
+}

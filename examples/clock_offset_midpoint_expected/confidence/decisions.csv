@@ -1,0 +1,2 @@
+track_id,label,score,hits,observed_s,decision_s,contact_s,release_s,deadline_s,slack_s,x_m,y_m,lateral_roundtrip_m
+1,gangue,0.88,2,0.04,0.32,0.7,0.8999999999999999,0.74,0.040000000000000036,2.0,0.09,0.18

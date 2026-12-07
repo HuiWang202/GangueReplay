@@ -1,0 +1,295 @@
+{
+  "format": "ganguereplay-review-audit-2",
+  "input_sha256": {
+    "closing_scale": "06788bc4b490d4f3f353c45d1a86034210e84e4a8dcffb6897eebdca1fa26fee",
+    "logs": "6c64230919bcbac4ebc4d1508bbfc6b786fb786138b7799ae6aa8357d516fc35",
+    "manifest": "bda1aa73a9c45f045f6242e13815d63065d7e8fe92177f3b05e083c776249997",
+    "reference": "815be520a491057d619108f148e87ebf21b0f93cd4e04c0cfe3554327a2e70e0",
+    "roster": "442ac7f7de956a976d1cc0ab368cbc41c0172790121d11a90983dd200305d8df"
+  },
+  "policies": [
+    "coverage",
+    "above4"
+  ],
+  "reviews": [
+    {
+      "deadline_s": "6",
+      "decision": "at_or_below_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 1,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "f34b2d17d6cfa58a6cd706d3e9171394755ce4dcb3b1571e64879c6369c7841a",
+      "plan_status": "partly_classified",
+      "policy": "coverage",
+      "reachable_decisions": [
+        "at_or_below_limit"
+      ],
+      "recorded_active_by_cutoff_s": "5",
+      "recorded_active_s": "5",
+      "recorded_steps": 1,
+      "run_id": "BLIND-06",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "5",
+      "terminal_node": 5
+    },
+    {
+      "deadline_s": "6",
+      "decision": "above_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 0,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "565e318124a4623e5b92798bf4e36e7a2cf81937769e278662380f63dc3e1b8a",
+      "plan_status": "partly_classified",
+      "policy": "above4",
+      "reachable_decisions": [
+        "above_limit"
+      ],
+      "recorded_active_by_cutoff_s": "5",
+      "recorded_active_s": "5",
+      "recorded_steps": 1,
+      "run_id": "BLIND-06",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "5",
+      "terminal_node": 3
+    },
+    {
+      "deadline_s": "6",
+      "decision": "at_or_below_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 1,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "6db730b26ca573b541c2b55d5a5d680713ef178708d7bd9c5e0025c22333d02f",
+      "plan_status": "partly_classified",
+      "policy": "coverage",
+      "reachable_decisions": [
+        "at_or_below_limit"
+      ],
+      "recorded_active_by_cutoff_s": "5",
+      "recorded_active_s": "5",
+      "recorded_steps": 1,
+      "run_id": "BLIND-07",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "5",
+      "terminal_node": 5
+    },
+    {
+      "deadline_s": "6",
+      "decision": "above_limit",
+      "hash_pinned": true,
+      "matched_outlet_conflicts": 0,
+      "matched_outlets_compared": 1,
+      "matched_steps": 1,
+      "next_expected_id": null,
+      "plan_sha256": "1e500e333cc8f4f4947e3d9c8f1c0683c30f6bf73027e373ddc0c0672dd22600",
+      "plan_status": "partly_classified",
+      "policy": "above4",
+      "reachable_decisions": [
+        "above_limit"
+      ],
+      "recorded_active_by_cutoff_s": "2",
+      "recorded_active_s": "2",
+      "recorded_steps": 1,
+      "run_id": "BLIND-07",
+      "start_elapsed_s": "0",
+      "status": "classified",
+      "terminal_elapsed_s": "2",
+      "terminal_node": 3
+    }
+  ],
+  "shared_scale": {
+    "admissible_kg": [
+      "1/100",
+      "1/50"
+    ],
+    "batch_regions": [
+      {
+        "high_inclusive": true,
+        "high_kg": "1/50",
+        "limit": "3/5",
+        "low_inclusive": true,
+        "low_kg": "1/100",
+        "outcomes": [
+          "at_or_below_limit"
+        ],
+        "run_id": "BLIND-06",
+        "sample_kg": "3/200",
+        "sample_max_attained": true,
+        "sample_min_attained": true,
+        "sample_surplus_max_kg": "-3/500",
+        "sample_surplus_min_kg": "-3/250"
+      },
+      {
+        "high_inclusive": true,
+        "high_kg": "1/50",
+        "limit": "3/5",
+        "low_inclusive": true,
+        "low_kg": "1/100",
+        "outcomes": [
+          "above_limit"
+        ],
+        "run_id": "BLIND-07",
+        "sample_kg": "3/200",
+        "sample_max_attained": true,
+        "sample_min_attained": true,
+        "sample_surplus_max_kg": "1/125",
+        "sample_surplus_min_kg": "1/250"
+      }
+    ],
+    "conflict": null,
+    "constraints": [
+      {
+        "high_kg": "1/50",
+        "id": "SCALE-A",
+        "kind": "declared_scale",
+        "low_kg": "-1/50",
+        "object_id": null,
+        "run_id": null
+      },
+      {
+        "high_kg": "1/50",
+        "id": "REF-2",
+        "kind": "reference_check",
+        "low_kg": "1/100",
+        "object_id": null,
+        "run_id": null
+      }
+    ],
+    "correction_sign": "true = indicated + correction + residual",
+    "pair_regions": [
+      {
+        "attainable_count": 1,
+        "difference_max": 0,
+        "difference_min": 0,
+        "difference_stride": 0,
+        "high_inclusive": true,
+        "high_kg": "1/50",
+        "left": "coverage",
+        "low_inclusive": true,
+        "low_kg": "1/100",
+        "orderings": [
+          "tie"
+        ],
+        "right": "above4",
+        "sample_kg": "3/200",
+        "tie_possible": true
+      }
+    ],
+    "pairs": [
+      {
+        "attainable_count": 1,
+        "attainable_differences": [
+          0
+        ],
+        "difference_max": 0,
+        "difference_min": 0,
+        "difference_rates": [
+          "0"
+        ],
+        "enrolled": 2,
+        "independent_batch_differences": [
+          0
+        ],
+        "independent_piece_differences": [
+          0
+        ],
+        "left": "coverage",
+        "max_witness_kg": "3/200",
+        "min_witness_kg": "3/200",
+        "orderings": [
+          "tie"
+        ],
+        "right": "above4",
+        "tie_possible": true
+      }
+    ],
+    "prior_kg": [
+      "-1/50",
+      "1/50"
+    ],
+    "readings": [
+      {
+        "indicated_kg": "6",
+        "marginal_high_kg": "241/40",
+        "marginal_low_kg": "1201/200",
+        "object_id": "K0",
+        "run_id": "BLIND-06"
+      },
+      {
+        "indicated_kg": "3",
+        "marginal_high_kg": "121/40",
+        "marginal_low_kg": "601/200",
+        "object_id": "G0",
+        "run_id": "BLIND-07"
+      }
+    ],
+    "repeatability_kg": "1/200",
+    "scale_id": "SCALE-A",
+    "session_id": "HANDOVER-1",
+    "source": "Synthetic common tare and independent reference",
+    "status": "feasible"
+  },
+  "source": "Synthetic two-batch shared-scale experiment, using existing signed-off six-second checklists.",
+  "steps": [
+    {
+      "disposition": "followed",
+      "expected_id": "D",
+      "observed_id": "D",
+      "outlet_agreement": false,
+      "policy": "coverage",
+      "read_outlet": "reject",
+      "reference_outlet": "product",
+      "run_id": "BLIND-06",
+      "step": 1,
+      "work_end_s": "5",
+      "work_start_s": "0"
+    },
+    {
+      "disposition": "followed",
+      "expected_id": "A",
+      "observed_id": "A",
+      "outlet_agreement": true,
+      "policy": "above4",
+      "read_outlet": "reject",
+      "reference_outlet": "reject",
+      "run_id": "BLIND-06",
+      "step": 1,
+      "work_end_s": "5",
+      "work_start_s": "0"
+    },
+    {
+      "disposition": "followed",
+      "expected_id": "D",
+      "observed_id": "D",
+      "outlet_agreement": false,
+      "policy": "coverage",
+      "read_outlet": "reject",
+      "reference_outlet": "product",
+      "run_id": "BLIND-07",
+      "step": 1,
+      "work_end_s": "5",
+      "work_start_s": "0"
+    },
+    {
+      "disposition": "followed",
+      "expected_id": "A",
+      "observed_id": "A",
+      "outlet_agreement": true,
+      "policy": "above4",
+      "read_outlet": "reject",
+      "reference_outlet": "reject",
+      "run_id": "BLIND-07",
+      "step": 1,
+      "work_end_s": "2",
+      "work_start_s": "0"
+    }
+  ]
+}

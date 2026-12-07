@@ -1,0 +1,17 @@
+file,data_row,record_id,column,clock,raw_s,earliest_s,midpoint_s,latest_s,width_s,selected_s
+meter.csv,1,,t_s,meter,0.10,0.0,0.0,0.0,0.0,0.0
+meter.csv,2,,t_s,meter,0.20,0.1,0.1,0.1,0.0,0.1
+meter.csv,3,,t_s,meter,0.30,0.2,0.2,0.2,0.0,0.2
+meter.csv,4,,t_s,meter,0.40,0.3,0.3,0.3,0.0,0.3
+meter.csv,5,,t_s,meter,0.60,0.5,0.5,0.5,0.0,0.5
+meter.csv,6,,t_s,meter,0.70,0.6,0.6,0.6,0.0,0.6
+meter.csv,7,,t_s,meter,0.80,0.7,0.7,0.7,0.0,0.7
+meter.csv,8,,t_s,meter,0.90,0.8,0.8,0.8,0.0,0.8
+meter.csv,9,,t_s,meter,1.00,0.9,0.9,0.9,0.0,0.9
+meter.csv,10,,t_s,meter,1.10,1.0,1.0,1.0,0.0,1.0
+meter.csv,11,,t_s,meter,1.20,1.1,1.1,1.1,0.0,1.1
+meter.csv,12,,t_s,meter,1.30,1.2,1.2,1.2,0.0,1.2
+cycles.csv,1,A,start_s,line,0.20,0.2,0.2,0.2,0.0,0.2
+cycles.csv,1,A,end_s,line,0.60,0.6,0.6,0.6,0.0,0.6
+cycles.csv,2,B,start_s,line,0.85,0.85,0.85,0.85,0.0,0.85
+cycles.csv,2,B,end_s,line,1.05,1.05,1.05,1.05,0.0,1.05

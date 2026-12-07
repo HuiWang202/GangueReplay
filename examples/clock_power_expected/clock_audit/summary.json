@@ -1,0 +1,17 @@
+{
+  "devices": {
+    "meter": {
+      "anchors": 2,
+      "held_out_checks": 1,
+      "max_abs_check_midpoint_residual_s": 0.0,
+      "max_anchor_gap_s": 2.0,
+      "max_rate_error_ppm": 0.0
+    }
+  },
+  "mapped_timestamps": 16,
+  "max_timestamp_width_s": 0.0,
+  "model": "bounded_rate_anchor_envelope",
+  "reference_clock": "line",
+  "run_id": "M1",
+  "scenario": "midpoint"
+}

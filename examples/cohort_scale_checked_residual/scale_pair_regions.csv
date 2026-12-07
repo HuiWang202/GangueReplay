@@ -1,0 +1,2 @@
+left,right,low_kg,high_kg,low_inclusive,high_inclusive,sample_kg,difference_min,difference_max,difference_stride,attainable_count,tie_possible,orderings
+coverage,above4,1/100,1/50,True,True,3/200,0,0,0,1,True,"[""tie""]"

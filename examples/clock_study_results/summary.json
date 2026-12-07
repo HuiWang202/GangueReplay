@@ -1,0 +1,14 @@
+{
+  "centre_times": 21,
+  "centres_serving_both": {
+    "earliest": 15,
+    "latest": 11,
+    "midpoint": 13
+  },
+  "changing_centres": 4,
+  "clocks": 64,
+  "exact_query_pairs": 832,
+  "kind": "synthetic_clock_and_deadline_checks",
+  "queries_per_clock": 13,
+  "scenario_runs": 63
+}

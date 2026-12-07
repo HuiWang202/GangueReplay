@@ -1,0 +1,32 @@
+{
+  "batches": [
+    {
+      "deadline_s": "6",
+      "limit": "3/5",
+      "plans": {
+        "above4": {
+          "path": "issued/BLIND-06_above4.json",
+          "sha256": "565e318124a4623e5b92798bf4e36e7a2cf81937769e278662380f63dc3e1b8a"
+        },
+        "coverage": {
+          "path": "issued/BLIND-06_coverage.json",
+          "sha256": "f34b2d17d6cfa58a6cd706d3e9171394755ce4dcb3b1571e64879c6369c7841a"
+        }
+      },
+      "run_id": "BLIND-06",
+      "target_labels": [
+        "gangue"
+      ]
+    }
+  ],
+  "closing_scale": "scale_within_batch.json",
+  "format": "ganguereplay-review-audit-2",
+  "logs": "logs_one.csv",
+  "policies": [
+    "coverage",
+    "above4"
+  ],
+  "reference": "closing_one.csv",
+  "roster": "roster_one.csv",
+  "source": "Synthetic two-batch shared-scale experiment, using existing signed-off six-second checklists."
+}

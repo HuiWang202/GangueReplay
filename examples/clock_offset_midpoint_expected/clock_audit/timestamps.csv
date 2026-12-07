@@ -1,0 +1,7 @@
+file,data_row,record_id,column,clock,raw_s,earliest_s,midpoint_s,latest_s,width_s,selected_s
+frames.csv,1,0,capture_s,line,0,0.0,0.0,0.0,0.0,0.0
+frames.csv,1,0,ready_s,detector,.38,0.3,0.3,0.3,0.0,0.3
+frames.csv,2,1,capture_s,line,.04,0.04,0.04,0.04,0.0,0.04
+frames.csv,2,1,ready_s,detector,.40,0.32,0.32,0.32,0.0,0.32
+truth.csv,1,A,zero_s,line,-0.4,-0.4,-0.4,-0.4,0.0,-0.4
+truth.csv,2,B,zero_s,line,-0.1,-0.1,-0.1,-0.1,0.0,-0.1

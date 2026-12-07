@@ -1,0 +1,4 @@
+run_id,device,pulse_id,role,local_s,reference_s,uncertainty_s,earliest_s,midpoint_s,latest_s,width_s,selected_s,midpoint_minus_reference_s,selected_in_observed_interval
+M1,meter,P1,anchor,0.10,0,0,0.0,0.0,0.0,0.0,0.0,0.0,True
+M1,meter,P2,check,0.70,.60,0,0.6,0.6,0.6,0.0,0.6,0.0,True
+M1,meter,P3,anchor,1.30,1.20,0,1.2,1.2,1.2,0.0,1.2,0.0,True
