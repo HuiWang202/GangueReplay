@@ -1,0 +1,9 @@
+{
+  "fixed_check_limit_m": 0.01,
+  "frame_source": "conflict",
+  "independent_checks": 6,
+  "kind": "synthetic",
+  "supplied_matrix_error": "x translation +0.060 m",
+  "survey_error": "F06 displaced by +0.080 m in x and -0.060 m in y",
+  "true_scale_m_per_px": 0.002
+}

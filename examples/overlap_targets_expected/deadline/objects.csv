@@ -1,0 +1,3 @@
+object_id,label,is_target,status,unique_contacts,ambiguous_contacts,first_unique_contact_s
+A,gangue,True,ambiguous_only,0,1,
+B,gangue,True,ambiguous_only,0,1,

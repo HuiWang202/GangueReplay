@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "check_count": 6,
+  "check_max_m": 2.2887833992611187e-16,
+  "check_rmse_m": 1.762032793257338e-16,
+  "checks_in_support": 6,
+  "checks_within_limit": 6,
+  "excluded_anchor_ids": [
+    "F06"
+  ],
+  "fit_count": 8,
+  "max_error_m": 0.01,
+  "method": "normalized_planar_least_squares",
+  "reasons": [],
+  "retained_anchor_count": 7,
+  "schema": "ganguereplay.planar-calibration/1"
+}

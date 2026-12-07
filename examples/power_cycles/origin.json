@@ -1,0 +1,12 @@
+{
+  "kind": "hand_specified_synthetic",
+  "run_id": "M1",
+  "time_unit": "s",
+  "power_unit": "W",
+  "meter_connection": "single simulated channel, positive into the monitored drive",
+  "sample_meaning": "instantaneous signed active power at the timestamp",
+  "controller_log": "independently specified single-arm intervals on the same clock as the meter",
+  "waveform": "100 W on [0,0.2]; 200-500t on [0.2,0.6]; 1000t-700 on [0.6,0.8]; 100 W on [0.8,1.2]",
+  "damaged_meter": "removed the 0.50 s sample; all cycle boundaries remain fixed",
+  "tagged_fixture": "only readings with timestamps inside a cycle, synthetic current proportional to watts; current is not used to calculate energy"
+}

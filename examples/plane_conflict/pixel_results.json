@@ -1,0 +1,46 @@
+[
+  {
+    "bbox": [
+      475,
+      105,
+      50,
+      40
+    ],
+    "category_id": 1,
+    "image_id": 0,
+    "score": 0.81
+  },
+  {
+    "bbox": [
+      100,
+      150,
+      50,
+      40
+    ],
+    "category_id": 1,
+    "image_id": 0,
+    "score": 0.88
+  },
+  {
+    "bbox": [
+      525,
+      105,
+      50,
+      40
+    ],
+    "category_id": 1,
+    "image_id": 1,
+    "score": 0.81
+  },
+  {
+    "bbox": [
+      150,
+      150,
+      50,
+      40
+    ],
+    "category_id": 1,
+    "image_id": 1,
+    "score": 0.88
+  }
+]

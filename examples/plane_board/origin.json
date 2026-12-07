@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "f6046befbf814608e389cf0ec340bd581ac3cd9f963fe5a92c1ce14983ec1187",
+  "archive_url": "https://robots.stanford.edu/cs223b04/JeanYvesCalib/htmls/zhang_data.zip",
+  "coordinate_units": "image px; original plane inches multiplied by 0.0254 to metres",
+  "doi": "10.1109/34.888718",
+  "kind": "published_camera_measurements",
+  "processed_sha256": "7910e6946f6eb3460243a63c973effe46bbef427f4083e0d3ac170dad1d7fbcc",
+  "processing": "Published corners, raw distorted image coordinates; one homography per view, no lens correction or field sorting outcomes.",
+  "project": "https://www.microsoft.com/en-us/research/project/a-flexible-new-technique-for-camera-calibration-2/",
+  "source_file_sha256": {
+    "Model.txt": "3816f8147bb39167057bdf8686b17d5bed5b9905cfa090063b2198fd7ca740f3",
+    "data1.txt": "89292d14141f05b00a396cfcf08ee43bcfd71e167d658a89ba2d42d3231341a1",
+    "data2.txt": "49a1234d4a16e73a84e2c254c35b7a45a1917bba466dbd5c1c950934eb1181aa",
+    "data3.txt": "2334737ba1454c46069fee44415fb0334ad0ad5910256108d2b683d7682a13e1",
+    "data4.txt": "59eccb3b5078ecda5e5fd6467a392a2c50376e7012dd2e2837bfd78d4af82825",
+    "data5.txt": "751cf92eca6c7c748626736a3ffd8b2e04d54d4eda8e492e02131fcaf65b4779"
+  },
+  "split": "Each of five views fit separately. In the 8 by 8 array of squares, fit its perimeter and four interior squares at zero-indexed (2,2), (2,5), (5,2), (5,5). Check the 32 other whole squares. Four corners per square.",
+  "study": "Z. Zhang (2000), A flexible new technique for camera calibration"
+}

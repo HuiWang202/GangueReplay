@@ -1,0 +1,25 @@
+{
+  "kind": "analytic_synthetic_waveform",
+  "layouts": {
+    "dense_50ms": {
+      "complete": 300,
+      "max_abs_coverage_error_s": 2.220446049250313e-16,
+      "max_abs_energy_error_j": 1.7763568394002505e-14,
+      "withheld": 0
+    },
+    "drop_500ms": {
+      "complete": 99,
+      "max_abs_coverage_error_s": 1.8041124150158794e-16,
+      "max_abs_energy_error_j": 1.7763568394002505e-14,
+      "withheld": 201
+    },
+    "irregular": {
+      "complete": 300,
+      "max_abs_coverage_error_s": 2.220446049250313e-16,
+      "max_abs_energy_error_j": 1.7763568394002505e-14,
+      "withheld": 0
+    }
+  },
+  "max_gap_s": 0.25,
+  "windows": 900
+}

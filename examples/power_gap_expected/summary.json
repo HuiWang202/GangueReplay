@@ -1,0 +1,35 @@
+{
+  "cycles": 2,
+  "declared_cycles": {
+    "coverage_fraction": 0.5,
+    "covered_s": 0.30000000000000004,
+    "duration_s": 0.6000000000000001,
+    "import_j": null,
+    "net_j": null,
+    "return_j": null,
+    "status": "incomplete"
+  },
+  "end_s": 1.2,
+  "full_span": {
+    "coverage_fraction": 0.75,
+    "covered_s": 0.8999999999999999,
+    "duration_s": 1.2,
+    "import_j": null,
+    "net_j": null,
+    "return_j": null,
+    "status": "incomplete"
+  },
+  "max_gap_s": 0.25,
+  "outside_cycles": {
+    "coverage_fraction": 1.0,
+    "covered_s": 0.5999999999999999,
+    "duration_s": 0.5999999999999999,
+    "import_j": 44.999999999999986,
+    "net_j": 39.999999999999986,
+    "return_j": 4.999999999999999,
+    "status": "complete"
+  },
+  "run_id": "M1",
+  "samples": 11,
+  "start_s": 0.0
+}

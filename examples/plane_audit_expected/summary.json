@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "check_count": 6,
+  "check_max_m": 0.060000000000000275,
+  "check_rmse_m": 0.06000000000000005,
+  "checks_in_support": 6,
+  "checks_within_limit": 0,
+  "excluded_anchor_ids": [],
+  "fit_count": 8,
+  "max_error_m": 0.01,
+  "method": "supplied_matrix",
+  "reasons": [
+    "anchor_error",
+    "check_error"
+  ],
+  "retained_anchor_count": 8,
+  "schema": "ganguereplay.planar-calibration/1"
+}

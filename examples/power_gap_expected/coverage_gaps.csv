@@ -1,0 +1,2 @@
+run_id,kind,cycle_id,start_s,end_s,reason,left_sample_s,right_sample_s
+M1,cycle,A,0.3,0.6,gap_exceeds_limit,0.3,0.6
