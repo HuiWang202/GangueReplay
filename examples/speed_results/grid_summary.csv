@@ -1,0 +1,4 @@
+regime,cases,paths,max_agrees,maxima_reduced,confirmations_gained,budget_zero_proved
+endpoints_only,48,21037,48,4,7,27
+one_interior,48,4456,48,2,4,25
+two_interior,48,999,48,6,5,35

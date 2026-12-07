@@ -1,0 +1,93 @@
+{
+  "grid": [
+    {
+      "budget_zero_proved": 27,
+      "cases": 48,
+      "confirmations_gained": 7,
+      "max_agrees": 48,
+      "maxima_reduced": 4,
+      "paths": 21037,
+      "regime": "endpoints_only"
+    },
+    {
+      "budget_zero_proved": 25,
+      "cases": 48,
+      "confirmations_gained": 4,
+      "max_agrees": 48,
+      "maxima_reduced": 2,
+      "paths": 4456,
+      "regime": "one_interior"
+    },
+    {
+      "budget_zero_proved": 35,
+      "cases": 48,
+      "confirmations_gained": 5,
+      "max_agrees": 48,
+      "maxima_reduced": 6,
+      "paths": 999,
+      "regime": "two_interior"
+    }
+  ],
+  "shaft": [
+    {
+      "accepted": 139,
+      "cap_rad_s": 44.8,
+      "experiment": 1,
+      "hidden_rate_exceeds": 0,
+      "median_midpoint_reduction_pct": 0.0,
+      "multiplier": 1.0,
+      "windows": 139,
+      "windows_outside": 0
+    },
+    {
+      "accepted": 139,
+      "cap_rad_s": 56.0,
+      "experiment": 1,
+      "hidden_rate_exceeds": 0,
+      "median_midpoint_reduction_pct": 0.0,
+      "multiplier": 1.25,
+      "windows": 139,
+      "windows_outside": 0
+    },
+    {
+      "accepted": 18,
+      "cap_rad_s": 44.8,
+      "experiment": 800,
+      "hidden_rate_exceeds": 0,
+      "median_midpoint_reduction_pct": 44.078191943602846,
+      "multiplier": 1.0,
+      "windows": 18,
+      "windows_outside": 0
+    },
+    {
+      "accepted": 18,
+      "cap_rad_s": 56.0,
+      "experiment": 800,
+      "hidden_rate_exceeds": 0,
+      "median_midpoint_reduction_pct": 5.097739929503564,
+      "multiplier": 1.25,
+      "windows": 18,
+      "windows_outside": 0
+    },
+    {
+      "accepted": 19,
+      "cap_rad_s": 35.9,
+      "experiment": 1600,
+      "hidden_rate_exceeds": 2,
+      "median_midpoint_reduction_pct": 71.782967327263,
+      "multiplier": 1.0,
+      "windows": 19,
+      "windows_outside": 0
+    },
+    {
+      "accepted": 19,
+      "cap_rad_s": 44.8,
+      "experiment": 1600,
+      "hidden_rate_exceeds": 0,
+      "median_midpoint_reduction_pct": 39.99657204070702,
+      "multiplier": 1.25,
+      "windows": 19,
+      "windows_outside": 0
+    }
+  ]
+}

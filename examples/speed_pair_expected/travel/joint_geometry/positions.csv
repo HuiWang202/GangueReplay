@@ -1,0 +1,6 @@
+time_s,support,position_m,position_units,position_denominator
+-1.0,sample,0.0,0,1
+0.0,sample,1.0,1,1
+0.4,gap,1.0,1,1
+0.55,gap,1.275,51,40
+0.7,gap,1.65,33,20

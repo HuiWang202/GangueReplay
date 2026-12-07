@@ -1,0 +1,12 @@
+{
+  "kind": "synthetic_independent_reference",
+  "variant": "gap",
+  "source": "Original two-target conflict frames, detections and passage times. Nominal scheduler, no drive input.",
+  "reference": "S(t)=2.5(t+0.5) m except for plateau. Plateau raises speed to 7.5 m/s at 0.40 s, holds S=3 m from 0.50 through 0.90 s, then resumes 2.5 m/s.",
+  "mask": "Readings every 0.05 s. Gap and plateau remove readings strictly between 0.50 and 0.90 s. Tail ends at 0.55 s. Units are seconds and metres.",
+  "reference_speed_study": {
+    "base_scene": "reference_gap",
+    "declared_max_speed_m_s": 2.5,
+    "scope": "Reference only; the fixed observed detections and scheduler do not use this limit."
+  }
+}
