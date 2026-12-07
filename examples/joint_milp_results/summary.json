@@ -1,0 +1,7 @@
+{
+  "agreed": 96,
+  "cases": 96,
+  "comparator": "scipy.optimize.milp",
+  "scipy_version": "1.17.0",
+  "tightened": 19
+}

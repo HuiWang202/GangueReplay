@@ -1,0 +1,10 @@
+{
+  "absolute_endpoint_tolerance": 1e-08,
+  "cases": 20,
+  "endpoints": 240,
+  "maximum_objects": 50,
+  "method": "Binary routes, continuous outlet masses and iterated linear objectives",
+  "minimum_objects": 12,
+  "scipy": "1.17.0",
+  "solves": 567
+}

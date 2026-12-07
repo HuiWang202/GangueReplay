@@ -1,0 +1,25 @@
+{
+  "bands": {
+    "historical_range": {
+      "above": 3,
+      "below": 7,
+      "high": "-19.39213",
+      "inside": 108,
+      "low": "-19.52780"
+    },
+    "three_sample_sd": {
+      "above": 2,
+      "below": 0,
+      "high": "-19.3865530893913712216914701258347977576265941",
+      "inside": 116,
+      "low": "-19.5704667085884267581065096721450002221713857"
+    }
+  },
+  "canonical_csv_sha256": "58f8508b985ca81b4d0d4b3689b9ecb0f42232e8b43789b53ae69304cba91578",
+  "held_out": 118,
+  "mean": "-19.4785098989898989898989898989898989898989899",
+  "reference": "NIST balance 12, standard 41, design 41",
+  "sample_sd": "0.0306522698661759227358399243850337440907986147",
+  "split": "date_year < 85 versus >= 85",
+  "training": 99
+}

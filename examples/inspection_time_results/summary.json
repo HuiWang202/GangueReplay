@@ -1,0 +1,84 @@
+{
+  "by_model": {
+    "fixed": {
+      "cases": 180,
+      "checked_nodes": 504,
+      "frontier_points": 155,
+      "more_checks_faster": 5,
+      "statuses": {
+        "decided": 73,
+        "infeasible": 9,
+        "no_plan_within_check_cap": 14,
+        "plan_found": 77,
+        "unresolvable_by_outlet_checks": 7
+      },
+      "trees": 896,
+      "worlds": 696
+    },
+    "individual_intervals": {
+      "cases": 90,
+      "checked_nodes": 180,
+      "frontier_points": 74,
+      "more_checks_faster": 0,
+      "statuses": {
+        "decided": 46,
+        "infeasible": 12,
+        "plan_found": 28,
+        "unresolvable_by_outlet_checks": 4
+      },
+      "trees": 783,
+      "worlds": 273
+    },
+    "shared_scale": {
+      "cases": 90,
+      "checked_nodes": 148,
+      "frontier_points": 58,
+      "more_checks_faster": 0,
+      "statuses": {
+        "decided": 39,
+        "infeasible": 18,
+        "no_plan_within_check_cap": 9,
+        "plan_found": 19,
+        "unresolvable_by_outlet_checks": 5
+      },
+      "trees": 213,
+      "worlds": 216
+    }
+  },
+  "deadline_validation": {
+    "cases": 10,
+    "checked_nodes": 78,
+    "deadline_probes": 128,
+    "max_pieces": 9,
+    "tested_caps": 80
+  },
+  "enumeration": {
+    "cases": 360,
+    "checked_nodes": 832,
+    "frontier_points": 287,
+    "more_checks_faster": 5,
+    "statuses": {
+      "decided": 158,
+      "infeasible": 39,
+      "no_plan_within_check_cap": 23,
+      "plan_found": 124,
+      "unresolvable_by_outlet_checks": 16
+    },
+    "trees": 1892,
+    "worlds": 1185
+  },
+  "illustration": {
+    "maximum_for_both_outcomes_s": "5",
+    "outcome_specific_s": "4",
+    "routes": 8,
+    "sweep_points": 41,
+    "trees_per_profile": 81,
+    "warm_source_combinations": 4
+  },
+  "log_validation": {
+    "complete": 96,
+    "completed_steps": 210,
+    "off_checklist": 96,
+    "prefixes": 96
+  }
+}

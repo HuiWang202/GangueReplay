@@ -1,0 +1,5 @@
+frame,det_id,label,score,x_m,y_m,width_m,height_m
+0,0,gangue,0.9,0.7,-0.1,0.04,0.035
+1,1,gangue,0.9,0.74,-0.1,0.04,0.035
+2,2,gangue,0.9,0.7,0.1,0.04,0.035
+3,3,gangue,0.9,0.74,0.1,0.04,0.035

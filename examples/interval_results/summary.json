@@ -1,0 +1,20 @@
+{
+  "four_objects": {
+    "cases": 405,
+    "endpoint_witnesses": 3870,
+    "feasible_cases": 323,
+    "feasible_routes": 736,
+    "routes_examined": 1280,
+    "verified_components": 1299,
+    "vertex_pairs": 10352
+  },
+  "mixed": {
+    "cases": 180,
+    "endpoint_witnesses": 1548,
+    "feasible_cases": 160,
+    "feasible_routes": 221,
+    "routes_examined": 951,
+    "verified_components": 636,
+    "vertex_pairs": 1458
+  }
+}
