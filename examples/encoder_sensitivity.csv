@@ -1,0 +1,8 @@
+downstream_m_s,contact_s,scheduled_x_m,reference_x_m,outcome
+1.5,0.8,2.0,1.6,no_match
+2.35,0.8,2.0,1.94,no_match
+2.375,0.8,2.0,1.9500000000000002,new_target
+2.5,0.8,2.0,2.0,new_target
+2.625,0.8,2.0,2.05,new_target
+2.65,0.8,2.0,2.06,no_match
+3.5,0.8,2.0,2.4000000000000004,no_match
