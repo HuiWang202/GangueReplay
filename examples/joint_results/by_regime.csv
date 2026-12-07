@@ -1,0 +1,4 @@
+regime,cases,paths,relaxed_too_high,exact_agreement,peak_nodes
+contact_gap,48,65520,7,48,9
+passage_gap,48,10208,13,48,9
+mixed_gap,48,87360,5,48,8

@@ -1,0 +1,7 @@
+objects,reservations,budget,analytic_maximum,relaxed_upper,attained,upper,status,nodes
+2,3,512,1,2,1,1,maximum_proved,5
+8,12,512,4,8,4,4,maximum_proved,29
+16,24,512,8,16,8,8,maximum_proved,89
+32,48,512,16,32,16,16,maximum_proved,305
+48,72,512,24,48,24,27,budget_limited,512
+48,72,2048,24,48,24,24,maximum_proved,649

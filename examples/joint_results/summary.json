@@ -1,0 +1,179 @@
+{
+  "lattice": {
+    "budgets": [
+      {
+        "budget": 0,
+        "cases": 144,
+        "contained": 144,
+        "proved": 9
+      },
+      {
+        "budget": 1,
+        "cases": 144,
+        "contained": 144,
+        "proved": 102
+      },
+      {
+        "budget": 8,
+        "cases": 144,
+        "contained": 144,
+        "proved": 141
+      },
+      {
+        "budget": 512,
+        "cases": 144,
+        "contained": 144,
+        "proved": 144
+      }
+    ],
+    "enumerated_paths": 163088,
+    "regimes": [
+      {
+        "cases": 48,
+        "exact_agreement": 48,
+        "paths": 65520,
+        "peak_nodes": 9,
+        "regime": "contact_gap",
+        "relaxed_too_high": 7
+      },
+      {
+        "cases": 48,
+        "exact_agreement": 48,
+        "paths": 10208,
+        "peak_nodes": 9,
+        "regime": "passage_gap",
+        "relaxed_too_high": 13
+      },
+      {
+        "cases": 48,
+        "exact_agreement": 48,
+        "paths": 87360,
+        "peak_nodes": 8,
+        "regime": "mixed_gap",
+        "relaxed_too_high": 5
+      }
+    ]
+  },
+  "replays": [
+    {
+      "attained": 1,
+      "confirmed": 0,
+      "conflicts": 2,
+      "maximum": 1,
+      "nodes": 5,
+      "relaxed": 2,
+      "reservations": 3,
+      "scene": "repeat"
+    },
+    {
+      "attained": 2,
+      "confirmed": 0,
+      "conflicts": 0,
+      "maximum": 2,
+      "nodes": 1,
+      "relaxed": 2,
+      "reservations": 3,
+      "scene": "ordered"
+    },
+    {
+      "attained": 1,
+      "confirmed": 0,
+      "conflicts": 1,
+      "maximum": 1,
+      "nodes": 3,
+      "relaxed": 2,
+      "reservations": 2,
+      "scene": "passage"
+    }
+  ],
+  "scaling": [
+    {
+      "analytic_maximum": 1,
+      "attained": 1,
+      "budget": 512,
+      "nodes": 5,
+      "objects": 2,
+      "relaxed_upper": 2,
+      "reservations": 3,
+      "status": "maximum_proved",
+      "upper": 1
+    },
+    {
+      "analytic_maximum": 4,
+      "attained": 4,
+      "budget": 512,
+      "nodes": 29,
+      "objects": 8,
+      "relaxed_upper": 8,
+      "reservations": 12,
+      "status": "maximum_proved",
+      "upper": 4
+    },
+    {
+      "analytic_maximum": 8,
+      "attained": 8,
+      "budget": 512,
+      "nodes": 89,
+      "objects": 16,
+      "relaxed_upper": 16,
+      "reservations": 24,
+      "status": "maximum_proved",
+      "upper": 8
+    },
+    {
+      "analytic_maximum": 16,
+      "attained": 16,
+      "budget": 512,
+      "nodes": 305,
+      "objects": 32,
+      "relaxed_upper": 32,
+      "reservations": 48,
+      "status": "maximum_proved",
+      "upper": 16
+    },
+    {
+      "analytic_maximum": 24,
+      "attained": 24,
+      "budget": 512,
+      "nodes": 512,
+      "objects": 48,
+      "relaxed_upper": 48,
+      "reservations": 72,
+      "status": "budget_limited",
+      "upper": 27
+    },
+    {
+      "analytic_maximum": 24,
+      "attained": 24,
+      "budget": 2048,
+      "nodes": 649,
+      "objects": 48,
+      "relaxed_upper": 48,
+      "reservations": 72,
+      "status": "maximum_proved",
+      "upper": 24
+    }
+  ],
+  "shaft": [
+    {
+      "actual_within_upper": 176,
+      "blocks": 176,
+      "maximum_sum": 352,
+      "protocol": "linear_requests",
+      "relaxed_sum": 352,
+      "virtual_one": 2,
+      "virtual_two": 172,
+      "virtual_zero": 2
+    },
+    {
+      "actual_within_upper": 176,
+      "blocks": 176,
+      "maximum_sum": 176,
+      "protocol": "reversed_requests",
+      "relaxed_sum": 352,
+      "virtual_one": 0,
+      "virtual_two": 0,
+      "virtual_zero": 176
+    }
+  ]
+}

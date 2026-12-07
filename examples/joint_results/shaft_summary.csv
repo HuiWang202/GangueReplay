@@ -1,0 +1,3 @@
+protocol,blocks,virtual_zero,virtual_one,virtual_two,relaxed_sum,maximum_sum,actual_within_upper
+linear_requests,176,2,2,172,352,352,176
+reversed_requests,176,176,0,0,352,176,176
