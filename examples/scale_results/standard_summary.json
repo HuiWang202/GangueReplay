@@ -1,0 +1,9 @@
+{
+  "block_size": 7,
+  "blocks": 31,
+  "constant_blocks": 0,
+  "largest_minimum_half_range": "0.07544",
+  "median_minimum_half_range": "0.038105",
+  "records": 217,
+  "units": "as recorded for the check-standard difference in NIST MASS.DAT"
+}

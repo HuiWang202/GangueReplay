@@ -1,0 +1,8 @@
+object_id,label,is_target,status,unique_contacts,ambiguous_contacts,first_unique_contact_s
+G1,gangue,True,recovered,1,0,0.8
+G2,gangue,True,recovered,1,0,2.0
+G3,gangue,True,missed,0,0,
+G4,gangue,True,recovered,1,0,4.4
+C1,coal,False,non_target_contact,1,0,5.6
+C2,coal,False,non_target_untouched,0,0,
+C3,coal,False,non_target_untouched,0,0,

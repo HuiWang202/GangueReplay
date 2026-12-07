@@ -1,0 +1,11 @@
+{
+  "absolute_tolerance": 1e-08,
+  "candidates": 336,
+  "cases": 18,
+  "endpoints": 216,
+  "feasible_routes": 38,
+  "linear_programs": 678,
+  "max_objects": 42,
+  "min_objects": 8,
+  "scipy": "1.17.0"
+}

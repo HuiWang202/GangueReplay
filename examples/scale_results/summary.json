@@ -1,0 +1,32 @@
+{
+  "gap": {
+    "candidates": 128,
+    "cases": 32,
+    "correction_components": 43,
+    "feasible_cases": 32,
+    "feasible_routes": 52,
+    "mass_components": 208,
+    "vertices": 336,
+    "witnesses": 384
+  },
+  "grid": {
+    "candidates": 1536,
+    "cases": 486,
+    "correction_components": 279,
+    "feasible_cases": 279,
+    "feasible_routes": 528,
+    "mass_components": 974,
+    "vertices": 3808,
+    "witnesses": 3344
+  },
+  "mixed": {
+    "candidates": 865,
+    "cases": 160,
+    "correction_components": 145,
+    "feasible_cases": 145,
+    "feasible_routes": 283,
+    "mass_components": 411,
+    "vertices": 2378,
+    "witnesses": 1562
+  }
+}
