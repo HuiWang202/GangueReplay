@@ -1,0 +1,4 @@
+run_id,device,pulse_id,role,local_s,reference_s,uncertainty_s
+pick-01,detector,P1,anchor,0.08,0,.010
+pick-01,detector,P2,check,0.58,.5,.010
+pick-01,detector,P3,anchor,1.08,1,.010

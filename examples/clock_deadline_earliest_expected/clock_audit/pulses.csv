@@ -1,0 +1,4 @@
+run_id,device,pulse_id,role,local_s,reference_s,uncertainty_s,earliest_s,midpoint_s,latest_s,width_s,selected_s,midpoint_minus_reference_s,selected_in_observed_interval
+pick-01,detector,P1,anchor,0.08,0,.010,-0.01,0.0,0.01,0.02,-0.01,0.0,True
+pick-01,detector,P2,check,0.58,.5,.010,0.49,0.5,0.51,0.02,0.49,0.0,True
+pick-01,detector,P3,anchor,1.08,1,.010,0.99,1.0,1.01,0.02,0.99,0.0,True

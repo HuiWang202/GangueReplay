@@ -1,0 +1,19 @@
+{
+  "run_id": "pick-01",
+  "reference_clock": "line",
+  "channels": {
+    "frames.csv": {
+      "capture_s": "line",
+      "ready_s": "detector"
+    },
+    "truth.csv": {
+      "zero_s": "line"
+    }
+  },
+  "devices": {
+    "detector": {
+      "max_rate_error_ppm": 0,
+      "max_anchor_gap_s": 2
+    }
+  }
+}
