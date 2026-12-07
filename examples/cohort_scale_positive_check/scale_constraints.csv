@@ -1,0 +1,3 @@
+kind,id,run_id,object_id,low_kg,high_kg
+declared_scale,SCALE-A,,,-1/50,1/50
+reference_check,REF-2,,,1/125,3/250

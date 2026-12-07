@@ -1,0 +1,9 @@
+policy,reference_group,batches,reference_decidable,classified,graded_decisions,correct,disagreement,deferred,late_step,missing_step,off_plan,no_active_plan,missing_plan,reference_unresolved,matched_outlets_compared,matched_outlet_conflicts,verified_correct_per_decidable,upper_correct_per_decidable,correct_per_graded_decision
+coverage,all,2,0,2,0,0,0,0,0,0,0,0,0,2,2,2,,,
+above4,all,2,0,2,0,0,0,0,0,0,0,0,0,2,2,0,,,
+coverage,above_limit,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+above4,above_limit,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+coverage,at_or_below_limit,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+above4,at_or_below_limit,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+coverage,empty_product,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+above4,empty_product,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,

@@ -1,0 +1,2 @@
+left,right,enrolled,legacy_gradeable,closing_class_determined,difference_min,difference_max,difference_stride,attainable_count,tie_possible,orderings,min_difference_per_enrolled,max_difference_per_enrolled,separate_reference_min,separate_reference_max
+coverage,above4,2,0,0,-2,2,2,3,True,"[""left_better"", ""tie"", ""right_better""]",-1,1,-2,2

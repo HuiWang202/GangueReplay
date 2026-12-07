@@ -1,0 +1,9 @@
+case,status,support,regions
+session,feasible,-2 0,3
+positive_check,feasible,0,1
+zero_check,feasible,-2,1
+residual,feasible,-2 0 2,5
+checked_residual,feasible,0,1
+within_batch,feasible,1,1
+conflict,inconsistent_correction,,0
+original_logs,feasible,-1 1,2

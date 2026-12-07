@@ -1,0 +1,2 @@
+left,right,low_kg,high_kg,low_inclusive,high_inclusive,sample_kg,difference_min,difference_max,difference_stride,attainable_count,tie_possible,orderings
+coverage,above4,0,0,True,True,0,-2,-2,0,1,False,"[""left_better""]"

@@ -1,0 +1,3 @@
+run_id,policy,step,expected_id,observed_id,read_outlet,reference_outlet,outlet_agreement,work_start_s,work_end_s,disposition
+BLIND-06,coverage,1,D,D,reject,product,False,0,5,followed
+BLIND-06,above4,1,A,A,reject,reject,True,0,5,followed

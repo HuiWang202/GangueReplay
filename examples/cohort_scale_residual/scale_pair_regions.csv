@@ -1,0 +1,6 @@
+left,right,low_kg,high_kg,low_inclusive,high_inclusive,sample_kg,difference_min,difference_max,difference_stride,attainable_count,tie_possible,orderings
+coverage,above4,-1/50,-1/200,True,False,-1/80,0,0,0,1,True,"[""tie""]"
+coverage,above4,-1/200,-1/200,True,True,-1/200,-2,0,2,2,True,"[""left_better"", ""tie""]"
+coverage,above4,-1/200,1/200,False,False,0,-2,2,2,3,True,"[""left_better"", ""tie"", ""right_better""]"
+coverage,above4,1/200,1/200,True,True,1/200,-2,0,2,2,True,"[""left_better"", ""tie""]"
+coverage,above4,1/200,1/50,False,True,1/80,0,0,0,1,True,"[""tie""]"

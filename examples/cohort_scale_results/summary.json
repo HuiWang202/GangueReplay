@@ -1,0 +1,9 @@
+{
+  "batch_class_checks": 2562,
+  "batches": 380,
+  "cli_models": 8,
+  "close_root_cases": 10,
+  "cohorts": 190,
+  "corrections": 1114,
+  "endpoint_witnesses": 380
+}

@@ -1,0 +1,3 @@
+run_id,limit,low_kg,high_kg,low_inclusive,high_inclusive,sample_kg,outcomes,sample_surplus_min_kg,sample_min_attained,sample_surplus_max_kg,sample_max_attained
+BLIND-06,3/5,0,0,True,True,0,"[""at_or_below_limit""]",0,True,0,True
+BLIND-07,3/5,0,0,True,True,0,"[""at_or_below_limit""]",0,True,0,True
