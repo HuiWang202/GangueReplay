@@ -1,0 +1,5 @@
+left,right,reference_group,gradeable,both_known,both_correct,left_only,right_only,neither,difference_on_pairs,unknown_left,unknown_right,log_only_lower_difference,log_only_upper_difference,lower_difference,upper_difference,lower_difference_rate,upper_difference_rate,timed_pairs,sum_elapsed_difference_s,mean_elapsed_difference_s
+coverage,above4,all,1,1,0,0,1,0,1,0,0,1,1,1,1,1,1,2,-4,-2
+coverage,above4,above_limit,1,1,0,0,1,0,1,0,0,1,1,1,1,1,1,1,0,0
+coverage,above4,at_or_below_limit,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0,,
+coverage,above4,empty_product,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0,,

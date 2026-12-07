@@ -1,0 +1,17 @@
+run_id,policy,status,decision,reference_status,reference_outcome,grade,correct_by_cutoff,correct_lower,correct_upper,reachable_decisions,deadline_s,start_elapsed_s,terminal_elapsed_s,terminal_node,next_expected_id,matched_steps,recorded_steps,recorded_active_s,recorded_active_by_cutoff_s,matched_outlets_compared,matched_outlet_conflicts,plan_status,hash_pinned,plan_sha256
+BLIND-01,coverage,classified,at_or_below_limit,decidable,at_or_below_limit,correct,1,1,1,"[""at_or_below_limit""]",6,0,5,5,,1,1,5,5,1,0,partly_classified,True,52df7dad7bdd62ef460a3853774c7873370bf246af8e243b34229237b841594b
+BLIND-01,above4,deferred,,decidable,at_or_below_limit,deferred,0,0,0,[],6,0,5,2,,1,1,5,5,1,0,partly_classified,True,38104de43304e6b81260f135355198445c78e0a4f7736fbda9988513844e755b
+BLIND-02,coverage,classified,at_or_below_limit,decidable,at_or_below_limit,correct,1,1,1,"[""at_or_below_limit""]",6,0,5,5,,1,1,5,5,1,0,partly_classified,True,1e591150be443f92764495fb1422a71682857bb397fb0fd30f86ed8473755947
+BLIND-02,above4,deferred,,decidable,at_or_below_limit,deferred,0,0,0,[],6,0,6,2,,1,1,6,6,1,0,partly_classified,True,c4cd2b0a116228ec9f033f3872277c4ebb2a3e6e7f140bba66ec86d495d424ce
+BLIND-03,coverage,deferred,,decidable,above_limit,deferred,0,0,0,[],6,0,6,4,,2,2,6,6,2,0,partly_classified,True,e26d3ec451567b0db8082e3bb07c40beb235291029ac244320588c45f0fe2b23
+BLIND-03,above4,deferred,,decidable,above_limit,deferred,0,0,0,[],6,0,5,2,,1,1,5,5,1,0,partly_classified,True,4b448645362144c8f804faadced9365a763c324b4ea7dde18e70a23fe28daa0e
+BLIND-04,coverage,classified,at_or_below_limit,decidable,at_or_below_limit,correct,1,1,1,"[""at_or_below_limit""]",6,0,5,5,,1,1,5,5,1,0,partly_classified,True,7f33f705adb81b9a2ba096562790bb04a714a486149780d818ffaa7a65c6399b
+BLIND-04,above4,deferred,,decidable,at_or_below_limit,deferred,0,0,0,[],6,0,6,2,,1,1,6,6,1,0,partly_classified,True,26e06f40054815a857f366c0ae101aac57b596dd40694ea56831ab96ff534659
+BLIND-05,coverage,deferred,,decidable,at_or_below_limit,deferred,0,0,0,[],6,0,6,4,,2,2,6,6,2,0,partly_classified,True,f05d66823a0b02827c8a201f9c7cabc024a5c25ec73e2e26378c24122768681c
+BLIND-05,above4,deferred,,decidable,at_or_below_limit,deferred,0,0,0,[],6,0,5,2,,1,1,5,5,1,0,partly_classified,True,e54615b744ef0220b2555ab843657c265a88c0f80a45908d9744e5491358d864
+BLIND-06,coverage,classified,above_limit,decidable,above_limit,correct,1,1,1,"[""above_limit""]",6,0,2,3,,2,2,2,2,2,0,partly_classified,True,f34b2d17d6cfa58a6cd706d3e9171394755ce4dcb3b1571e64879c6369c7841a
+BLIND-06,above4,classified,above_limit,decidable,above_limit,correct,1,1,1,"[""above_limit""]",6,0,5,3,,1,1,5,5,1,0,partly_classified,True,565e318124a4623e5b92798bf4e36e7a2cf81937769e278662380f63dc3e1b8a
+BLIND-07,coverage,classified,above_limit,decidable,above_limit,correct,1,1,1,"[""above_limit""]",6,0,6,3,,2,2,6,6,2,0,partly_classified,True,6db730b26ca573b541c2b55d5a5d680713ef178708d7bd9c5e0025c22333d02f
+BLIND-07,above4,classified,above_limit,decidable,above_limit,correct,1,1,1,"[""above_limit""]",6,0,2,3,,1,1,2,2,1,0,partly_classified,True,1e500e333cc8f4f4947e3d9c8f1c0683c30f6bf73027e373ddc0c0672dd22600
+BLIND-08,coverage,deferred,,decidable,above_limit,deferred,0,0,0,[],6,0,4,4,,2,2,4,4,2,0,partly_classified,True,b858a4c8bdbd6370315f4be41ae31e73741cf454eed210133575d4ff4c5e5665
+BLIND-08,above4,classified,above_limit,decidable,above_limit,correct,1,1,1,"[""above_limit""]",6,0,5,3,,1,1,5,5,1,0,partly_classified,True,062e938f485484577e1ca3bc1a165e85739d9a24de8c5b72529963ebe9c592a7

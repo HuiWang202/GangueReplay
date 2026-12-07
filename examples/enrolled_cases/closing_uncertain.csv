@@ -1,0 +1,13 @@
+run_id,object_id,outlet,label,mass_low_kg,mass_high_kg
+BLIND-06,A,reject,coal,3,3
+BLIND-06,B,product,gangue,2,2
+BLIND-06,C,product,gangue,1,1
+BLIND-06,D,product,gangue,3,3
+BLIND-06,G0,product,gangue,3,3
+BLIND-06,K0,product,coal,1,7
+BLIND-07,A,reject,coal,3,3
+BLIND-07,B,product,gangue,2,2
+BLIND-07,C,reject,gangue,1,1
+BLIND-07,D,product,gangue,3,3
+BLIND-07,G0,product,gangue,3,3
+BLIND-07,K0,product,coal,5,6

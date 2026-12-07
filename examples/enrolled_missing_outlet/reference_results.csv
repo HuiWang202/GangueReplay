@@ -1,0 +1,3 @@
+run_id,limit,target_labels,status,outcome,fraction_min,fraction_max,roster_size,recorded_objects,missing_objects
+BLIND-06,3/5,"[""gangue""]",missing_outlet,,,,6,6,"[""B""]"
+BLIND-07,3/5,"[""gangue""]",crosses_limit,,4/7,8/13,6,6,[]

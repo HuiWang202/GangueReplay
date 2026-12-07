@@ -1,0 +1,18 @@
+{
+  "by_cohort_size": {
+    "1": 7,
+    "2": 28,
+    "3": 84,
+    "4": 210,
+    "5": 462,
+    "6": 924
+  },
+  "cli_fixtures": 7,
+  "cohort_support_sets": 1715,
+  "conditional_cohorts": 120,
+  "conditional_followups": 485,
+  "paired_signatures": 1372,
+  "physical_cases": 224,
+  "physical_queries": 1120,
+  "sufficient_item_answers": 224
+}

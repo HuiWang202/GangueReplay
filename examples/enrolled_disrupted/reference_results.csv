@@ -1,0 +1,9 @@
+run_id,limit,target_labels,status,outcome,fraction_min,fraction_max,roster_size,recorded_objects,missing_objects
+BLIND-01,3/5,"[""gangue""]",decidable,at_or_below_limit,3/5,3/5,6,6,[]
+BLIND-02,3/5,"[""gangue""]",decidable,at_or_below_limit,5/9,5/9,6,6,[]
+BLIND-03,3/5,"[""gangue""]",missing_outlet,,,,6,5,"[""A""]"
+BLIND-04,3/5,"[""gangue""]",decidable,at_or_below_limit,1/2,1/2,6,6,[]
+BLIND-05,3/5,"[""gangue""]",crosses_limit,,29/49,31/51,6,6,[]
+BLIND-06,3/5,"[""gangue""]",decidable,above_limit,9/10,9/10,6,6,[]
+BLIND-07,3/5,"[""gangue""]",decidable,above_limit,8/9,8/9,6,6,[]
+BLIND-08,3/5,"[""gangue""]",decidable,above_limit,7/8,7/8,6,6,[]

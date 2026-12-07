@@ -1,0 +1,8 @@
+example,enrolled,gradeable,possible,tie
+complete,8,8,-2,False
+disrupted,8,6,-2 -1,False
+uncertain,2,0,-1 1,False
+lighter,2,1,1,False
+boundary,2,1,-1,False
+straddling,2,0,-1 1,False
+missing_outlet,2,0,1,False
