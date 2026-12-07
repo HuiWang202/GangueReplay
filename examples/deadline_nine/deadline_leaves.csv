@@ -1,0 +1,6 @@
+node,checked_outlets,action,assignments,outcomes,fraction_min,fraction_max,empty_possible,latest_elapsed_s,reason,extra_s_to_start_one_check,earliest_check_ids,sufficient_mass_check
+3,"{""B"": ""product"", ""D"": ""product""}",classify,2,"[""above_limit""]",8/9,9/10,False,7,,,[],
+4,"{""B"": ""product"", ""D"": ""reject""}",classify,2,"[""at_or_below_limit""]",5/9,3/5,False,7,,,[],
+7,"{""B"": ""reject"", ""C"": ""product"", ""D"": ""product""}",classify,2,"[""above_limit""]",7/11,7/8,False,9,,,[],
+8,"{""B"": ""reject"", ""C"": ""product"", ""D"": ""reject""}",classify,1,"[""at_or_below_limit""]",1/2,1/2,False,9,,,[],
+9,"{""B"": ""reject"", ""C"": ""reject""}",classify,1,"[""at_or_below_limit""]",3/5,3/5,False,7,,,[],

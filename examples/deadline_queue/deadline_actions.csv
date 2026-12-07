@@ -1,0 +1,7 @@
+node,prior_outlets,inspect_id,observed_outlet,next_node,finish_by_s,next_action,next_id
+1,{},C,product,2,"{""fixed"": ""6""}",inspect,D
+1,{},C,reject,5,"{""fixed"": ""6""}",inspect,B
+2,"{""C"": ""product""}",D,product,3,"{""fixed"": ""9""}",classify,
+2,"{""C"": ""product""}",D,reject,4,"{""fixed"": ""9""}",classify,
+5,"{""C"": ""reject""}",B,product,6,"{""fixed"": ""9""}",defer,
+5,"{""C"": ""reject""}",B,reject,7,"{""fixed"": ""9""}",classify,

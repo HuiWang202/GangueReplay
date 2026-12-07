@@ -1,0 +1,14 @@
+{
+  "cost_deadline_comparisons": 444,
+  "deadline_queries": 1338,
+  "handover_cases": 192,
+  "handover_outside": 48,
+  "infeasible_settings": 16,
+  "partial_queries": 634,
+  "route_walks": 9498,
+  "settings": 152,
+  "strict_over_truncation": 135,
+  "trees_across_settings": 197141,
+  "worked_partial_trees": 335,
+  "worked_route_rows": 24
+}

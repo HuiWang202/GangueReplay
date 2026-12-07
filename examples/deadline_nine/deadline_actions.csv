@@ -1,0 +1,9 @@
+node,prior_outlets,inspect_id,observed_outlet,next_node,finish_by_s,next_action,next_id
+1,{},B,product,2,"{""fixed"": ""5""}",inspect,D
+1,{},B,reject,5,"{""fixed"": ""5""}",inspect,C
+2,"{""B"": ""product""}",D,product,3,"{""fixed"": ""7""}",classify,
+2,"{""B"": ""product""}",D,reject,4,"{""fixed"": ""7""}",classify,
+5,"{""B"": ""reject""}",C,product,6,"{""fixed"": ""7""}",inspect,D
+5,"{""B"": ""reject""}",C,reject,9,"{""fixed"": ""7""}",classify,
+6,"{""B"": ""reject"", ""C"": ""product""}",D,product,7,"{""fixed"": ""9""}",classify,
+6,"{""B"": ""reject"", ""C"": ""product""}",D,reject,8,"{""fixed"": ""9""}",classify,

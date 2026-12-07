@@ -1,0 +1,11 @@
+{
+  "added_delay_s": 0.3,
+  "association_method": "optimal",
+  "delayed_every_n_frames": 5,
+  "kind": "synthetic",
+  "nominal_fps": 25,
+  "objects_per_stream": 80,
+  "reference_motion": "nominal",
+  "release": "0.13.0",
+  "seeds": 20
+}

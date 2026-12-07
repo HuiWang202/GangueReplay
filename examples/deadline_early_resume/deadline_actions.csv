@@ -1,0 +1,3 @@
+node,prior_outlets,inspect_id,observed_outlet,next_node,finish_by_s,next_action,next_id
+1,{},D,product,2,"{""fixed"": ""7""}",classify,
+1,{},D,reject,3,"{""fixed"": ""7""}",classify,

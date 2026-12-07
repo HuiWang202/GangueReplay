@@ -1,0 +1,25 @@
+deadline_s,route,checked,decided,outcome,finish_s,node
+5,1,D=reject,True,at_or_below_limit,5,3
+5,2,D=reject,True,at_or_below_limit,5,3
+5,3,D=product,False,,5,2
+5,4,D=reject,True,at_or_below_limit,5,3
+5,5,D=product,False,,5,2
+5,6,D=product,False,,5,2
+5,7,D=product,False,,5,2
+5,8,D=product,False,,5,2
+7,1,C=product D=reject,True,at_or_below_limit,7,4
+7,2,C=reject B=product,False,,7,6
+7,3,C=product D=product,True,above_limit,7,3
+7,4,C=product D=reject,True,at_or_below_limit,7,4
+7,5,C=reject B=reject,True,at_or_below_limit,7,7
+7,6,C=product D=product,True,above_limit,7,3
+7,7,C=reject B=product,False,,7,6
+7,8,C=product D=product,True,above_limit,7,3
+9,1,B=product D=reject,True,at_or_below_limit,7,4
+9,2,B=product D=reject,True,at_or_below_limit,7,4
+9,3,B=reject C=product D=product,True,above_limit,9,7
+9,4,B=reject C=product D=reject,True,at_or_below_limit,9,8
+9,5,B=reject C=reject,True,at_or_below_limit,7,9
+9,6,B=product D=product,True,above_limit,7,3
+9,7,B=product D=product,True,above_limit,7,3
+9,8,B=reject C=product D=product,True,above_limit,9,7

@@ -1,0 +1,18 @@
+{
+  "gate_m": 0.06,
+  "kind": "synthetic",
+  "nms_iou": 1.0,
+  "objects_per_frame": 6,
+  "patterns": [
+    "continuous",
+    "turnover"
+  ],
+  "seeds": 100,
+  "spacing_m": [
+    0.025,
+    0.05,
+    0.08
+  ],
+  "x_noise_sd_m": 0.01,
+  "y_noise_sd_m": 0.02
+}

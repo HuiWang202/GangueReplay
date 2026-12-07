@@ -1,0 +1,59 @@
+{
+  "gap_completions": {
+    "hold_then_advance": 1,
+    "steady": 2
+  },
+  "measured": [
+    {
+      "blocks": 1767,
+      "contained": 15903,
+      "hidden_samples": 15903,
+      "maximum_linear_error_deg": 0.7734930234266407,
+      "maximum_span_deg": 9.344941638583729,
+      "median_span_deg": 1.1058085446025578,
+      "nominal_gap_ms": 5
+    },
+    {
+      "blocks": 441,
+      "contained": 17199,
+      "hidden_samples": 17199,
+      "maximum_linear_error_deg": 3.3582488767104715,
+      "maximum_span_deg": 37.20787921579566,
+      "median_span_deg": 4.4289637563613224,
+      "nominal_gap_ms": 20
+    },
+    {
+      "blocks": 176,
+      "contained": 17424,
+      "hidden_samples": 17424,
+      "maximum_linear_error_deg": 9.41369657399947,
+      "maximum_span_deg": 92.62836786541475,
+      "median_span_deg": 11.075274179878853,
+      "nominal_gap_ms": 50
+    }
+  ],
+  "order": {
+    "discrete_completions": 435,
+    "global_grid_maximum": 1,
+    "lower": 0,
+    "matching_upper": 2,
+    "order_upper": 1,
+    "repeat_grid_completions": 4495,
+    "repeat_grid_maximum": 1,
+    "repeat_outer_upper": 2
+  },
+  "synthetic": {
+    "cases": 1024,
+    "contained": 1024,
+    "per_profile": 256,
+    "point_counts": 120,
+    "point_despite_withheld": 56,
+    "positive_lower_despite_withheld": 288,
+    "strict_withheld": 960,
+    "widths": {
+      "0": 120,
+      "1": 496,
+      "2": 408
+    }
+  }
+}
